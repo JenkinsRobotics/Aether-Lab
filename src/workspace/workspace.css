@@ -1,0 +1,308 @@
+/* Student & Classroom Workspace styles (matches Aether UI & Lab theme tokens) */
+.sw-page {
+  flex: 1;
+  min-width: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow: auto;
+  padding: 2px;
+  color: var(--aether-color-text);
+  font-family: var(--aether-font-family);
+}
+
+.sw-status-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  border-radius: var(--aether-radius-panel);
+  border: 1px solid var(--aether-color-border);
+  background: var(--aether-color-bg-panel);
+}
+
+.sw-status-card[data-mode="documents-folder"] {
+  border-color: color-mix(in srgb, var(--aether-color-ok) 50%, var(--aether-color-border));
+}
+
+.sw-status-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 240px;
+  flex: 1;
+}
+
+.sw-status-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  background: var(--aether-color-bg-inset);
+  color: var(--aether-color-accent);
+  border: 1px solid var(--aether-color-border);
+  flex: none;
+}
+
+.sw-status-card[data-mode="documents-folder"] .sw-status-icon {
+  color: var(--aether-color-ok);
+}
+
+.sw-status-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.sw-status-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sw-status-head h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.sw-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--aether-color-bg-inset);
+  border: 1px solid var(--aether-color-border);
+  color: var(--aether-color-text-dim);
+}
+
+.sw-badge[data-ok="true"] {
+  color: var(--aether-color-ok);
+  border-color: color-mix(in srgb, var(--aether-color-ok) 45%, transparent);
+}
+
+.sw-path {
+  font: 12px var(--aether-font-mono);
+  padding: 3px 8px;
+  border-radius: var(--aether-radius-control);
+  background: var(--aether-color-bg-inset);
+  color: var(--aether-color-text);
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.sw-sub {
+  margin: 0;
+  font-size: 12px;
+  color: var(--aether-color-text-dim);
+  line-height: 1.45;
+}
+
+.sw-actions-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sw-notice {
+  padding: 9px 13px;
+  border-radius: var(--aether-radius-control);
+  border: 1px solid color-mix(in srgb, var(--aether-color-accent) 50%, var(--aether-color-border));
+  background: var(--aether-color-bg-panel);
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.sw-notice[data-error="true"] {
+  border-color: var(--aether-color-error);
+  color: var(--aether-color-error);
+}
+
+.sw-two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 14px;
+}
+
+.sw-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px 18px;
+  border-radius: var(--aether-radius-panel);
+  border: 1px solid var(--aether-color-border);
+  background: var(--aether-color-bg-panel);
+}
+
+.sw-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sw-panel-head h3 {
+  margin: 0;
+  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sw-input,
+.sw-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 7px 10px;
+  border-radius: var(--aether-radius-control);
+  border: 1px solid var(--aether-color-border);
+  background: var(--aether-color-bg-inset);
+  color: var(--aether-color-text);
+  font: 13px var(--aether-font-family);
+}
+
+.sw-textarea {
+  min-height: 92px;
+  resize: vertical;
+  line-height: 1.45;
+}
+
+.sw-course-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sw-course-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px 10px;
+  border-radius: var(--aether-radius-control);
+  background: var(--aether-color-bg-inset);
+  border: 1px solid color-mix(in srgb, var(--aether-color-border) 65%, transparent);
+}
+
+.sw-course-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.sw-course-top strong {
+  font-weight: 600;
+}
+
+.sw-course-count {
+  font-family: var(--aether-font-mono);
+  font-size: 11px;
+  color: var(--aether-color-text-dim);
+}
+
+.sw-bar-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--aether-color-bg-panel);
+  overflow: hidden;
+}
+
+.sw-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--aether-color-accent);
+  transition: width 180ms ease;
+}
+
+.sw-bar-fill[data-complete="true"] {
+  background: var(--aether-color-ok);
+}
+
+.sw-models-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 12px;
+}
+
+.sw-model-card {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 14px;
+  border-radius: var(--aether-radius-panel);
+  border: 1px solid var(--aether-color-border);
+  background: var(--aether-color-bg-inset);
+}
+
+.sw-model-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.sw-model-head h4 {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.25;
+}
+
+.sw-mini-svg {
+  width: 100%;
+  height: 54px;
+  border-radius: var(--aether-radius-control);
+  background: var(--aether-color-bg-panel);
+  border: 1px solid color-mix(in srgb, var(--aether-color-border) 60%, transparent);
+}
+
+.sw-model-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  font: 11px var(--aether-font-mono);
+  color: var(--aether-color-text-dim);
+}
+
+.sw-model-tags span {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--aether-color-bg-panel);
+}
+
+.sw-model-actions {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 4px;
+}
+
+.sw-empty {
+  padding: 18px;
+  border-radius: var(--aether-radius-control);
+  border: 1px dashed var(--aether-color-border);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--aether-color-text-dim);
+  font-size: 13px;
+}

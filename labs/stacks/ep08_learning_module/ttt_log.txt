@@ -1,0 +1,72 @@
+TIC-TAC-TOE - the standard learning module, 20000 games per life, 3 lives per row (seeds (0, 1, 2)), then 2000 test games per opponent with learning and curiosity off. Each number is the mean of the lives.
+
+LEARNED AGAINST THE RANDOM PLAYER
+  levels                        entries   pairs  | test v random: win  draw  loss | test v perfect: draw  loss | worst life: loss v random, loss v perfect
+  cells                              27       0  |            46.7  22.2  31.1 |            15.1  84.9 |           32.0   97.4
+  lines                             208       0  |            81.3   9.5   9.3 |            36.6  63.4 |            9.4   78.8
+  board                            4396       0  |            90.7   5.0   4.3 |            35.7  64.3 |            5.4   83.3
+  cells + lines                     235       0  |            85.1   7.4   7.5 |            40.5  59.5 |            8.8   69.9
+  cells + lines + board            4716       0  |            88.0   6.5   5.5 |            29.4  70.6 |            9.0   98.5
+  cells, grows its own pairs        351     324  |            67.9   3.7  28.4 |             4.7  95.3 |           36.5  100.0
+  cells, grows to triples          2611    2584  |            87.8   6.8   5.4 |            39.8  60.2 |            7.0   94.4
+
+LEARNED AGAINST THE PERFECT PLAYER
+  levels                        entries   pairs  | test v random: win  draw  loss | test v perfect: draw  loss | worst life: loss v random, loss v perfect
+  cells                              27       0  |            36.8  24.0  39.1 |            28.1  71.9 |           39.5   84.0
+  lines                             200       0  |            76.4  22.3   1.3 |            98.9   1.1 |            1.9    1.9
+  board                            2685       0  |            66.3  24.1   9.6 |            99.7   0.3 |           11.1    0.8
+  cells + lines                     227       0  |            77.2  22.3   0.5 |            95.7   4.3 |            0.9    6.1
+  cells + lines + board            2395       0  |            61.0  38.4   0.5 |            97.4   2.6 |            1.4    7.3
+  cells, grows its own pairs         43      16  |            41.9  22.4  35.7 |            30.1  69.9 |           43.5   97.0
+  cells, grows to triples           102      75  |            37.7  32.3  30.0 |            47.2  52.8 |           37.5   58.8
+
+LEARNED AGAINST BOTH (A COIN PER GAME)
+  levels                        entries   pairs  | test v random: win  draw  loss | test v perfect: draw  loss | worst life: loss v random, loss v perfect
+  cells                              27       0  |            38.1  16.9  45.0 |            22.6  77.4 |           60.8   84.8
+  lines                             208       0  |            79.1  16.1   4.8 |            56.7  43.3 |            8.9   64.8
+  board                            4476       0  |            86.6  10.1   3.3 |            89.0  11.0 |            4.6   21.1
+  cells + lines                     235       0  |            88.3   9.5   2.2 |            76.0  24.0 |            3.6   28.5
+  cells + lines + board            4327       0  |            86.7  11.7   1.6 |            85.3  14.7 |            2.0   24.8
+  cells, grows its own pairs        351     324  |            80.9   7.3  11.8 |            62.6  37.4 |           16.1   60.0
+  cells, grows to triples          2611    2584  |            87.9   9.5   2.6 |            83.0  17.1 |            5.0   37.8
+
+LEARNED AGAINST ITSELF
+  levels                        entries   pairs  | test v random: win  draw  loss | test v perfect: draw  loss | worst life: loss v random, loss v perfect
+  cells                              27       0  |            43.3  15.7  41.0 |            16.9  83.1 |           44.6   87.5
+  lines                             208       0  |            90.9   7.8   1.3 |            81.6  18.4 |            2.0   36.3
+  board                            4755       0  |            90.2   9.1   0.7 |            94.1   5.9 |            1.2   11.1
+  cells + lines                     235       0  |            91.4   7.4   1.2 |            84.9  15.1 |            1.6   21.9
+  cells + lines + board            3747       0  |            92.7   6.9   0.5 |            94.3   5.7 |            0.9    8.6
+  cells, grows its own pairs        351     324  |            69.7   2.1  28.2 |             4.4  95.6 |           34.0  100.0
+  cells, grows to triples          2563    2536  |            88.5   8.5   3.0 |            68.9  31.1 |            4.6   42.2
+
+  control, an empty table (plays at random): v random win 50.8 draw 8.6 loss 40.6 | v perfect draw 5.8 loss 94.2
+
+THE LEARNING CURVE while learning against the random player (curiosity on): losses, % of the games in each stretch
+  levels                        to    100  to    300  to   1000  to   3000  to  10000  to  20000
+  cells                              37.0       38.3       36.9       35.6       36.6       36.6
+  lines                              24.3       14.7       12.9       10.4        9.5        9.6
+  board                              36.0       35.3       26.4       18.3       12.3        8.8
+  cells + lines                      25.0       19.5       12.8        8.8        9.1        8.7
+  cells + lines + board              25.3       23.8       10.3        8.6        8.4        7.9
+  cells, grows its own pairs         36.7       37.2       29.9       28.2       27.0       25.6
+  cells, grows to triples            37.3       31.8       24.0       18.8       13.3       10.0
+
+GOAL FLIP - the table learned against the random player, untouched, told to get the LEAST (goal -1), v the random player
+  levels                         win  draw  loss      (trying to win, the same table lost this often)
+  cells                         25.8  21.3  52.9       31.1
+  lines                         17.8  16.9  65.2        9.3
+  board                         17.5   8.1  74.4        4.3
+  cells + lines                 11.0  14.3  74.6        7.5
+  cells + lines + board         15.9  18.2  66.0        5.5
+  cells, grows its own pairs    40.5  24.6  34.9       28.4
+  cells, grows to triples       11.2  11.5  77.3        5.4
+
+WORK - table entries changed per game while learning against the random player
+  cells                            44.7
+  lines                            48.8
+  board                             7.6
+  cells + lines                    89.1
+  cells + lines + board            96.6
+  cells, grows its own pairs      235.0
+  cells, grows to triples         739.3

@@ -1,0 +1,209 @@
+{
+ "bio membrane (as it is)": {
+  "onset_current": 4.512867586381382,
+  "hz_at_current_50": 255.0,
+  "as_trained": 0.9330000281333923,
+  "listen_20": 0.864,
+  "listen_50": 0.9,
+  "listen_100": 0.928,
+  "listen_200": 0.932,
+  "events_at_100": 83646.15,
+  "first_spike": 0.904,
+  "first_spike_ms": 7.5,
+  "output_hz": 18.503000000000004,
+  "noise": {
+   "0.25": {
+    "listen_100": 0.914,
+    "first_spike": 0.642
+   },
+   "0.5": {
+    "listen_100": 0.896,
+    "first_spike": 0.224
+   }
+  }
+ },
+ "bio membrane, x 10 slower": {
+  "onset_current": 4.512867586381382,
+  "hz_at_current_50": 25.5,
+  "as_trained": 0.9325000047683716,
+  "listen_20": 0.85,
+  "listen_50": 0.892,
+  "listen_100": 0.918,
+  "listen_200": 0.934,
+  "events_at_100": 83593.286,
+  "first_spike": 0.902,
+  "first_spike_ms": 75.0,
+  "output_hz": 1.7949,
+  "noise": {
+   "0.25": {
+    "listen_100": 0.922,
+    "first_spike": 0.642
+   },
+   "0.5": {
+    "listen_100": 0.906,
+    "first_spike": 0.216
+   }
+  }
+ },
+ "cortical, regular spiking": {
+  "onset_current": 4.0,
+  "hz_at_current_50": 105.25,
+  "as_trained": 0.9187999963760376,
+  "listen_20": 0.866,
+  "listen_50": 0.902,
+  "listen_100": 0.908,
+  "listen_200": 0.914,
+  "events_at_100": 92720.306,
+  "first_spike": 0.17,
+  "first_spike_ms": 8.5,
+  "output_hz": 9.0842,
+  "noise": {
+   "0.25": {
+    "listen_100": 0.894,
+    "first_spike": 0.122
+   },
+   "0.5": {
+    "listen_100": 0.884,
+    "first_spike": 0.108
+   }
+  }
+ },
+ "cortical, fast spiking": {
+  "onset_current": 4.0,
+  "hz_at_current_50": 500.0,
+  "as_trained": 0.9277999997138977,
+  "listen_20": 0.872,
+  "listen_50": 0.926,
+  "listen_100": 0.934,
+  "listen_200": 0.936,
+  "events_at_100": 98312.694,
+  "first_spike": 0.108,
+  "first_spike_ms": 10.0,
+  "output_hz": 50.0159,
+  "noise": {
+   "0.25": {
+    "listen_100": 0.894,
+    "first_spike": 0.122
+   },
+   "0.5": {
+    "listen_100": 0.772,
+    "first_spike": 0.108
+   }
+  }
+ },
+ "leaky integrate-and-fire, 20 ms": {
+  "onset_current": 20.0,
+  "hz_at_current_50": 95.25,
+  "as_trained": 0.9348000288009644,
+  "listen_20": 0.904,
+  "listen_50": 0.934,
+  "listen_100": 0.938,
+  "listen_200": 0.94,
+  "events_at_100": 85795.42,
+  "first_spike": 0.92,
+  "first_spike_ms": 59.0,
+  "output_hz": 6.4825,
+  "noise": {
+   "0.25": {
+    "listen_100": 0.886,
+    "first_spike": 0.108
+   },
+   "0.5": {
+    "listen_100": 0.738,
+    "first_spike": 0.124
+   }
+  }
+ },
+ "bio membrane, quiet outputs": {
+  "onset_current": 4.512867586381382,
+  "hz_at_current_50": 255.0,
+  "as_trained": 0.9276000261306763,
+  "listen_20": 0.876,
+  "listen_50": 0.912,
+  "listen_100": 0.924,
+  "listen_200": 0.924,
+  "events_at_100": 82662.348,
+  "first_spike": 0.906,
+  "first_spike_ms": 8.0,
+  "output_hz": 17.03,
+  "noise": {
+   "0.25": {
+    "listen_100": 0.92,
+    "first_spike": 0.802
+   },
+   "0.5": {
+    "listen_100": 0.894,
+    "first_spike": 0.294
+   }
+  }
+ },
+ "cortical, regular spiking, quiet outputs": {
+  "onset_current": 4.0,
+  "hz_at_current_50": 105.25,
+  "as_trained": 0.9211999773979187,
+  "listen_20": 0.864,
+  "listen_50": 0.904,
+  "listen_100": 0.914,
+  "listen_200": 0.918,
+  "events_at_100": 91868.5,
+  "first_spike": 0.324,
+  "first_spike_ms": 9.5,
+  "output_hz": 9.2461,
+  "noise": {
+   "0.25": {
+    "listen_100": 0.9,
+    "first_spike": 0.122
+   },
+   "0.5": {
+    "listen_100": 0.886,
+    "first_spike": 0.114
+   }
+  }
+ },
+ "cortical, fast spiking, quiet outputs": {
+  "onset_current": 4.0,
+  "hz_at_current_50": 500.0,
+  "as_trained": 0.9373000264167786,
+  "listen_20": 0.906,
+  "listen_50": 0.942,
+  "listen_100": 0.946,
+  "listen_200": 0.952,
+  "events_at_100": 97843.588,
+  "first_spike": 0.318,
+  "first_spike_ms": 12.5,
+  "output_hz": 52.0568,
+  "noise": {
+   "0.25": {
+    "listen_100": 0.932,
+    "first_spike": 0.12
+   },
+   "0.5": {
+    "listen_100": 0.848,
+    "first_spike": 0.122
+   }
+  }
+ },
+ "leaky integrate-and-fire, quiet outputs": {
+  "onset_current": 20.0,
+  "hz_at_current_50": 95.25,
+  "as_trained": 0.9386000037193298,
+  "listen_20": 0.906,
+  "listen_50": 0.938,
+  "listen_100": 0.942,
+  "listen_200": 0.944,
+  "events_at_100": 85574.628,
+  "first_spike": 0.936,
+  "first_spike_ms": 75.0,
+  "output_hz": 6.9447,
+  "noise": {
+   "0.25": {
+    "listen_100": 0.896,
+    "first_spike": 0.15
+   },
+   "0.5": {
+    "listen_100": 0.76,
+    "first_spike": 0.114
+   }
+  }
+ }
+}

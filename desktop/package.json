@@ -1,0 +1,8 @@
+{
+  "name": "aether-lab-desktop",
+  "version": "0.1.0-alpha.1",
+  "description": "Aether Lab standalone desktop app",
+  "author": "Jenkins Robotics",
+  "license": "SEE LICENSE IN ../LICENSE",
+  "main": "main.cjs"
+}

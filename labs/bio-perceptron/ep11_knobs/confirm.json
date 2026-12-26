@@ -1,0 +1,51 @@
+{
+ "BitNet-style": [
+  0.9445000290870667,
+  0.9463000297546387,
+  0.944100022315979
+ ],
+ "synapse 40 ms + tau_n 0.5 ms": [
+  {
+   "onset_current": 4.512867586381382,
+   "hz_at_current_50": 397.5,
+   "as_trained": 0.9462000131607056,
+   "listen_20": 0.8114,
+   "listen_50": 0.9339,
+   "listen_100": 0.9425,
+   "listen_200": 0.9448,
+   "events_at_100": 84241.5258,
+   "first_spike": 0.9366,
+   "first_spike_ms": 13.0,
+   "output_hz": 21.98755,
+   "noise": {}
+  },
+  {
+   "onset_current": 4.512867586381382,
+   "hz_at_current_50": 397.5,
+   "as_trained": 0.9498000144958496,
+   "listen_20": 0.7761,
+   "listen_50": 0.9283,
+   "listen_100": 0.9437,
+   "listen_200": 0.9474,
+   "events_at_100": 82818.9588,
+   "first_spike": 0.93,
+   "first_spike_ms": 13.3,
+   "output_hz": 22.64105,
+   "noise": {}
+  },
+  {
+   "onset_current": 4.512867586381382,
+   "hz_at_current_50": 397.5,
+   "as_trained": 0.9451000094413757,
+   "listen_20": 0.8165,
+   "listen_50": 0.9324,
+   "listen_100": 0.9408,
+   "listen_200": 0.9438,
+   "events_at_100": 84590.2586,
+   "first_spike": 0.9344,
+   "first_spike_ms": 13.4,
+   "output_hz": 21.8127,
+   "noise": {}
+  }
+ ]
+}

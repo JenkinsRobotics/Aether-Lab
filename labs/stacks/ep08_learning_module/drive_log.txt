@@ -1,0 +1,38 @@
+DRIVE, level 2 - the standard learning module, 200 roads per life, 3 lives per arm (seeds (0, 1, 2)).
+
+AFTER THE LIFE, on the 200 test roads of Games: Drive (learning and curiosity off)
+  driver                               metres  completed   off centre  steer change  table entries, pairs made
+  level 1 only, life 0                  400.0     100.0%      0.050      0.706  208, 0
+  level 1 only, life 1                  400.0     100.0%      0.086      0.937  208, 0
+  level 1 only, life 2                  394.2      98.5%      0.107      0.433  210, 0
+  grows pairs, life 0                   400.0     100.0%      0.060      0.232  1693, 1636
+  grows pairs, life 1                   400.0     100.0%      0.062      0.681  1506, 1425
+  grows pairs, life 2                   398.1      99.5%      0.061      0.672  1781, 1728
+  all pairs, life 0                     400.0     100.0%      0.058      0.540  2593, 0
+  all pairs, life 1                     400.0     100.0%      0.098      0.894  2334, 0
+  all pairs, life 2                     400.0     100.0%      0.062      0.465  2619, 0
+  empty table (control)                  39.8       0.0%      1.201      0.000  
+  hand-written rule (KP 4.0)            400.0     100.0%      0.018      0.011  
+
+THE SAME, with sensor noise 0.05 added to every sense
+  level 1 only, life 0                  394.1      97.5%      0.318      0.428  
+  level 1 only, life 1                  400.0     100.0%      0.282      0.411  
+  level 1 only, life 2                  100.6       2.0%      0.557      0.370  
+  grows pairs, life 0                   374.3      87.5%      0.326      0.472  
+  grows pairs, life 1                   365.6      85.5%      0.399      0.531  
+  grows pairs, life 2                   154.2       9.0%      0.669      0.418  
+  all pairs, life 0                     397.5      99.0%      0.283      0.266  
+  all pairs, life 1                     394.9      96.5%      0.317      0.346  
+  all pairs, life 2                     394.4      97.5%      0.254      0.349  
+  hand-written rule (KP 4.0)            399.5      99.5%      0.284      0.410  
+
+THE LEARNING CURVE during the life (curiosity on): metres driven per road, and % of roads driven to the 400 m cap; mean of the lives
+  arm                  roads to 10       roads to 25       roads to 50       roads to 100      roads to 200   
+  level 1 only         115.3 m  20.0%   334.5 m  75.6%   371.0 m  90.7%   396.4 m  98.7%   394.5 m  98.0%
+  grows pairs          113.5 m  10.0%   353.0 m  84.4%   395.5 m  98.7%   400.0 m 100.0%   400.0 m 100.0%
+  all pairs            145.2 m  30.0%   392.1 m  95.6%   398.8 m  98.7%   399.5 m  99.3%   392.3 m  98.0%
+
+WORK - table entries changed per step, mean of the lives
+  level 1 only         78.6
+  grows pairs         658.0
+  all pairs           507.8

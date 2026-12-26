@@ -1,0 +1,120 @@
+{
+ "A": {
+  "forward": {
+   "order": "ABCDABCDABCDA",
+   "controller_hz": 191.66666666666669,
+   "ms_per_step": 45.833333333333336
+  },
+  "forward, slow": {
+   "order": "BCDABCDABCDAB",
+   "controller_hz": 60.0,
+   "ms_per_step": 65.41666666666667
+  },
+  "hold": {
+   "order": "B",
+   "controller_hz": 0.0,
+   "ms_per_step": null
+  },
+  "reverse": {
+   "order": "BADCBADCBADCB",
+   "controller_hz": 191.66666666666669,
+   "ms_per_step": 46.666666666666664
+  },
+  "reverse, slow": {
+   "order": "BADCBADCBADCB",
+   "controller_hz": 60.0,
+   "ms_per_step": 61.666666666666664
+  },
+  "forward, fast": {
+   "order": "BABCDABCDABCDA",
+   "controller_hz": 224.0,
+   "ms_per_step": 37.69230769230769
+  }
+ },
+ "B": [
+  {
+   "controller_hz": 31.25,
+   "in_order": true,
+   "steps": 5,
+   "ms_per_step": 149.0,
+   "two_at_once": 0.03125
+  },
+  {
+   "controller_hz": 61.25,
+   "in_order": true,
+   "steps": 10,
+   "ms_per_step": 75.5,
+   "two_at_once": 0.03125
+  },
+  {
+   "controller_hz": 77.5,
+   "in_order": true,
+   "steps": 12,
+   "ms_per_step": 62.083333333333336,
+   "two_at_once": 0.06875
+  },
+  {
+   "controller_hz": 93.75,
+   "in_order": true,
+   "steps": 13,
+   "ms_per_step": 57.30769230769231,
+   "two_at_once": 0.0
+  },
+  {
+   "controller_hz": 115.0,
+   "in_order": true,
+   "steps": 15,
+   "ms_per_step": 53.0,
+   "two_at_once": 0.05625
+  },
+  {
+   "controller_hz": 138.75,
+   "in_order": true,
+   "steps": 15,
+   "ms_per_step": 51.333333333333336,
+   "two_at_once": 0.03125
+  },
+  {
+   "controller_hz": 160.0,
+   "in_order": true,
+   "steps": 16,
+   "ms_per_step": 48.4375,
+   "two_at_once": 0.05
+  },
+  {
+   "controller_hz": 191.25,
+   "in_order": true,
+   "steps": 17,
+   "ms_per_step": 46.1764705882353,
+   "two_at_once": 0.0875
+  },
+  {
+   "controller_hz": 225.0,
+   "in_order": true,
+   "steps": 18,
+   "ms_per_step": 42.5,
+   "two_at_once": 0.0875
+  },
+  {
+   "controller_hz": 256.25,
+   "in_order": true,
+   "steps": 18,
+   "ms_per_step": 43.611111111111114,
+   "two_at_once": 0.19375
+  },
+  {
+   "controller_hz": 281.25,
+   "in_order": false,
+   "steps": 44,
+   "ms_per_step": 17.272727272727273,
+   "two_at_once": 0.46875
+  },
+  {
+   "controller_hz": 315.0,
+   "in_order": false,
+   "steps": 49,
+   "ms_per_step": 15.918367346938776,
+   "two_at_once": 0.64375
+  }
+ ]
+}

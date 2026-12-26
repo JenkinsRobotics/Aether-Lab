@@ -1,0 +1,15 @@
+{
+  "appId": "com.jenkinsrobotics.aetherlab",
+  "productName": "Aether Lab",
+  "directories": { "app": "desktop", "output": "build/installers" },
+  "files": ["main.cjs", "server.cjs", "package.json", "!node_modules/**/*"],
+  "extraResources": [
+    { "from": "dist", "to": "dist" },
+    { "from": "LICENSE", "to": "LICENSE" }
+  ],
+  "artifactName": "Aether-Lab-${version}-${os}-${arch}.${ext}",
+  "mac": { "target": ["dmg"], "category": "public.app-category.education", "icon": "node_modules/@aether/assets/branding/apps/studio.png", "identity": "-", "notarize": false },
+  "win": { "target": ["nsis"], "icon": "node_modules/@aether/assets/branding/apps/studio.png" },
+  "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true },
+  "publish": null
+}

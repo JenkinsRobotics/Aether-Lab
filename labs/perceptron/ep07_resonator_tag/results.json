@@ -1,0 +1,448 @@
+{
+ "bio resonator (1 neuron each)": {
+  "C": 13.100952561944723,
+  "tolerance 0, noise 0.0": {
+   "exact": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 0, noise 0.01": {
+   "exact": {
+    "hit": 0.94,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.04,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 0, noise 0.02": {
+   "exact": {
+    "hit": 0.72,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.14,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 0, noise 0.05": {
+   "exact": {
+    "hit": 0.5,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.26,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.12,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 0, noise 0.1": {
+   "exact": {
+    "hit": 0.4,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.26,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.22,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.04,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 2, noise 0.0": {
+   "exact": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 2, noise 0.01": {
+   "exact": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.96,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 2, noise 0.02": {
+   "exact": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.76,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 2, noise 0.05": {
+   "exact": {
+    "hit": 0.92,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.68,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.58,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.06,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 2, noise 0.1": {
+   "exact": {
+    "hit": 0.66,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.54,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.46,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.2,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  }
+ },
+ "capacitor module (5 universal neurons each)": {
+  "C": 0.29941312968730927,
+  "tolerance 0, noise 0.0": {
+   "exact": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 0, noise 0.01": {
+   "exact": {
+    "hit": 0.96,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.04,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 0, noise 0.02": {
+   "exact": {
+    "hit": 0.88,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.08,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 0, noise 0.05": {
+   "exact": {
+    "hit": 0.72,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.36,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.02,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 0, noise 0.1": {
+   "exact": {
+    "hit": 0.62,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.4,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.26,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.02,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 2, noise 0.0": {
+   "exact": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 2, noise 0.01": {
+   "exact": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.98,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 2, noise 0.02": {
+   "exact": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.9,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 2, noise 0.05": {
+   "exact": {
+    "hit": 0.96,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.9,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.68,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.02,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 2, noise 0.1": {
+   "exact": {
+    "hit": 0.9,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.66,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.58,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.08,
+    "false_alarm": 0.0
+   },
+   "exact, wrong beat": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  }
+ }
+}

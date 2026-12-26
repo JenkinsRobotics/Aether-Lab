@@ -1,0 +1,6 @@
+/* Perceptron, episode 7: the memory picker and the 64-input cue. */
+.tag-pick, .tag-cue { display: grid; grid-template-columns: repeat(8, 22px); gap: 3px; justify-content: center; }
+.tag-pick button, .tag-cue button { width: 22px; height: 22px; padding: 0; border: 1px solid var(--aether-color-border); border-radius: 4px; background: var(--aether-color-bg-inset); color: var(--aether-color-text-dim); font: 11px var(--aether-font-family); cursor: pointer; }
+.tag-pick button[data-on="true"] { border-color: var(--aether-color-accent); color: var(--aether-color-text); }
+.tag-cue button[data-on="true"] { background: var(--aether-color-accent); border-color: var(--aether-color-accent); }
+.tag-cue button[data-changed="true"] { outline: 2px solid var(--aether-color-error); outline-offset: 1px; }

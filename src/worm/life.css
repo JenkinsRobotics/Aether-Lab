@@ -1,0 +1,33 @@
+/* Games: Worm - "One worm's life": the world view and its HUD, the event log and the training table. */
+.life-board { display: block; height: 100%; max-width: 100%; aspect-ratio: 1; margin: 0 auto; background: var(--aether-color-bg-inset); }
+/* The world is the app's viewport (see .lab-viewport): a WebGPU canvas, or the plain grid if no renderer could be
+   made, with the HUD at the top of the clear rectangle. */
+.life-world-canvas { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+.life-hud { position: absolute; inset: 8px 8px auto 8px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 6px; pointer-events: none; }
+.life-hud-caption { order: 3; flex: 0 1 auto; min-width: 0; margin: 0 auto; line-height: 1.3; text-align: center; flex-wrap: wrap; justify-content: center; }
+.life-hud-caption b { min-width: 0; }
+.life-hud-chip { display: flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 6px; background: rgba(18, 28, 20, 0.78); color: #f4f7ee; font-size: var(--aether-font-size-caption); line-height: 1; box-shadow: 0 2px 0 rgba(0, 0, 0, 0.35); }
+.life-hud-chip span { opacity: 0.75; }
+.life-hud-chip b { font-family: var(--aether-font-mono); min-width: 1.6em; text-align: right; }
+.life-hud-bar { position: relative; width: clamp(60px, 14vw, 132px); height: 10px; border: 2px solid #f4f7ee; border-radius: 3px; background: rgba(0, 0, 0, 0.4); opacity: 1 !important; }
+.life-hud-bar i { position: absolute; inset: 1px auto 1px 1px; max-width: calc(100% - 2px); border-radius: 1px; background: var(--aether-color-ok); transition: width 120ms linear; }
+.life-hud-chip[data-low="true"] .life-hud-bar i { background: var(--aether-color-error); }
+.life-hud-chip[data-low="true"] svg { animation: life-beat 0.7s steps(2) infinite; }
+.life-hud-status { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); padding: 4px 10px; border-radius: 6px; background: rgba(18, 28, 20, 0.78); color: #f4f7ee; font-size: var(--aether-font-size-caption); white-space: nowrap; pointer-events: none; }
+@keyframes life-beat { 50% { transform: scale(1.25); } }
+@media (prefers-reduced-motion: reduce) { .life-hud-chip[data-low="true"] svg { animation: none; } .life-hud-bar i { transition: none; } }
+.life-log { height: 180px; margin: 6px 12px; padding: 4px 8px; overflow: auto; list-style: none; border: 1px solid var(--aether-color-border); border-radius: var(--aether-radius-control); background: var(--aether-color-bg-panel); font-size: var(--aether-font-size-caption); line-height: 1.5; }
+.life-log li { display: flex; gap: 6px; align-items: baseline; }
+.life-log li > span:first-child { flex: none; width: 4.2em; text-align: right; color: var(--aether-color-text-dim); font-family: var(--aether-font-mono); }
+.life-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: baseline; border: 1px solid var(--aether-color-border); }
+.life-notice { padding: 8px 10px; border: 1px dashed var(--aether-color-error); border-radius: var(--aether-radius-control); font-size: var(--aether-font-size-caption); }
+.life-pick { display: flex; flex-wrap: wrap; gap: 6px; }
+.life-table { width: calc(100% - 24px); margin: 6px 12px; border-collapse: collapse; font-size: var(--aether-font-size-caption); color: var(--aether-color-text); }
+.life-table th, .life-table td { padding: 3px 5px; text-align: right; border-bottom: 1px solid var(--aether-color-border); }
+.life-table th { color: var(--aether-color-text-dim); font-weight: normal; }
+.life-table th:first-child, .life-table td:first-child { text-align: left; }
+.life-runs { width: 100%; margin: 0; }
+.life-runs td { white-space: nowrap; font-family: var(--aether-font-mono); }
+.life-runs svg { display: block; width: 220px; height: 20px; }
+.life-runs polyline { fill: none; stroke: var(--aether-color-accent); stroke-width: 1.5; }
+.life-runs line { stroke: var(--aether-color-text-dim); stroke-dasharray: 2 3; }

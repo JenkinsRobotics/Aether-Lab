@@ -1,0 +1,12 @@
+{
+ "copied": "2026-11-24",
+ "from": "Neural Networks Playground (Universal Perceptron/Primitives, Universal Bio-Perceptron, Archive/legacy_demos)",
+ "sha256": {
+  "universal_neuron.py": "8d8c5fd47dce34954057864ef9a2ea2676f15df7591abf055c00ce6735e25156",
+  "neurons.py": "5d40ad88a07ba59a8160571ac2e7829535811e4336cb4cc7a355c780e052dc36",
+  "circuits.py": "e37069a338392f6bc8e7c051be22be78e3db1bf000aee36e0cadbcdcd2634893",
+  "bio_neuron.py": "ec89511ec901e967b8abbc45ab777085605404be53165f2a650783db93c0dbf6",
+  "bio_pattern_hebbian.py": "133bce3568279cd5514cc1644a706071ba49e098b9b6871130c23d329d56cf70",
+  "output_levels.py": "611cef009524f8a1af1d4f7b0e2e4fdf1389c64f0a85baa461521bbadf4a3b9b"
+ }
+}

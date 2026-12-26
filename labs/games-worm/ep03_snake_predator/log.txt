@@ -1,0 +1,35 @@
+evolved by the Rust engine: {'generations': 1000, 'population': 128, 'kept': 16, 'games': 8, 'move_cap': 1500}
+per game, mean of 200 games the evolution never saw (at most 6000 moves), real Universal neurons
+  brain                                      seed moves lived  health   food  bonus  poison   poison share of meals: 1st / 2nd-3rd / later  synapses changed   batched copy agrees
+  hand rule (is told what each item is)         -        2116    87.1   29.7   12.7    0.49                               0% /   1% /   1%
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   1.8 /   2.0 /   3.1    bumps:    0.7 /   13.7 /   28.2
+  plastic, capacitor, level, 4 ticks            0         395    50.2    0.1    0.1    0.06                              25% /  67% /   -     0.1 of 107      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   0.5 /   0.6 /   0.0    bumps:    2.0 /   27.8 /    0.0
+  plastic, capacitor, level, 4 ticks            1         391    49.8    0.0    0.0    0.04                              40% /   0% /   -     0.4 of 102      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   0.4 /   4.4 /   0.0    bumps:    1.0 /    4.4 /    0.0
+  plastic, capacitor, level, 4 ticks            2         393    50.8    0.1    0.0    0.15                              45% /  50% /   -     1.3 of 102      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   0.7 /   1.3 /   0.0    bumps:    1.1 /   22.2 /    0.0
+  plastic, instant, level, 4 ticks              0        1242    58.2   10.3    1.0    0.69                              36% /  26% /   2%    1.9 of 100      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   4.0 /   1.5 /   1.8    bumps:    1.0 /    2.8 /   11.6
+  plastic, instant, level, 4 ticks              1         398    50.5    0.1    0.1    0.12                              35% /  46% /   -     2.8 of  95      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   0.6 /   0.0 /   0.0    bumps:    0.5 /   12.8 /    0.0
+  plastic, instant, level, 4 ticks              2         397    50.5    0.1    0.1    0.12                              36% /  62% /   -     0.4 of 104      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   0.4 /   0.4 /   0.0    bumps:    2.4 /    0.0 /    0.0
+  fixed, capacitor, level, 4 ticks              0         399    50.2    0.1    0.0    0.12                              46% /  60% /   -     0.0 of   0      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   0.4 /   0.0 /   0.0    bumps:    1.0 /    8.9 /    0.0
+  fixed, capacitor, level, 4 ticks              1         392    50.4    0.1    0.0    0.10                              43% /  20% /   -     0.0 of   0      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   0.3 /   0.0 /   0.0    bumps:    4.6 /    0.0 /    0.0
+  fixed, capacitor, level, 4 ticks              2         389    50.2    0.1    0.0    0.06                              42% / 100% /   -     0.0 of   0      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   0.4 /   0.9 /   0.0    bumps:    5.8 /   38.1 /    0.0
+  fixed, instant, level, 4 ticks                0         403    50.9    0.1    0.0    0.12                              40% /  25% /   -     0.0 of   0      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   0.8 /   2.1 /   0.0    bumps:    0.6 /    7.0 /    0.0
+  fixed, instant, level, 4 ticks                1        1387    59.9    8.7    1.0    0.55                              33% /  19% /   2%    0.0 of   0      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   3.4 /   1.3 /   1.6    bumps:    1.5 /    6.4 /    9.4
+  fixed, instant, level, 4 ticks                2         406    50.6    0.1    0.1    0.12                              38% /  45% /   -     0.0 of   0      200 of 200
+                                                bites per 1,000 moves, first 500 / 500-1,500 / later:   0.4 /   0.0 /   0.0    bumps:    1.4 /    0.7 /    0.0
+WHAT THE COMMAND NEURONS FOLLOW - the thing each one's output matches best, and how closely (-1 to +1), the best seed of each brain
+  plastic, capacitor, level, 4 ticks: health -0.63;  its output never changes +0.00;  health -0.12;  health +0.33;  its output never changes +0.00;  its output never changes +0.00
+  plastic, instant, level, 4 ticks: the predator is yellow -0.05;  food is purple -0.21;  the predator is purple +0.11;  the predator is purple -0.05;  the predator is yellow -0.05;  its output never changes +0.00
+  fixed, capacitor, level, 4 ticks: cannot move -0.07;  its output never changes +0.00;  cannot move -0.14;  cannot move +0.05;  cannot move -0.10;  its output never changes +0.00
+  fixed, instant, level, 4 ticks: the predator is purple +0.05;  health +0.12;  its output never changes +0.00;  health -0.09;  health -0.20;  bonus on the grid -0.05
+-> results.json

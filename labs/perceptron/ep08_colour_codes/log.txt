@@ -1,0 +1,24 @@
+Part A - trained on red, green, blue, black, white; named right as sensor noise rises (mean of 5 trainings, lowest to highest)
+  code             neurons             noise 0.0             noise 0.1             noise 0.2             noise 0.4
+  one per colour         5   100.0% (100 to 100)      96.9% (95 to 98)      78.2% (74 to 83)      52.6% (48 to 58)
+  shared, 3              3   100.0% (100 to 100)    99.8% (100 to 100)      93.3% (92 to 95)      70.1% (66 to 73)
+Part B - colours never seen in training (no sensor noise beyond the training level 0.05)
+  shared, 3        yellow   gives its natural pattern (+ + -):  42.8% (0 to 100)
+  shared, 3        cyan     gives its natural pattern (- + +):  64.4% (0 to 100)
+  shared, 3        magenta  gives its natural pattern (+ - +):  40.1% (0 to 100)
+  one per colour   yellow   no neuron on 34%, one on 63%, several on 2%   (how often each is on: red 4%, green 7%, blue 0%, black 0%, white 56%)
+  one per colour   cyan     no neuron on 13%, one on 86%, several on 1%   (how often each is on: red 0%, green 21%, blue 13%, black 0%, white 54%)
+  one per colour   magenta  no neuron on 55%, one on 28%, several on 18%   (how often each is on: red 0%, green 0%, blue 44%, black 0%, white 19%)
+Part C - trained on all 8 colours; one colour, then two colours at once on the same wires
+  code             neurons  pairs with a pattern of their own
+  one per colour         8                          28 of 28
+  shared, 3              3                          12 of 28
+  shared, 12            12                          28 of 28
+  code                   what             noise 0.0             noise 0.1             noise 0.2             noise 0.4
+  one per colour     1 colour     87.5% (38 to 100)      85.1% (42 to 98)      68.5% (41 to 80)      42.0% (33 to 49)
+  one per colour    2 at once     82.1% (11 to 100)      74.1% (15 to 95)      39.8% (13 to 54)       11.7% (8 to 14)
+  shared, 3          1 colour   100.0% (100 to 100)      98.0% (97 to 98)      82.9% (81 to 84)      53.7% (51 to 58)
+  shared, 3         2 at once      42.9% (43 to 43)      41.5% (41 to 42)      30.7% (30 to 31)      13.9% (13 to 15)
+  shared, 12         1 colour     97.5% (88 to 100)      93.3% (85 to 99)      79.0% (72 to 88)      51.7% (49 to 58)
+  shared, 12        2 at once     87.9% (71 to 100)      71.4% (55 to 81)      43.8% (36 to 54)      17.4% (15 to 21)
+-> results.json, models/ (the seed-0 network of each code)

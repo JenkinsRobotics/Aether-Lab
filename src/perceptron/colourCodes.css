@@ -1,0 +1,11 @@
+/* Perceptron, episode 8: colour pickers and code patterns. */
+.codes-swatches { display: flex; gap: 5px; justify-content: center; align-items: center; }
+.codes-swatches button { width: 24px; height: 24px; padding: 0; border-radius: 50%; border: 2px solid var(--aether-color-border); color: var(--aether-color-text-dim); font: 11px var(--aether-font-family); cursor: pointer; }
+.codes-swatches button[data-on="true"] { border-color: var(--aether-color-text); box-shadow: 0 0 0 2px var(--aether-color-accent); }
+.codes-swatches button:disabled { opacity: 0.3; cursor: default; }
+.codes-pick { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
+.codes-row { display: flex; align-items: center; gap: 2px; font-size: var(--aether-font-size-caption); }
+.codes-row > span { width: 76px; flex: none; color: var(--aether-color-text-dim); }
+.codes-row i { width: 15px; height: 18px; flex: none; border-radius: 3px; background: var(--aether-color-bg-inset); color: var(--aether-color-text-dim); font: 11px/18px var(--aether-font-mono); font-style: normal; text-align: center; }
+.codes-row i[data-v="1"] { background: var(--aether-color-accent); color: var(--aether-color-bg-panel); }
+.codes-row i[data-v="-1"] { background: var(--aether-color-error); color: var(--aether-color-bg-panel); }

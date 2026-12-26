@@ -1,0 +1,132 @@
+/* Games: Worm - the evolution lab. Three views in one stage: the run cards, one run's generations, one life. */
+/* The lab and a run play no game: their cards float in the clear rectangle, on a panel over the still ground. */
+.evl { flex: 1; min-width: 0; min-height: 0; align-self: stretch; display: flex; flex-direction: column; gap: 14px; container-type: inline-size; font-size: var(--aether-font-size-body);
+  padding: 14px; box-sizing: border-box; border: 1px solid var(--aether-color-border); border-radius: var(--aether-radius-panel); background: color-mix(in srgb, var(--aether-color-bg-panel) 90%, transparent); backdrop-filter: blur(10px); }
+.evl [data-kind="0"] { --evl-kind: #8b5cf6; }
+.evl [data-kind="1"] { --evl-kind: #14b8a6; }
+.evl [data-kind="2"] { --evl-kind: #f59e0b; }
+.evl [data-kind="3"] { --evl-kind: #ec4899; }
+.evl-body { flex: 1; min-height: 0; overflow: auto; display: flex; flex-direction: column; gap: 16px; padding: 2px; scrollbar-gutter: stable; }
+.evl small { font-size: var(--aether-font-size-caption); color: var(--aether-color-text-dim); line-height: 1.4; }
+.evl .aether-icon, .evl svg.aether-icon { flex: none; }
+.evl-notice, .evl-error { margin: 0; padding: 8px 12px; border-radius: var(--aether-radius-control); background: var(--aether-color-bg-inset); font-size: var(--aether-font-size-caption); color: var(--aether-color-text-dim); }
+.evl-error { color: var(--aether-color-error); border: 1px solid var(--aether-color-error); background: none; }
+
+.evl-crumb { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border: 0; border-radius: var(--aether-radius-control); background: none; color: var(--aether-color-text-dim); font: inherit; cursor: pointer; white-space: nowrap; }
+button.evl-crumb:hover { background: var(--aether-color-bg-hover); color: var(--aether-color-text); }
+.evl-crumb:focus-visible, .evl-card-main:focus-visible, .evl-strip button:focus-visible { outline: 2px solid var(--aether-color-border-focus, var(--aether-color-accent)); outline-offset: 2px; }
+
+/* numbers */
+.evl-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.evl-stat { display: flex; flex-direction: column; gap: 1px; min-width: 0; text-align: left; }
+.evl-stat b { font: 600 20px/1.15 var(--aether-font-family); font-variant-numeric: tabular-nums; color: var(--aether-color-text); letter-spacing: -0.01em; }
+.evl-stat[data-strong="true"] b { font-size: 28px; }
+.evl-stat small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.evl-unit { font-size: var(--aether-font-size-caption); color: var(--aether-color-text-dim); margin-top: -4px; }
+
+/* the lab's totals */
+.evl-totals { flex: none; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 32px; padding: 16px 20px; border: 1px solid var(--aether-color-border); border-radius: var(--aether-radius-panel); background: var(--aether-color-bg-panel); }
+.evl-totals-note { flex: 1; min-width: 160px; text-align: right; font-size: var(--aether-font-size-caption); color: var(--aether-color-text-dim); }
+
+/* run cards */
+.evl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(248px, 1fr)); gap: 16px; align-items: stretch; }
+.evl-card { position: relative; display: flex; flex-direction: column; border: 1px solid var(--aether-color-border); border-radius: var(--aether-radius-panel); background: var(--aether-color-bg-panel); transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease; animation: evl-in 260ms ease-out both; }
+.evl-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; border-radius: var(--aether-radius-panel) var(--aether-radius-panel) 0 0; background: var(--evl-kind, var(--aether-color-border)); opacity: 0.9; }
+.evl-card:hover { transform: translateY(-2px); border-color: var(--evl-kind); box-shadow: 0 8px 22px var(--aether-color-shadow, rgba(0, 0, 0, 0.18)); }
+.evl-card[data-status="queued"] .evl-stats, .evl-card[data-status="queued"] .evl-spark { opacity: 0.5; }
+.evl-card-main { all: unset; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: 18px 18px 14px; cursor: pointer; color: var(--aether-color-text); font-family: var(--aether-font-family); border-radius: var(--aether-radius-panel); flex: 1; }
+.evl-card-head { display: flex; align-items: center; gap: 10px; }
+.evl-card-title { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.evl-card-title strong { font-size: 16px; line-height: 1.2; }
+.evl-badges { display: flex; flex-wrap: wrap; gap: 4px; }
+.evl-badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px 2px 5px; border-radius: 999px; background: var(--aether-color-bg-inset); color: var(--aether-color-text-dim); font-size: 11px; line-height: 1.3; white-space: nowrap; }
+.evl-badge svg { width: 12px; height: 12px; color: var(--evl-kind, currentColor); }
+.evl-chip { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: 999px; background: var(--aether-color-bg-inset); color: var(--aether-color-text-dim); font-size: 11px; font-weight: 600; white-space: nowrap; }
+.evl-chip::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.evl-chip[data-status="evolving"] { color: var(--aether-color-accent); }
+.evl-chip[data-status="evolving"]::before { animation: evl-pulse 1.2s ease-in-out infinite; }
+.evl-chip[data-status="done"] { color: var(--aether-color-ok); }
+.evl-chip[data-status="paused"] { color: var(--aether-color-warn, var(--aether-color-text)); }
+.evl-chip[data-status="failed"] { color: var(--aether-color-error); }
+.evl-ring { flex: none; width: 44px; height: 44px; }
+.evl-ring circle { fill: none; stroke-width: 4; }
+.evl-ring-track { stroke: var(--aether-color-bg-inset); }
+.evl-ring-fill { stroke: var(--evl-kind, var(--aether-color-accent)); stroke-linecap: round; transition: stroke-dasharray 300ms ease; }
+.evl-ring text { fill: var(--aether-color-text); font: 600 11px var(--aether-font-family); text-anchor: middle; dominant-baseline: central; }
+.evl-spark { display: block; width: 100%; height: 44px; overflow: visible; }
+.evl-spark-line { fill: none; stroke: var(--evl-kind, var(--aether-color-accent)); stroke-width: 2; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+.evl-spark-fill { fill: var(--evl-kind, var(--aether-color-accent)); opacity: 0.12; stroke: none; }
+.evl-spark-floor { stroke: var(--aether-color-text-dim); stroke-width: 1; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; opacity: 0.6; }
+.evl-card-foot { display: flex; justify-content: space-between; gap: 8px; font-size: var(--aether-font-size-caption); color: var(--aether-color-text-dim); font-variant-numeric: tabular-nums; }
+/* the card that adds a run, at the end of the grid */
+.evl-add { display: flex; flex-direction: column; justify-content: center; gap: 10px; min-height: 180px; padding: 18px; box-sizing: border-box; border: 1px dashed var(--aether-color-border); border-radius: var(--aether-radius-panel); color: var(--aether-color-text); }
+.evl-add strong { font-size: 16px; }
+.evl-card-foot b { color: var(--aether-color-text); }
+.evl-card-actions { display: flex; justify-content: flex-end; gap: 2px; padding: 4px 8px 8px; border-top: 1px solid var(--aether-color-border-subtle, var(--aether-color-border)); }
+
+/* nothing yet */
+.evl-empty { margin: auto; max-width: 520px; display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 36px 32px; text-align: center; border: 1px dashed var(--aether-color-border); border-radius: var(--aether-radius-panel); animation: evl-in 320ms ease-out both; }
+.evl-empty h2 { margin: 0; font-size: 22px; line-height: 1.25; }
+.evl-empty p { margin: 0; color: var(--aether-color-text-dim); line-height: 1.5; }
+.evl-empty-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.evl-empty-art { display: flex; gap: 10px; }
+.evl-empty-art i { width: 30px; height: 30px; border-radius: 50%; border: 4px solid var(--evl-kind); opacity: 0.9; animation: evl-bob 2.4s ease-in-out infinite; }
+.evl-empty-art i:nth-child(2) { animation-delay: 0.3s; } .evl-empty-art i:nth-child(3) { animation-delay: 0.6s; } .evl-empty-art i:nth-child(4) { animation-delay: 0.9s; }
+
+/* one run */
+.evl-run { display: flex; flex-direction: column; gap: 16px; }
+.evl-run-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.evl-run-head .evl-card-title { flex: none; }
+.evl-run-head .evl-card-title strong { font-size: 22px; }
+.evl-run-progress { color: var(--aether-color-text-dim); font-variant-numeric: tabular-nums; }
+.evl-run-progress b { color: var(--aether-color-text); }
+.evl-run-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(250px, 300px); gap: 16px; align-items: start; }
+@container (max-width: 700px) { .evl-run-body { grid-template-columns: minmax(0, 1fr); } }
+.evl-run-main { display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 16px; border: 1px solid var(--aether-color-border); border-radius: var(--aether-radius-panel); background: var(--aether-color-bg-panel); }
+.evl-run-side { display: flex; flex-direction: column; gap: 16px; }
+.evl-panel { display: flex; flex-direction: column; gap: 12px; padding: 16px; border: 1px solid var(--aether-color-border); border-radius: var(--aether-radius-panel); background: var(--aether-color-bg-panel); }
+.evl-gen { border-color: var(--evl-kind); }
+.evl-panel-label { font-size: var(--aether-font-size-caption); color: var(--aether-color-text-dim); text-transform: uppercase; letter-spacing: 0.06em; }
+.evl-games { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.evl-games .lab-dim { margin-right: 4px; font-size: var(--aether-font-size-caption); }
+.evl-settings { display: grid; grid-template-columns: auto auto; gap: 5px 12px; margin: 0; font-size: var(--aether-font-size-caption); }
+.evl-settings dt { color: var(--aether-color-text-dim); }
+.evl-settings dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+.evl-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: var(--aether-font-size-caption); }
+.evl-legend [data-line]::before { content: ""; display: inline-block; width: 16px; height: 3px; margin-right: 6px; vertical-align: middle; border-radius: 2px; background: var(--evl-kind); }
+.evl-legend [data-line="average"]::before { background: var(--aether-color-text-dim); height: 2px; }
+.evl-legend .lab-dim { margin-left: auto; }
+.evl-chart { display: block; width: 100%; height: auto; cursor: crosshair; }
+.evl-chart-grid { stroke: var(--aether-color-border); stroke-width: 1; }
+.evl-chart-floor { stroke: var(--aether-color-text-dim); stroke-dasharray: 3 4; }
+.evl-chart-tick { fill: var(--aether-color-text-dim); font: 11px var(--aether-font-family); dominant-baseline: middle; }
+.evl-chart-best, .evl-chart-average { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.evl-chart-best { stroke: var(--evl-kind); stroke-width: 2.5; }
+.evl-chart-average { stroke: var(--aether-color-text-dim); stroke-width: 1.5; }
+.evl-chart-pick { stroke: var(--aether-color-text); stroke-width: 1; opacity: 0.45; }
+.evl-chart-dot { fill: var(--aether-color-bg-panel); stroke: var(--evl-kind); stroke-width: 2.5; }
+.evl-strip { display: flex; align-items: flex-end; gap: 1px; height: 54px; padding: 4px; overflow-x: auto; border-radius: var(--aether-radius-control); background: var(--aether-color-bg-inset); }
+.evl-strip > .lab-dim { align-self: center; margin: auto; font-size: var(--aether-font-size-caption); }
+.evl-strip button { all: unset; box-sizing: border-box; flex: 1 0 3px; max-width: 14px; height: 100%; display: flex; align-items: flex-end; cursor: pointer; border-radius: 2px; }
+.evl-strip button i { display: block; width: 100%; border-radius: 2px 2px 0 0; background: var(--evl-kind); opacity: 0.45; transition: opacity 120ms; }
+.evl-strip button:hover i { opacity: 0.8; }
+.evl-strip button[data-top="true"] i { opacity: 0.75; }
+.evl-strip button[aria-selected="true"] { background: var(--aether-color-bg-hover); }
+.evl-strip button[aria-selected="true"] i { opacity: 1; background: var(--aether-color-text); }
+
+/* the bottom-panel table */
+.evl-table { width: 100%; border-collapse: collapse; font-size: var(--aether-font-size-caption); font-variant-numeric: tabular-nums; }
+.evl-table th, .evl-table td { padding: 4px 10px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--aether-color-border); }
+.evl-table th { color: var(--aether-color-text-dim); font-weight: normal; }
+.evl-table th:nth-child(-n+3), .evl-table td:nth-child(-n+3) { text-align: left; }
+.evl-table tr[data-open="true"] td { background: var(--aether-color-bg-hover); }
+.evl-table .evl-crumb { padding: 0; color: var(--aether-color-accent); }
+
+@keyframes evl-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes evl-pulse { 50% { opacity: 0.25; transform: scale(0.7); } }
+@keyframes evl-bob { 50% { transform: translateY(-5px); } }
+@media (prefers-reduced-motion: reduce) {
+  .evl-card, .evl-empty, .evl-empty-art i, .evl-chip[data-status="evolving"]::before { animation: none; }
+  .evl-card, .evl-ring-fill, .evl-strip button i { transition: none; }
+  .evl-card:hover { transform: none; }
+}

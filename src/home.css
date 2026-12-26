@@ -1,0 +1,26 @@
+/* The home page's own layout: the widgets come from Aether UI; these match the suite library's spacing. */
+.lab-home-main { padding: 24px 30px; overflow: auto; display: flex; flex-direction: column; align-items: stretch; min-width: 0; gap: 8px; }
+.lab-home-art { width: 100%; height: 100%; object-fit: contain; }
+.lab-home-start { margin: 18px 0 14px; }
+.lab-home-start h2 { font-size: 16px; margin: 12px 0 10px; display: flex; align-items: center; justify-content: space-between; }
+.lab-home-start h2 small { font-size: 12px; font-weight: 400; color: var(--aether-color-text-faint); }
+.lab-home-start > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.lab-home-start button { display: flex; align-items: center; gap: 12px; padding: 13px 16px; border-radius: 10px;
+  border: 1px solid var(--aether-color-border); background: var(--aether-color-bg-panel); color: var(--aether-color-text); cursor: pointer; text-align: left; font-size: 22px; transition: background 120ms, border-color 120ms; }
+.lab-home-start button:hover:not(:disabled) { background: var(--aether-color-bg-control); border-color: color-mix(in srgb, var(--aether-color-accent) 55%, var(--aether-color-border)); }
+.lab-home-start button:disabled { opacity: .55; cursor: default; }
+.lab-home-start strong { display: block; font: 600 13px system-ui; }
+.lab-home-start small { display: block; font: 11px system-ui; color: var(--aether-color-text-faint); margin-top: 2px; line-height: 1.35; }
+.lab-home-empty { color: var(--aether-color-text-faint); font-size: 13px; }
+.lab-demo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 14px; margin-top: 10px; }
+.lab-demo-card {
+  display: flex; flex-direction: column; gap: 8px; padding: 16px;
+  border-radius: 12px; border: 1px solid var(--aether-color-border); background: var(--aether-color-bg-panel);
+  color: var(--aether-color-text);
+}
+.lab-demo-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.lab-demo-card-head h3 { margin: 0; font-size: 15px; display: inline-flex; align-items: center; gap: 8px; }
+.lab-demo-card p { margin: 0; font-size: 12px; color: var(--aether-color-text-dim); line-height: 1.45; }
+.lab-demo-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
+.lab-demo-tags span { padding: 2px 7px; border-radius: 999px; font-size: 10px; font-family: var(--aether-font-mono); background: var(--aether-color-bg-inset); color: var(--aether-color-text-dim); }
+.lab-demo-foot { margin-top: auto; padding-top: 6px; display: flex; gap: 8px; }

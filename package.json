@@ -1,0 +1,39 @@
+{
+  "name": "aether-lab",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "serve": "vite build && vite preview --host 127.0.0.1 --port 5190 --strictPort",
+    "test": "vitest run",
+    "desktop:start": "electron desktop",
+    "desktop:test": "node --test desktop/server.test.cjs",
+    "desktop:package": "electron-builder --config desktop/electron-builder.json --publish never"
+  },
+  "dependencies": {
+    "@aether/assets": "file:vendor/aether-assets-0.2.0-alpha.32.tgz",
+    "@aether/ui": "file:vendor/aether-ui-0.2.0-alpha.296.tgz",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "45.2.3",
+    "electron-builder": "26.18.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7",
+    "vitest": "^3.2.4"
+  },
+  "overrides": {
+    "@aether/ui": "$@aether/ui",
+    "@aether/assets": "$@aether/assets"
+  }
+}

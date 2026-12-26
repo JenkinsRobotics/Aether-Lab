@@ -1,0 +1,220 @@
+/* Networks catalog: clean Tile View & List View, tier filters, and Architecture Inspector */
+.net-page {
+  flex: 1;
+  min-width: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: auto;
+  padding: 2px;
+}
+.net-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.net-filters {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.net-pill {
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--aether-color-border);
+  background: var(--aether-color-bg-panel);
+  color: var(--aether-color-text-dim);
+  font: 500 12px var(--aether-font-family);
+  cursor: pointer;
+  transition: background 120ms, color 120ms, border-color 120ms;
+}
+.net-pill:hover { background: var(--aether-color-bg-hover); color: var(--aether-color-text); }
+.net-pill[data-on="true"] {
+  background: var(--aether-color-accent);
+  border-color: var(--aether-color-accent);
+  color: var(--aether-color-bg-panel);
+}
+.net-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.net-search {
+  padding: 5px 10px;
+  border-radius: var(--aether-radius-control);
+  border: 1px solid var(--aether-color-border);
+  background: var(--aether-color-bg-inset);
+  color: var(--aether-color-text);
+  font: 12px var(--aether-font-family);
+  min-width: 170px;
+}
+.net-view-toggle {
+  display: inline-flex;
+  border: 1px solid var(--aether-color-border);
+  border-radius: var(--aether-radius-control);
+  overflow: hidden;
+  background: var(--aether-color-bg-panel);
+}
+.net-view-toggle button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 9px;
+  border: 0;
+  background: transparent;
+  color: var(--aether-color-text-dim);
+  font: 500 12px var(--aether-font-family);
+  cursor: pointer;
+}
+.net-view-toggle button[data-on="true"] {
+  background: var(--aether-color-accent);
+  color: var(--aether-color-bg-panel);
+}
+
+/* Tile View */
+.net-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+  gap: 12px;
+}
+.net-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 14px;
+  border-radius: var(--aether-radius-panel);
+  border: 1px solid var(--aether-color-border);
+  background: var(--aether-color-bg-panel);
+  transition: border-color 140ms, transform 140ms;
+}
+.net-tile:hover {
+  border-color: color-mix(in srgb, var(--aether-color-accent) 60%, var(--aether-color-border));
+}
+.net-tile-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.net-tile-head h3 { margin: 0; font-size: 14px; line-height: 1.25; }
+.net-tier {
+  flex: none;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--aether-color-border);
+  color: var(--aether-color-text-dim);
+}
+.net-tier[data-tier="simple"] { color: var(--aether-color-text); }
+.net-tier[data-tier="trinary"] { color: var(--aether-color-accent); border-color: color-mix(in srgb, var(--aether-color-accent) 45%, transparent); }
+.net-tier[data-tier="bio"] { color: var(--aether-color-ok); border-color: color-mix(in srgb, var(--aether-color-ok) 45%, transparent); }
+.net-tier[data-tier="frontier"] { color: #c084fc; border-color: rgba(192, 132, 252, 0.45); }
+
+.net-mini-svg {
+  width: 100%;
+  height: 62px;
+  border-radius: var(--aether-radius-control);
+  background: var(--aether-color-bg-inset);
+  border: 1px solid color-mix(in srgb, var(--aether-color-border) 55%, transparent);
+}
+.net-tile-desc {
+  margin: 0;
+  font-size: 12px;
+  color: var(--aether-color-text-dim);
+  line-height: 1.4;
+}
+.net-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 11px;
+  font-family: var(--aether-font-mono);
+  color: var(--aether-color-text-dim);
+}
+.net-meta span {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--aether-color-bg-inset);
+}
+.net-metric {
+  font-size: 11px;
+  color: var(--aether-color-ok);
+  font-weight: 500;
+}
+.net-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+}
+
+/* List View */
+.net-list-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--aether-color-border);
+  border-radius: var(--aether-radius-panel);
+  background: var(--aether-color-bg-panel);
+}
+.net-list {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.net-list th, .net-list td {
+  padding: 9px 10px;
+  text-align: left;
+  border-bottom: 1px solid color-mix(in srgb, var(--aether-color-border) 65%, transparent);
+  vertical-align: middle;
+}
+.net-list th {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--aether-color-text-dim);
+  background: var(--aether-color-bg-inset);
+  white-space: nowrap;
+}
+.net-list tr:last-child td { border-bottom: 0; }
+.net-list tbody tr:hover { background: var(--aether-color-bg-hover); }
+.net-list-name { display: flex; flex-direction: column; gap: 2px; }
+.net-list-name small { color: var(--aether-color-text-dim); font-size: 11px; }
+.net-list-actions { display: flex; gap: 6px; white-space: nowrap; }
+
+/* Single Network Inspector view */
+.net-inspect {
+  flex: 1;
+  min-width: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.net-inspect-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  border-radius: var(--aether-radius-panel);
+  border: 1px solid var(--aether-color-border);
+  background: var(--aether-color-bg-panel);
+}
+.net-inspect-title { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.net-inspect-title h2 { margin: 0; font-size: 17px; }
+.net-inspect-stage { flex: 1; min-height: 280px; display: flex; }
+.net-traits { display: flex; gap: 6px; flex-wrap: wrap; }
+.net-traits span {
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  background: var(--aether-color-bg-inset);
+  border: 1px solid var(--aether-color-border);
+  color: var(--aether-color-text-dim);
+}

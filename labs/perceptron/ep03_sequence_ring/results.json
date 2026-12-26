@@ -1,0 +1,543 @@
+{
+ "A": {
+  "forward": {
+   "pulse_rate": 0.6,
+   "order": "ABCDABCDABCDABCDAB",
+   "ms_per_step": 34.11764705882353
+  },
+  "forward, slow": {
+   "pulse_rate": 0.35,
+   "order": "BCDABCDABCDA",
+   "ms_per_step": 71.81818181818181
+  },
+  "hold": {
+   "pulse_rate": 0,
+   "order": "A",
+   "ms_per_step": null
+  },
+  "reverse": {
+   "pulse_rate": 0.6,
+   "order": "ADCBADCBADCBADCBAD",
+   "ms_per_step": 33.8235294117647
+  },
+  "reverse, slow": {
+   "pulse_rate": 0.35,
+   "order": "DCBADCBADCBA",
+   "ms_per_step": 68.63636363636364
+  },
+  "forward, fast": {
+   "pulse_rate": 0.7,
+   "order": "ABCDABCDABCDABCDABCDA",
+   "ms_per_step": 24.75
+  }
+ },
+ "B": [
+  {
+   "pulse_rate": 0.3,
+   "in_order": true,
+   "steps": 14,
+   "ms_per_step": 100.71428571428571,
+   "two_on": 0.11933333333333333,
+   "none_on": 0.0033333333333333335
+  },
+  {
+   "pulse_rate": 0.35,
+   "in_order": true,
+   "steps": 19,
+   "ms_per_step": 75.52631578947368,
+   "two_on": 0.08133333333333333,
+   "none_on": 0.0033333333333333335
+  },
+  {
+   "pulse_rate": 0.4,
+   "in_order": true,
+   "steps": 24,
+   "ms_per_step": 61.666666666666664,
+   "two_on": 0.09066666666666667,
+   "none_on": 0.0033333333333333335
+  },
+  {
+   "pulse_rate": 0.45,
+   "in_order": true,
+   "steps": 28,
+   "ms_per_step": 52.142857142857146,
+   "two_on": 0.10066666666666667,
+   "none_on": 0.0033333333333333335
+  },
+  {
+   "pulse_rate": 0.5,
+   "in_order": true,
+   "steps": 33,
+   "ms_per_step": 45.15151515151515,
+   "two_on": 0.11066666666666666,
+   "none_on": 0.0033333333333333335
+  },
+  {
+   "pulse_rate": 0.55,
+   "in_order": true,
+   "steps": 38,
+   "ms_per_step": 38.94736842105263,
+   "two_on": 0.144,
+   "none_on": 0.0033333333333333335
+  },
+  {
+   "pulse_rate": 0.6,
+   "in_order": true,
+   "steps": 44,
+   "ms_per_step": 33.63636363636363,
+   "two_on": 0.176,
+   "none_on": 0.0033333333333333335
+  },
+  {
+   "pulse_rate": 0.65,
+   "in_order": true,
+   "steps": 51,
+   "ms_per_step": 28.92156862745098,
+   "two_on": 0.22133333333333333,
+   "none_on": 0.0033333333333333335
+  },
+  {
+   "pulse_rate": 0.7,
+   "in_order": true,
+   "steps": 62,
+   "ms_per_step": 23.951612903225808,
+   "two_on": 0.4573333333333333,
+   "none_on": 0.0033333333333333335
+  },
+  {
+   "pulse_rate": 0.8,
+   "in_order": false,
+   "steps": 6,
+   "ms_per_step": 28.333333333333332,
+   "two_on": 0.9553333333333334,
+   "none_on": 0.0033333333333333335
+  }
+ ],
+ "C": {
+  "0.0": {
+   "in_order": 9,
+   "rows": [
+    {
+     "pulse_rate": 0.3,
+     "in_order": true,
+     "steps": 14,
+     "ms_per_step": 100.71428571428571,
+     "two_on": 0.11933333333333333,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.35,
+     "in_order": true,
+     "steps": 19,
+     "ms_per_step": 75.52631578947368,
+     "two_on": 0.08133333333333333,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.4,
+     "in_order": true,
+     "steps": 24,
+     "ms_per_step": 61.666666666666664,
+     "two_on": 0.09066666666666667,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.45,
+     "in_order": true,
+     "steps": 28,
+     "ms_per_step": 52.142857142857146,
+     "two_on": 0.10066666666666667,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.5,
+     "in_order": true,
+     "steps": 33,
+     "ms_per_step": 45.15151515151515,
+     "two_on": 0.11066666666666666,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.55,
+     "in_order": true,
+     "steps": 38,
+     "ms_per_step": 38.94736842105263,
+     "two_on": 0.144,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.6,
+     "in_order": true,
+     "steps": 44,
+     "ms_per_step": 33.63636363636363,
+     "two_on": 0.176,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.65,
+     "in_order": true,
+     "steps": 51,
+     "ms_per_step": 28.92156862745098,
+     "two_on": 0.22133333333333333,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.7,
+     "in_order": true,
+     "steps": 62,
+     "ms_per_step": 23.951612903225808,
+     "two_on": 0.4573333333333333,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.8,
+     "in_order": false,
+     "steps": 6,
+     "ms_per_step": 28.333333333333332,
+     "two_on": 0.9553333333333334,
+     "none_on": 0.0033333333333333335
+    }
+   ]
+  },
+  "0.11": {
+   "in_order": 8,
+   "rows": [
+    {
+     "pulse_rate": 0.3,
+     "in_order": true,
+     "steps": 14,
+     "ms_per_step": 104.28571428571429,
+     "two_on": 0.11733333333333333,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.35,
+     "in_order": true,
+     "steps": 19,
+     "ms_per_step": 76.05263157894737,
+     "two_on": 0.096,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.4,
+     "in_order": true,
+     "steps": 24,
+     "ms_per_step": 61.458333333333336,
+     "two_on": 0.09,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.45,
+     "in_order": true,
+     "steps": 28,
+     "ms_per_step": 51.607142857142854,
+     "two_on": 0.10466666666666667,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.5,
+     "in_order": true,
+     "steps": 33,
+     "ms_per_step": 44.84848484848485,
+     "two_on": 0.12666666666666668,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.55,
+     "in_order": true,
+     "steps": 38,
+     "ms_per_step": 38.94736842105263,
+     "two_on": 0.14266666666666666,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.6,
+     "in_order": true,
+     "steps": 44,
+     "ms_per_step": 33.75,
+     "two_on": 0.174,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.65,
+     "in_order": true,
+     "steps": 51,
+     "ms_per_step": 28.823529411764707,
+     "two_on": 0.23133333333333334,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.7,
+     "in_order": false,
+     "steps": 37,
+     "ms_per_step": 25.0,
+     "two_on": 0.7433333333333333,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.8,
+     "in_order": false,
+     "steps": 6,
+     "ms_per_step": 28.333333333333332,
+     "two_on": 0.9593333333333334,
+     "none_on": 0.0033333333333333335
+    }
+   ]
+  },
+  "0.22": {
+   "in_order": 8,
+   "rows": [
+    {
+     "pulse_rate": 0.3,
+     "in_order": true,
+     "steps": 13,
+     "ms_per_step": 107.3076923076923,
+     "two_on": 0.08866666666666667,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.35,
+     "in_order": true,
+     "steps": 18,
+     "ms_per_step": 78.88888888888889,
+     "two_on": 0.08266666666666667,
+     "none_on": 0.004
+    },
+    {
+     "pulse_rate": 0.4,
+     "in_order": true,
+     "steps": 24,
+     "ms_per_step": 62.083333333333336,
+     "two_on": 0.08933333333333333,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.45,
+     "in_order": true,
+     "steps": 29,
+     "ms_per_step": 51.206896551724135,
+     "two_on": 0.10733333333333334,
+     "none_on": 0.0026666666666666666
+    },
+    {
+     "pulse_rate": 0.5,
+     "in_order": true,
+     "steps": 33,
+     "ms_per_step": 45.15151515151515,
+     "two_on": 0.12866666666666668,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.55,
+     "in_order": true,
+     "steps": 38,
+     "ms_per_step": 38.68421052631579,
+     "two_on": 0.146,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.6,
+     "in_order": true,
+     "steps": 44,
+     "ms_per_step": 33.75,
+     "two_on": 0.17666666666666667,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.65,
+     "in_order": true,
+     "steps": 51,
+     "ms_per_step": 28.92156862745098,
+     "two_on": 0.22466666666666665,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.7,
+     "in_order": false,
+     "steps": 20,
+     "ms_per_step": 27.75,
+     "two_on": 0.862,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.8,
+     "in_order": false,
+     "steps": 6,
+     "ms_per_step": 29.166666666666668,
+     "two_on": 0.96,
+     "none_on": 0.0033333333333333335
+    }
+   ]
+  },
+  "0.44": {
+   "in_order": 8,
+   "rows": [
+    {
+     "pulse_rate": 0.3,
+     "in_order": true,
+     "steps": 13,
+     "ms_per_step": 108.46153846153847,
+     "two_on": 0.13,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.35,
+     "in_order": true,
+     "steps": 18,
+     "ms_per_step": 79.44444444444444,
+     "two_on": 0.11733333333333333,
+     "none_on": 0.004666666666666667
+    },
+    {
+     "pulse_rate": 0.4,
+     "in_order": true,
+     "steps": 24,
+     "ms_per_step": 61.666666666666664,
+     "two_on": 0.11,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.45,
+     "in_order": true,
+     "steps": 29,
+     "ms_per_step": 50.51724137931034,
+     "two_on": 0.12466666666666666,
+     "none_on": 0.0026666666666666666
+    },
+    {
+     "pulse_rate": 0.5,
+     "in_order": true,
+     "steps": 32,
+     "ms_per_step": 45.46875,
+     "two_on": 0.132,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.55,
+     "in_order": true,
+     "steps": 37,
+     "ms_per_step": 39.86486486486486,
+     "two_on": 0.15333333333333332,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.6,
+     "in_order": true,
+     "steps": 44,
+     "ms_per_step": 33.75,
+     "two_on": 0.19,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.65,
+     "in_order": true,
+     "steps": 51,
+     "ms_per_step": 29.313725490196077,
+     "two_on": 0.232,
+     "none_on": 0.0026666666666666666
+    },
+    {
+     "pulse_rate": 0.7,
+     "in_order": false,
+     "steps": 20,
+     "ms_per_step": 27.75,
+     "two_on": 0.8613333333333333,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.8,
+     "in_order": false,
+     "steps": 6,
+     "ms_per_step": 30.0,
+     "two_on": 0.9606666666666667,
+     "none_on": 0.004
+    }
+   ]
+  },
+  "0.89": {
+   "in_order": 0,
+   "rows": [
+    {
+     "pulse_rate": 0.3,
+     "in_order": false,
+     "steps": 24,
+     "ms_per_step": 62.291666666666664,
+     "two_on": 0.832,
+     "none_on": 0.0026666666666666666
+    },
+    {
+     "pulse_rate": 0.35,
+     "in_order": false,
+     "steps": 29,
+     "ms_per_step": 50.689655172413794,
+     "two_on": 0.9113333333333333,
+     "none_on": 0.006666666666666667
+    },
+    {
+     "pulse_rate": 0.4,
+     "in_order": false,
+     "steps": 43,
+     "ms_per_step": 34.651162790697676,
+     "two_on": 0.754,
+     "none_on": 0.004666666666666667
+    },
+    {
+     "pulse_rate": 0.45,
+     "in_order": false,
+     "steps": 43,
+     "ms_per_step": 34.41860465116279,
+     "two_on": 0.68,
+     "none_on": 0.0026666666666666666
+    },
+    {
+     "pulse_rate": 0.5,
+     "in_order": false,
+     "steps": 46,
+     "ms_per_step": 30.652173913043477,
+     "two_on": 0.6526666666666666,
+     "none_on": 0.028666666666666667
+    },
+    {
+     "pulse_rate": 0.55,
+     "in_order": false,
+     "steps": 49,
+     "ms_per_step": 25.510204081632654,
+     "two_on": 0.7766666666666666,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.6,
+     "in_order": false,
+     "steps": 48,
+     "ms_per_step": 28.645833333333332,
+     "two_on": 0.668,
+     "none_on": 0.004
+    },
+    {
+     "pulse_rate": 0.65,
+     "in_order": false,
+     "steps": 14,
+     "ms_per_step": 27.857142857142858,
+     "two_on": 0.966,
+     "none_on": 0.002
+    },
+    {
+     "pulse_rate": 0.7,
+     "in_order": false,
+     "steps": 9,
+     "ms_per_step": 28.88888888888889,
+     "two_on": 0.9506666666666667,
+     "none_on": 0.0033333333333333335
+    },
+    {
+     "pulse_rate": 0.8,
+     "in_order": false,
+     "steps": 7,
+     "ms_per_step": 26.428571428571427,
+     "two_on": 0.978,
+     "none_on": 0.004
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+/* Games: Worm - "Watch evolution build a brain". */
+.evo-chart { width: calc(100% - 24px); height: 140px; margin: 2px 12px 0; display: block; }
+.evo-table { width: 100%; border-collapse: collapse; font-size: var(--aether-font-size-caption); }
+.evo-table th, .evo-table td { padding: 3px 8px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--aether-color-border); }
+.evo-table th { position: sticky; top: -8px; background: var(--aether-color-bg-panel); color: var(--aether-color-text-dim); font-weight: normal; }
+.evo-table th:nth-child(-n+2), .evo-table td:nth-child(-n+2), .evo-table th:last-child, .evo-table td:last-child { text-align: left; }
+.evo-table tr[data-live="true"] td { background: var(--aether-color-bg-hover); font-weight: 600; }
+.evo-table tr[data-live="true"] td:nth-child(2) { color: var(--aether-color-accent); }
+.evo-strip { font-family: var(--aether-font-mono); white-space: pre; letter-spacing: 0; color: var(--aether-color-accent); }
+tr:not([data-live="true"]) .evo-strip { color: var(--aether-color-text-dim); }

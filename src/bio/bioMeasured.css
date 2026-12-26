@@ -1,0 +1,10 @@
+/* Bio-Perceptron lessons 9 to 12: the measured tables under the firing view. */
+.biom-scroll { flex: none; max-height: 216px; overflow: auto; border: 1px solid var(--aether-color-border); border-radius: var(--aether-radius-control); background: var(--aether-color-bg-panel); }
+.biom-table { width: 100%; border-collapse: collapse; font-size: var(--aether-font-size-caption); }
+.biom-table th, .biom-table td { padding: 3px 6px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--aether-color-border); }
+.biom-table th { position: sticky; top: 0; background: var(--aether-color-bg-panel); color: var(--aether-color-text-dim); font-weight: normal; }
+.biom-table th:first-child, .biom-table td:first-child { text-align: left; white-space: normal; }
+.biom-table [data-on="true"] { background: var(--aether-color-bg-hover); }
+.biom-table tr[data-pick] { cursor: pointer; }
+.biom-table tr[data-pick="true"] td { background: var(--aether-color-bg-hover); font-weight: 600; }
+.biom-list { display: flex; flex-direction: column; gap: 4px; font-size: var(--aether-font-size-caption); }

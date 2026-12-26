@@ -1,0 +1,39 @@
+evolved plastic, capacitor, level, 4 ticks, seed 2: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 399 / 434 / 429   (1313 s)
+evolved plastic, capacitor, level, 4 ticks, seed 0: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 447 / 441 / 508   (1314 s)
+evolved plastic, capacitor, level, 4 ticks, seed 1: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 407 / 460 / 480   (1354 s)
+evolved plastic, instant, level, 4 ticks, seed 0: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 438 / 592 / 953   (1942 s)
+evolved fixed, capacitor, level, 4 ticks, seed 0: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 447 / 432 / 460   (2415 s)
+evolved plastic, instant, level, 4 ticks, seed 1: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 434 / 874 / 792   (2526 s)
+evolved fixed, capacitor, level, 4 ticks, seed 1: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 399 / 517 / 678   (2721 s)
+evolved fixed, capacitor, level, 4 ticks, seed 2: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 399 / 512 / 548   (3147 s)
+evolved plastic, instant, level, 4 ticks, seed 2: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 430 / 535 / 789   (3275 s)
+evolved fixed, instant, level, 4 ticks, seed 0: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 438 / 880 / 1072   (4222 s)
+evolved fixed, instant, level, 4 ticks, seed 1: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 434 / 750 / 745   (4237 s)
+evolved fixed, instant, level, 4 ticks, seed 2: best snake's mean moves lived in training (of 1500), generation 1 / 100 / 200: 437 / 811 / 1020   (4326 s)
+per game, mean of 200 games the evolution never saw (at most 6000 moves), real Universal neurons
+  brain                                      seed moves lived  health   food  bonus  poison   poison share of meals: 1st / 2nd-3rd / later  synapses changed   batched copy agrees
+  hand rule (is told what each item is)         -        2087    90.3   29.8   12.7    0.49                               0% /   1% /   1%
+  plastic, capacitor, level, 4 ticks            0         456    54.7    0.4    0.1    0.33                              41% /  11% /   -     5.8 of  91      200 of 200
+  plastic, capacitor, level, 4 ticks            1         464    53.0    0.4    0.1    0.26                              40% /  19% /   -     2.3 of 100      200 of 200
+  plastic, capacitor, level, 4 ticks            2         398    52.4    0.1    0.1    0.10                              40% /   0% /   -     1.4 of  81      200 of 200
+  plastic, instant, level, 4 ticks              0         772    61.5    1.7    0.9    0.53                              32% /  18% /   3%    1.0 of  88      200 of 200
+  plastic, instant, level, 4 ticks              1         740    57.9    1.9    0.6    0.49                              30% /  18% /   6%    0.1 of  92      200 of 200
+  plastic, instant, level, 4 ticks              2         645    55.6    0.8    0.3    0.32                              33% /  11% /   0%    0.6 of  84      200 of 200
+  fixed, capacitor, level, 4 ticks              0         406    50.8    0.1    0.0    0.08                              56% / 100% /   -     0.0 of   0      200 of 200
+  fixed, capacitor, level, 4 ticks              1         517    60.2    0.9    0.2    0.54                              41% /  25% /  10%    0.0 of   0      200 of 200
+  fixed, capacitor, level, 4 ticks              2         446    52.6    0.3    0.1    0.24                              41% /  26% /   -     0.0 of   0      200 of 200
+  fixed, instant, level, 4 ticks                0         953    60.5    2.5    0.8    0.47                              35% /  12% /   2%    0.0 of   0      200 of 200
+  fixed, instant, level, 4 ticks                1         890    61.1    2.3    0.7    0.51                              37% /  13% /   3%    0.0 of   0      200 of 200
+  fixed, instant, level, 4 ticks                2         838    61.5    1.7    0.9    0.49                              33% /  15% /   2%    0.0 of   0      200 of 200
+THE SWAP TEST - at move 2000 food and poison trade colours; the best seed of each brain
+  brain                                      seed moves lived     poison share before: 1st / 2nd-3rd / later      after the swap: 1st / 2nd-3rd / later
+  plastic, capacitor, level, 4 ticks            1         464                              40% /  19% /   -                            -  /   -  /   - 
+  plastic, instant, level, 4 ticks              0         761                              32% /  18% /   3%                         100% / 100% /   - 
+  fixed, capacitor, level, 4 ticks              1         517                              41% /  25% /  10%                           -  /   -  /   - 
+  fixed, instant, level, 4 ticks                0         903                              35% /  12% /   1%                          95% / 100% /   - 
+WHAT THE COMMAND NEURONS FOLLOW - the thing each one's output matches best, and how closely (-1 to +1), swap-test games
+  plastic, capacitor, level, 4 ticks: health -0.21;  food is blue +0.11;  health -0.31;  health +0.44;  health -0.44;  health +0.23
+  plastic, instant, level, 4 ticks: health +0.12;  health +0.30;  moves since a meal -0.13;  moves since a meal +0.15;  moves since a meal -0.24;  poison is purple +0.03
+  fixed, capacitor, level, 4 ticks: health +0.37;  health +0.19;  cannot move -0.07;  health -0.17;  food is purple -0.04;  health -0.34
+  fixed, instant, level, 4 ticks: health +0.12;  moves since a meal +0.12;  food is purple -0.13;  health +0.27;  moves since a meal -0.11;  poison is purple +0.14
+-> results.json

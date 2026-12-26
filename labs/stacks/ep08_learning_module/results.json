@@ -1,0 +1,10320 @@
+{
+ "tictactoe trial 500": {
+  "games": 500,
+  "test": 2000,
+  "lives": [
+   {
+    "arm": "cells",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 41.0,
+      "draw": 20.0,
+      "loss": 39.0
+     },
+     "300": {
+      "win": 55.5,
+      "draw": 10.5,
+      "loss": 34.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 68.6,
+      "draw": 9.65,
+      "loss": 21.75
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 39.95,
+      "loss": 60.05
+     }
+    },
+    "flipped": {
+     "win": 35.05,
+     "draw": 10.35,
+     "loss": 54.6
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 23221,
+    "updates_per_game": 46.442
+   },
+   {
+    "arm": "cells",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 50.0,
+      "draw": 15.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 48.5,
+      "draw": 7.5,
+      "loss": 44.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 42.6,
+      "draw": 12.65,
+      "loss": 44.75
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 1.6,
+      "loss": 98.4
+     }
+    },
+    "flipped": {
+     "win": 44.05,
+     "draw": 11.25,
+     "loss": 44.7
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 21889,
+    "updates_per_game": 43.778
+   },
+   {
+    "arm": "cells",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 48.0,
+      "draw": 15.0,
+      "loss": 37.0
+     },
+     "300": {
+      "win": 45.0,
+      "draw": 18.0,
+      "loss": 37.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 50.75,
+      "draw": 19.7,
+      "loss": 29.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 27.7,
+      "loss": 72.3
+     }
+    },
+    "flipped": {
+     "win": 25.75,
+     "draw": 13.65,
+     "loss": 60.6
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 22743,
+    "updates_per_game": 45.486
+   },
+   {
+    "arm": "cells",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 21.0,
+      "loss": 79.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 20.5,
+      "loss": 79.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 32.75,
+      "draw": 14.5,
+      "loss": 52.75
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 13.45,
+      "loss": 86.55
+     }
+    },
+    "flipped": {
+     "win": 43.2,
+     "draw": 18.35,
+     "loss": 38.45
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 19752,
+    "updates_per_game": 39.504
+   },
+   {
+    "arm": "cells",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 24.0,
+      "loss": 76.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 30.0,
+      "loss": 70.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 35.8,
+      "draw": 28.75,
+      "loss": 35.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 42.35,
+      "loss": 57.65
+     }
+    },
+    "flipped": {
+     "win": 33.6,
+     "draw": 26.75,
+     "loss": 39.65
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 20544,
+    "updates_per_game": 41.088
+   },
+   {
+    "arm": "cells",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 16.0,
+      "loss": 84.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 21.5,
+      "loss": 78.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 36.25,
+      "draw": 28.8,
+      "loss": 34.95
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 52.8,
+      "loss": 47.2
+     }
+    },
+    "flipped": {
+     "win": 29.1,
+     "draw": 32.25,
+     "loss": 38.65
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 19421,
+    "updates_per_game": 38.842
+   },
+   {
+    "arm": "lines",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 66.0,
+      "draw": 13.0,
+      "loss": 21.0
+     },
+     "300": {
+      "win": 81.5,
+      "draw": 7.5,
+      "loss": 11.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 84.95,
+      "draw": 5.05,
+      "loss": 10.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 16.1,
+      "loss": 83.9
+     }
+    },
+    "flipped": {
+     "win": 11.6,
+     "draw": 13.8,
+     "loss": 74.6
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 24990,
+    "updates_per_game": 49.98
+   },
+   {
+    "arm": "lines",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 68.0,
+      "draw": 6.0,
+      "loss": 26.0
+     },
+     "300": {
+      "win": 78.5,
+      "draw": 7.5,
+      "loss": 14.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 80.2,
+      "draw": 6.15,
+      "loss": 13.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 17.45,
+      "loss": 82.55
+     }
+    },
+    "flipped": {
+     "win": 25.45,
+     "draw": 12.2,
+     "loss": 62.35
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 24025,
+    "updates_per_game": 48.05
+   },
+   {
+    "arm": "lines",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 61.0,
+      "draw": 13.0,
+      "loss": 26.0
+     },
+     "300": {
+      "win": 71.0,
+      "draw": 10.0,
+      "loss": 19.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 81.2,
+      "draw": 10.4,
+      "loss": 8.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 61.15,
+      "loss": 38.85
+     }
+    },
+    "flipped": {
+     "win": 21.3,
+     "draw": 9.2,
+     "loss": 69.5
+    },
+    "entries": 207,
+    "pairs": 0,
+    "updates": 24637,
+    "updates_per_game": 49.274
+   },
+   {
+    "arm": "lines",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 31.0,
+      "loss": 69.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 51.0,
+      "loss": 49.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 38.5,
+      "draw": 47.7,
+      "loss": 13.8
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 72.55,
+      "loss": 27.45
+     }
+    },
+    "flipped": {
+     "win": 39.55,
+     "draw": 1.2,
+     "loss": 59.25
+    },
+    "entries": 200,
+    "pairs": 0,
+    "updates": 29063,
+    "updates_per_game": 58.126
+   },
+   {
+    "arm": "lines",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 37.0,
+      "loss": 63.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 49.5,
+      "loss": 50.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 42.15,
+      "draw": 47.8,
+      "loss": 10.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 75.9,
+      "loss": 24.1
+     }
+    },
+    "flipped": {
+     "win": 25.0,
+     "draw": 2.3,
+     "loss": 72.7
+    },
+    "entries": 200,
+    "pairs": 0,
+    "updates": 29428,
+    "updates_per_game": 58.856
+   },
+   {
+    "arm": "lines",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 32.0,
+      "loss": 68.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 42.0,
+      "loss": 58.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 44.3,
+      "draw": 43.7,
+      "loss": 12.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 71.8,
+      "loss": 28.2
+     }
+    },
+    "flipped": {
+     "win": 37.5,
+     "draw": 4.65,
+     "loss": 57.85
+    },
+    "entries": 200,
+    "pairs": 0,
+    "updates": 28592,
+    "updates_per_game": 57.184
+   },
+   {
+    "arm": "board",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 50.0,
+      "draw": 11.0,
+      "loss": 39.0
+     },
+     "300": {
+      "win": 59.5,
+      "draw": 6.0,
+      "loss": 34.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 57.7,
+      "draw": 13.0,
+      "loss": 29.3
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 21.0,
+      "loss": 79.0
+     }
+    },
+    "flipped": {
+     "win": 30.55,
+     "draw": 12.3,
+     "loss": 57.15
+    },
+    "entries": 835,
+    "pairs": 0,
+    "updates": 3032,
+    "updates_per_game": 6.064
+   },
+   {
+    "arm": "board",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 59.0,
+      "draw": 6.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 53.5,
+      "draw": 11.0,
+      "loss": 35.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 67.05,
+      "draw": 7.2,
+      "loss": 25.75
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 12.4,
+      "loss": 87.6
+     }
+    },
+    "flipped": {
+     "win": 34.9,
+     "draw": 8.2,
+     "loss": 56.9
+    },
+    "entries": 846,
+    "pairs": 0,
+    "updates": 2961,
+    "updates_per_game": 5.922
+   },
+   {
+    "arm": "board",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 59.0,
+      "draw": 7.0,
+      "loss": 34.0
+     },
+     "300": {
+      "win": 50.0,
+      "draw": 14.0,
+      "loss": 36.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 67.05,
+      "draw": 10.4,
+      "loss": 22.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 21.35,
+      "loss": 78.65
+     }
+    },
+    "flipped": {
+     "win": 30.5,
+     "draw": 14.4,
+     "loss": 55.1
+    },
+    "entries": 820,
+    "pairs": 0,
+    "updates": 2941,
+    "updates_per_game": 5.882
+   },
+   {
+    "arm": "board",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 16.0,
+      "loss": 84.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 19.5,
+      "loss": 80.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 52.25,
+      "draw": 13.2,
+      "loss": 34.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 49.15,
+      "loss": 50.85
+     }
+    },
+    "flipped": {
+     "win": 40.65,
+     "draw": 8.95,
+     "loss": 50.4
+    },
+    "entries": 821,
+    "pairs": 0,
+    "updates": 1857,
+    "updates_per_game": 3.714
+   },
+   {
+    "arm": "board",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 14.0,
+      "loss": 86.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 16.0,
+      "loss": 84.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 46.7,
+      "draw": 15.45,
+      "loss": 37.85
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 40.6,
+      "loss": 59.4
+     }
+    },
+    "flipped": {
+     "win": 41.05,
+     "draw": 10.45,
+     "loss": 48.5
+    },
+    "entries": 833,
+    "pairs": 0,
+    "updates": 1910,
+    "updates_per_game": 3.82
+   },
+   {
+    "arm": "board",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 22.0,
+      "loss": 78.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 23.0,
+      "loss": 77.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 49.05,
+      "draw": 16.3,
+      "loss": 34.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 50.4,
+      "loss": 49.6
+     }
+    },
+    "flipped": {
+     "win": 35.05,
+     "draw": 10.55,
+     "loss": 54.4
+    },
+    "entries": 805,
+    "pairs": 0,
+    "updates": 1796,
+    "updates_per_game": 3.592
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 60.0,
+      "draw": 16.0,
+      "loss": 24.0
+     },
+     "300": {
+      "win": 74.5,
+      "draw": 8.5,
+      "loss": 17.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 81.05,
+      "draw": 8.85,
+      "loss": 10.1
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 63.75,
+      "loss": 36.25
+     }
+    },
+    "flipped": {
+     "win": 21.35,
+     "draw": 10.9,
+     "loss": 67.75
+    },
+    "entries": 234,
+    "pairs": 0,
+    "updates": 44735,
+    "updates_per_game": 89.47
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 60.0,
+      "draw": 12.0,
+      "loss": 28.0
+     },
+     "300": {
+      "win": 66.5,
+      "draw": 11.5,
+      "loss": 22.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 82.8,
+      "draw": 6.35,
+      "loss": 10.85
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 33.75,
+      "loss": 66.25
+     }
+    },
+    "flipped": {
+     "win": 28.0,
+     "draw": 9.15,
+     "loss": 62.85
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 47330,
+    "updates_per_game": 94.66
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 68.0,
+      "draw": 9.0,
+      "loss": 23.0
+     },
+     "300": {
+      "win": 68.5,
+      "draw": 12.0,
+      "loss": 19.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 66.95,
+      "draw": 10.0,
+      "loss": 23.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 18.45,
+      "loss": 81.55
+     }
+    },
+    "flipped": {
+     "win": 22.1,
+     "draw": 14.45,
+     "loss": 63.45
+    },
+    "entries": 234,
+    "pairs": 0,
+    "updates": 47164,
+    "updates_per_game": 94.328
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 31.0,
+      "loss": 69.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 44.0,
+      "loss": 56.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 31.85,
+      "draw": 41.9,
+      "loss": 26.25
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 62.95,
+      "loss": 37.05
+     }
+    },
+    "flipped": {
+     "win": 36.1,
+     "draw": 15.35,
+     "loss": 48.55
+    },
+    "entries": 227,
+    "pairs": 0,
+    "updates": 51402,
+    "updates_per_game": 102.804
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 19.0,
+      "loss": 81.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 42.5,
+      "loss": 57.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 48.7,
+      "draw": 32.45,
+      "loss": 18.85
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 56.4,
+      "loss": 43.6
+     }
+    },
+    "flipped": {
+     "win": 32.0,
+     "draw": 6.95,
+     "loss": 61.05
+    },
+    "entries": 227,
+    "pairs": 0,
+    "updates": 49752,
+    "updates_per_game": 99.504
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 30.0,
+      "loss": 70.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 39.0,
+      "loss": 61.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 35.65,
+      "draw": 40.95,
+      "loss": 23.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 43.15,
+      "loss": 56.85
+     }
+    },
+    "flipped": {
+     "win": 29.1,
+     "draw": 3.9,
+     "loss": 67.0
+    },
+    "entries": 227,
+    "pairs": 0,
+    "updates": 50455,
+    "updates_per_game": 100.91
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 66.0,
+      "draw": 11.0,
+      "loss": 23.0
+     },
+     "300": {
+      "win": 69.0,
+      "draw": 7.0,
+      "loss": 24.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 71.45,
+      "draw": 11.75,
+      "loss": 16.8
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 33.35,
+      "loss": 66.65
+     }
+    },
+    "flipped": {
+     "win": 13.8,
+     "draw": 9.45,
+     "loss": 76.75
+    },
+    "entries": 1125,
+    "pairs": 0,
+    "updates": 49672,
+    "updates_per_game": 99.344
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 70.0,
+      "draw": 7.0,
+      "loss": 23.0
+     },
+     "300": {
+      "win": 65.5,
+      "draw": 12.0,
+      "loss": 22.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 78.05,
+      "draw": 12.5,
+      "loss": 9.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 13.55,
+      "loss": 86.45
+     }
+    },
+    "flipped": {
+     "win": 16.35,
+     "draw": 20.5,
+     "loss": 63.15
+    },
+    "entries": 1074,
+    "pairs": 0,
+    "updates": 48527,
+    "updates_per_game": 97.054
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 62.0,
+      "draw": 8.0,
+      "loss": 30.0
+     },
+     "300": {
+      "win": 64.0,
+      "draw": 11.0,
+      "loss": 25.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 84.55,
+      "draw": 7.2,
+      "loss": 8.25
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 9.05,
+      "loss": 90.95
+     }
+    },
+    "flipped": {
+     "win": 19.7,
+     "draw": 10.65,
+     "loss": 69.65
+    },
+    "entries": 1150,
+    "pairs": 0,
+    "updates": 50076,
+    "updates_per_game": 100.152
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 29.0,
+      "loss": 71.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 44.0,
+      "loss": 56.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 48.85,
+      "draw": 36.25,
+      "loss": 14.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 68.1,
+      "loss": 31.9
+     }
+    },
+    "flipped": {
+     "win": 25.2,
+     "draw": 11.95,
+     "loss": 62.85
+    },
+    "entries": 777,
+    "pairs": 0,
+    "updates": 55560,
+    "updates_per_game": 111.12
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 36.0,
+      "loss": 64.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 45.0,
+      "loss": 55.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 36.65,
+      "draw": 39.4,
+      "loss": 23.95
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 61.4,
+      "loss": 38.6
+     }
+    },
+    "flipped": {
+     "win": 43.75,
+     "draw": 11.6,
+     "loss": 44.65
+    },
+    "entries": 675,
+    "pairs": 0,
+    "updates": 56950,
+    "updates_per_game": 113.9
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 42.0,
+      "loss": 58.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 40.0,
+      "loss": 60.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 42.8,
+      "draw": 39.85,
+      "loss": 17.35
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 70.2,
+      "loss": 29.8
+     }
+    },
+    "flipped": {
+     "win": 32.0,
+     "draw": 10.9,
+     "loss": 57.1
+    },
+    "entries": 756,
+    "pairs": 0,
+    "updates": 55951,
+    "updates_per_game": 111.902
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 54.0,
+      "draw": 8.0,
+      "loss": 38.0
+     },
+     "300": {
+      "win": 55.0,
+      "draw": 7.0,
+      "loss": 38.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 72.85,
+      "draw": 4.7,
+      "loss": 22.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 20.7,
+      "loss": 79.3
+     }
+    },
+    "flipped": {
+     "win": 39.95,
+     "draw": 18.85,
+     "loss": 41.2
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 113887,
+    "updates_per_game": 227.774
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 54.0,
+      "draw": 11.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 55.0,
+      "draw": 4.0,
+      "loss": 41.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 41.05,
+      "draw": 14.5,
+      "loss": 44.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 17.05,
+      "loss": 82.95
+     }
+    },
+    "flipped": {
+     "win": 28.1,
+     "draw": 33.3,
+     "loss": 38.6
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 114258,
+    "updates_per_game": 228.516
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 55.0,
+      "draw": 8.0,
+      "loss": 37.0
+     },
+     "300": {
+      "win": 59.0,
+      "draw": 8.5,
+      "loss": 32.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 60.7,
+      "draw": 8.85,
+      "loss": 30.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 0.8,
+      "loss": 99.2
+     }
+    },
+    "flipped": {
+     "win": 38.95,
+     "draw": 12.75,
+     "loss": 48.3
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 112211,
+    "updates_per_game": 224.422
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 18.0,
+      "loss": 82.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 21.0,
+      "loss": 79.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 50.45,
+      "draw": 17.95,
+      "loss": 31.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 41.0,
+      "loss": 59.0
+     }
+    },
+    "flipped": {
+     "win": 51.35,
+     "draw": 15.8,
+     "loss": 32.85
+    },
+    "entries": 45,
+    "pairs": 18,
+    "updates": 21576,
+    "updates_per_game": 43.152
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 24.0,
+      "loss": 76.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 28.5,
+      "loss": 71.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 41.75,
+      "draw": 23.05,
+      "loss": 35.2
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 42.1,
+      "loss": 57.9
+     }
+    },
+    "flipped": {
+     "win": 32.75,
+     "draw": 24.75,
+     "loss": 42.5
+    },
+    "entries": 39,
+    "pairs": 12,
+    "updates": 21603,
+    "updates_per_game": 43.206
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 19.0,
+      "loss": 81.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 17.0,
+      "loss": 83.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 28.05,
+      "draw": 13.05,
+      "loss": 58.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 7.6,
+      "loss": 92.4
+     }
+    },
+    "flipped": {
+     "win": 47.9,
+     "draw": 2.6,
+     "loss": 49.5
+    },
+    "entries": 44,
+    "pairs": 17,
+    "updates": 22056,
+    "updates_per_game": 44.112
+   }
+  ],
+  "empty_table": [
+   {
+    "random": {
+     "win": 51.3,
+     "draw": 8.55,
+     "loss": 40.15
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 6.25,
+     "loss": 93.75
+    }
+   },
+   {
+    "random": {
+     "win": 49.75,
+     "draw": 8.45,
+     "loss": 41.8
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 4.9,
+     "loss": 95.1
+    }
+   },
+   {
+    "random": {
+     "win": 51.25,
+     "draw": 8.9,
+     "loss": 39.85
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 6.1,
+     "loss": 93.9
+    }
+   }
+  ]
+ },
+ "tictactoe": {
+  "games": 20000,
+  "test": 2000,
+  "lives": [
+   {
+    "arm": "cells",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 41.0,
+      "draw": 20.0,
+      "loss": 39.0
+     },
+     "300": {
+      "win": 55.5,
+      "draw": 10.5,
+      "loss": 34.0
+     },
+     "1000": {
+      "win": 54.857142857142854,
+      "draw": 11.142857142857142,
+      "loss": 34.0
+     },
+     "3000": {
+      "win": 52.8,
+      "draw": 12.6,
+      "loss": 34.6
+     },
+     "10000": {
+      "win": 52.785714285714285,
+      "draw": 11.285714285714286,
+      "loss": 35.92857142857143
+     },
+     "20000": {
+      "win": 52.14,
+      "draw": 11.76,
+      "loss": 36.1
+     }
+    },
+    "after": {
+     "random": {
+      "win": 46.7,
+      "draw": 21.65,
+      "loss": 31.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 2.6,
+      "loss": 97.4
+     }
+    },
+    "flipped": {
+     "win": 21.05,
+     "draw": 25.3,
+     "loss": 53.65
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 897125,
+    "updates_per_game": 44.85625
+   },
+   {
+    "arm": "cells",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 50.0,
+      "draw": 15.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 48.5,
+      "draw": 7.5,
+      "loss": 44.0
+     },
+     "1000": {
+      "win": 52.57142857142857,
+      "draw": 9.0,
+      "loss": 38.42857142857143
+     },
+     "3000": {
+      "win": 50.9,
+      "draw": 13.35,
+      "loss": 35.75
+     },
+     "10000": {
+      "win": 50.25714285714286,
+      "draw": 11.8,
+      "loss": 37.94285714285714
+     },
+     "20000": {
+      "win": 51.99,
+      "draw": 11.06,
+      "loss": 36.95
+     }
+    },
+    "after": {
+     "random": {
+      "win": 47.85,
+      "draw": 22.55,
+      "loss": 29.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 18.55,
+      "loss": 81.45
+     }
+    },
+    "flipped": {
+     "win": 30.65,
+     "draw": 14.15,
+     "loss": 55.2
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 892040,
+    "updates_per_game": 44.602
+   },
+   {
+    "arm": "cells",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 48.0,
+      "draw": 15.0,
+      "loss": 37.0
+     },
+     "300": {
+      "win": 45.0,
+      "draw": 18.0,
+      "loss": 37.0
+     },
+     "1000": {
+      "win": 46.42857142857143,
+      "draw": 15.428571428571429,
+      "loss": 38.142857142857146
+     },
+     "3000": {
+      "win": 51.2,
+      "draw": 12.3,
+      "loss": 36.5
+     },
+     "10000": {
+      "win": 52.614285714285714,
+      "draw": 11.542857142857143,
+      "loss": 35.84285714285714
+     },
+     "20000": {
+      "win": 51.8,
+      "draw": 11.32,
+      "loss": 36.88
+     }
+    },
+    "after": {
+     "random": {
+      "win": 45.55,
+      "draw": 22.4,
+      "loss": 32.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 24.05,
+      "loss": 75.95
+     }
+    },
+    "flipped": {
+     "win": 25.7,
+     "draw": 24.5,
+     "loss": 49.8
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 895365,
+    "updates_per_game": 44.76825
+   },
+   {
+    "arm": "cells",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 21.0,
+      "loss": 79.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 20.5,
+      "loss": 79.5
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 16.142857142857142,
+      "loss": 83.85714285714286
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 17.65,
+      "loss": 82.35
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 19.37142857142857,
+      "loss": 80.62857142857143
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 20.49,
+      "loss": 79.51
+     }
+    },
+    "after": {
+     "random": {
+      "win": 32.35,
+      "draw": 28.1,
+      "loss": 39.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 41.85,
+      "loss": 58.15
+     }
+    },
+    "flipped": {
+     "win": 35.45,
+     "draw": 29.25,
+     "loss": 35.3
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 798985,
+    "updates_per_game": 39.94925
+   },
+   {
+    "arm": "cells",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 24.0,
+      "loss": 76.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 30.0,
+      "loss": 70.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 20.285714285714285,
+      "loss": 79.71428571428571
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 20.2,
+      "loss": 79.8
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 19.12857142857143,
+      "loss": 80.87142857142857
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 19.68,
+      "loss": 80.32
+     }
+    },
+    "after": {
+     "random": {
+      "win": 46.15,
+      "draw": 15.25,
+      "loss": 38.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 16.0,
+      "loss": 84.0
+     }
+    },
+    "flipped": {
+     "win": 44.0,
+     "draw": 16.25,
+     "loss": 39.75
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 796474,
+    "updates_per_game": 39.8237
+   },
+   {
+    "arm": "cells",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 16.0,
+      "loss": 84.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 21.5,
+      "loss": 78.5
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 14.0,
+      "loss": 86.0
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 17.7,
+      "loss": 82.3
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 19.4,
+      "loss": 80.6
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 19.06,
+      "loss": 80.94
+     }
+    },
+    "after": {
+     "random": {
+      "win": 32.0,
+      "draw": 28.75,
+      "loss": 39.25
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 26.55,
+      "loss": 73.45
+     }
+    },
+    "flipped": {
+     "win": 34.4,
+     "draw": 29.85,
+     "loss": 35.75
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 792187,
+    "updates_per_game": 39.60935
+   },
+   {
+    "arm": "cells",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 23.0,
+      "draw": 18.0,
+      "loss": 59.0
+     },
+     "300": {
+      "win": 24.5,
+      "draw": 15.5,
+      "loss": 60.0
+     },
+     "1000": {
+      "win": 23.857142857142858,
+      "draw": 17.285714285714285,
+      "loss": 58.857142857142854
+     },
+     "3000": {
+      "win": 23.35,
+      "draw": 14.45,
+      "loss": 62.2
+     },
+     "10000": {
+      "win": 23.9,
+      "draw": 15.471428571428572,
+      "loss": 60.628571428571426
+     },
+     "20000": {
+      "win": 23.57,
+      "draw": 13.18,
+      "loss": 63.25
+     }
+    },
+    "after": {
+     "random": {
+      "win": 34.9,
+      "draw": 27.8,
+      "loss": 37.3
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 36.65,
+      "loss": 63.35
+     }
+    },
+    "flipped": {
+     "win": 27.4,
+     "draw": 31.15,
+     "loss": 41.45
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 841939,
+    "updates_per_game": 42.09695
+   },
+   {
+    "arm": "cells",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 26.0,
+      "draw": 10.0,
+      "loss": 64.0
+     },
+     "300": {
+      "win": 26.5,
+      "draw": 13.5,
+      "loss": 60.0
+     },
+     "1000": {
+      "win": 29.285714285714285,
+      "draw": 12.857142857142858,
+      "loss": 57.857142857142854
+     },
+     "3000": {
+      "win": 23.75,
+      "draw": 15.05,
+      "loss": 61.2
+     },
+     "10000": {
+      "win": 24.571428571428573,
+      "draw": 13.957142857142857,
+      "loss": 61.47142857142857
+     },
+     "20000": {
+      "win": 23.1,
+      "draw": 14.11,
+      "loss": 62.79
+     }
+    },
+    "after": {
+     "random": {
+      "win": 24.45,
+      "draw": 14.75,
+      "loss": 60.8
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 15.2,
+      "loss": 84.8
+     }
+    },
+    "flipped": {
+     "win": 56.75,
+     "draw": 8.85,
+     "loss": 34.4
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 839378,
+    "updates_per_game": 41.9689
+   },
+   {
+    "arm": "cells",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 25.0,
+      "draw": 15.0,
+      "loss": 60.0
+     },
+     "300": {
+      "win": 21.5,
+      "draw": 7.0,
+      "loss": 71.5
+     },
+     "1000": {
+      "win": 23.428571428571427,
+      "draw": 13.285714285714286,
+      "loss": 63.285714285714285
+     },
+     "3000": {
+      "win": 23.55,
+      "draw": 14.25,
+      "loss": 62.2
+     },
+     "10000": {
+      "win": 24.1,
+      "draw": 13.514285714285714,
+      "loss": 62.385714285714286
+     },
+     "20000": {
+      "win": 23.4,
+      "draw": 13.63,
+      "loss": 62.97
+     }
+    },
+    "after": {
+     "random": {
+      "win": 54.95,
+      "draw": 8.25,
+      "loss": 36.8
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 15.95,
+      "loss": 84.05
+     }
+    },
+    "flipped": {
+     "win": 47.8,
+     "draw": 5.55,
+     "loss": 46.65
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 839053,
+    "updates_per_game": 41.95265
+   },
+   {
+    "arm": "cells",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 46.0,
+      "draw": 14.0,
+      "loss": 40.0
+     },
+     "300": {
+      "win": 40.5,
+      "draw": 18.0,
+      "loss": 41.5
+     },
+     "1000": {
+      "win": 42.42857142857143,
+      "draw": 14.428571428571429,
+      "loss": 43.142857142857146
+     },
+     "3000": {
+      "win": 42.05,
+      "draw": 14.7,
+      "loss": 43.25
+     },
+     "10000": {
+      "win": 42.6,
+      "draw": 14.957142857142857,
+      "loss": 42.44285714285714
+     },
+     "20000": {
+      "win": 42.42,
+      "draw": 15.07,
+      "loss": 42.51
+     }
+    },
+    "after": {
+     "random": {
+      "win": 36.55,
+      "draw": 18.8,
+      "loss": 44.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 18.4,
+      "loss": 81.6
+     }
+    },
+    "flipped": {
+     "win": 35.2,
+     "draw": 23.05,
+     "loss": 41.75
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 862935,
+    "updates_per_game": 43.14675
+   },
+   {
+    "arm": "cells",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 47.0,
+      "draw": 9.0,
+      "loss": 44.0
+     },
+     "300": {
+      "win": 40.0,
+      "draw": 9.5,
+      "loss": 50.5
+     },
+     "1000": {
+      "win": 43.42857142857143,
+      "draw": 16.714285714285715,
+      "loss": 39.857142857142854
+     },
+     "3000": {
+      "win": 43.2,
+      "draw": 14.55,
+      "loss": 42.25
+     },
+     "10000": {
+      "win": 42.67142857142857,
+      "draw": 14.942857142857143,
+      "loss": 42.385714285714286
+     },
+     "20000": {
+      "win": 42.42,
+      "draw": 14.34,
+      "loss": 43.24
+     }
+    },
+    "after": {
+     "random": {
+      "win": 45.0,
+      "draw": 17.45,
+      "loss": 37.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 19.8,
+      "loss": 80.2
+     }
+    },
+    "flipped": {
+     "win": 28.85,
+     "draw": 21.9,
+     "loss": 49.25
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 863561,
+    "updates_per_game": 43.17805
+   },
+   {
+    "arm": "cells",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 47.0,
+      "draw": 14.0,
+      "loss": 39.0
+     },
+     "300": {
+      "win": 38.5,
+      "draw": 16.0,
+      "loss": 45.5
+     },
+     "1000": {
+      "win": 43.142857142857146,
+      "draw": 16.285714285714285,
+      "loss": 40.57142857142857
+     },
+     "3000": {
+      "win": 41.25,
+      "draw": 15.0,
+      "loss": 43.75
+     },
+     "10000": {
+      "win": 42.9,
+      "draw": 14.442857142857143,
+      "loss": 42.65714285714286
+     },
+     "20000": {
+      "win": 42.84,
+      "draw": 15.11,
+      "loss": 42.05
+     }
+    },
+    "after": {
+     "random": {
+      "win": 48.3,
+      "draw": 10.85,
+      "loss": 40.85
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 12.45,
+      "loss": 87.55
+     }
+    },
+    "flipped": {
+     "win": 32.6,
+     "draw": 10.0,
+     "loss": 57.4
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 866179,
+    "updates_per_game": 43.30895
+   },
+   {
+    "arm": "lines",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 66.0,
+      "draw": 13.0,
+      "loss": 21.0
+     },
+     "300": {
+      "win": 81.5,
+      "draw": 7.5,
+      "loss": 11.0
+     },
+     "1000": {
+      "win": 76.42857142857143,
+      "draw": 9.0,
+      "loss": 14.571428571428571
+     },
+     "3000": {
+      "win": 79.45,
+      "draw": 9.25,
+      "loss": 11.3
+     },
+     "10000": {
+      "win": 81.98571428571428,
+      "draw": 8.057142857142857,
+      "loss": 9.957142857142857
+     },
+     "20000": {
+      "win": 82.97,
+      "draw": 7.3,
+      "loss": 9.73
+     }
+    },
+    "after": {
+     "random": {
+      "win": 79.75,
+      "draw": 10.85,
+      "loss": 9.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 21.25,
+      "loss": 78.75
+     }
+    },
+    "flipped": {
+     "win": 13.1,
+     "draw": 17.65,
+     "loss": 69.25
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 977006,
+    "updates_per_game": 48.8503
+   },
+   {
+    "arm": "lines",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 68.0,
+      "draw": 6.0,
+      "loss": 26.0
+     },
+     "300": {
+      "win": 78.5,
+      "draw": 7.5,
+      "loss": 14.0
+     },
+     "1000": {
+      "win": 79.57142857142857,
+      "draw": 9.428571428571429,
+      "loss": 11.0
+     },
+     "3000": {
+      "win": 81.3,
+      "draw": 8.7,
+      "loss": 10.0
+     },
+     "10000": {
+      "win": 82.98571428571428,
+      "draw": 7.6571428571428575,
+      "loss": 9.357142857142858
+     },
+     "20000": {
+      "win": 82.76,
+      "draw": 8.16,
+      "loss": 9.08
+     }
+    },
+    "after": {
+     "random": {
+      "win": 83.1,
+      "draw": 7.65,
+      "loss": 9.25
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 39.3,
+      "loss": 60.7
+     }
+    },
+    "flipped": {
+     "win": 21.5,
+     "draw": 18.05,
+     "loss": 60.45
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 977210,
+    "updates_per_game": 48.8605
+   },
+   {
+    "arm": "lines",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 61.0,
+      "draw": 13.0,
+      "loss": 26.0
+     },
+     "300": {
+      "win": 71.0,
+      "draw": 10.0,
+      "loss": 19.0
+     },
+     "1000": {
+      "win": 77.71428571428571,
+      "draw": 9.285714285714286,
+      "loss": 13.0
+     },
+     "3000": {
+      "win": 81.6,
+      "draw": 8.6,
+      "loss": 9.8
+     },
+     "10000": {
+      "win": 82.87142857142857,
+      "draw": 7.857142857142857,
+      "loss": 9.271428571428572
+     },
+     "20000": {
+      "win": 81.68,
+      "draw": 8.43,
+      "loss": 9.89
+     }
+    },
+    "after": {
+     "random": {
+      "win": 80.95,
+      "draw": 9.85,
+      "loss": 9.2
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 49.2,
+      "loss": 50.8
+     }
+    },
+    "flipped": {
+     "win": 18.95,
+     "draw": 15.0,
+     "loss": 66.05
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 976454,
+    "updates_per_game": 48.8227
+   },
+   {
+    "arm": "lines",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 31.0,
+      "loss": 69.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 51.0,
+      "loss": 49.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 55.857142857142854,
+      "loss": 44.142857142857146
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 78.85,
+      "loss": 21.15
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 81.42857142857143,
+      "loss": 18.571428571428573
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 81.85,
+      "loss": 18.15
+     }
+    },
+    "after": {
+     "random": {
+      "win": 78.9,
+      "draw": 20.05,
+      "loss": 1.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 98.7,
+      "loss": 1.3
+     }
+    },
+    "flipped": {
+     "win": 10.85,
+     "draw": 1.8,
+     "loss": 87.35
+    },
+    "entries": 200,
+    "pairs": 0,
+    "updates": 1327804,
+    "updates_per_game": 66.3902
+   },
+   {
+    "arm": "lines",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 37.0,
+      "loss": 63.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 49.5,
+      "loss": 50.5
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 71.0,
+      "loss": 29.0
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 79.75,
+      "loss": 20.25
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 81.18571428571428,
+      "loss": 18.814285714285713
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 80.02,
+      "loss": 19.98
+     }
+    },
+    "after": {
+     "random": {
+      "win": 75.2,
+      "draw": 23.65,
+      "loss": 1.15
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 98.05,
+      "loss": 1.95
+     }
+    },
+    "flipped": {
+     "win": 21.05,
+     "draw": 3.55,
+     "loss": 75.4
+    },
+    "entries": 200,
+    "pairs": 0,
+    "updates": 1325957,
+    "updates_per_game": 66.29785
+   },
+   {
+    "arm": "lines",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 32.0,
+      "loss": 68.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 42.0,
+      "loss": 58.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 73.85714285714286,
+      "loss": 26.142857142857142
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 81.7,
+      "loss": 18.3
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 79.75714285714285,
+      "loss": 20.242857142857144
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 80.85,
+      "loss": 19.15
+     }
+    },
+    "after": {
+     "random": {
+      "win": 75.0,
+      "draw": 23.15,
+      "loss": 1.85
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 100.0,
+      "loss": 0.0
+     }
+    },
+    "flipped": {
+     "win": 15.45,
+     "draw": 3.45,
+     "loss": 81.1
+    },
+    "entries": 200,
+    "pairs": 0,
+    "updates": 1326971,
+    "updates_per_game": 66.34855
+   },
+   {
+    "arm": "lines",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 20.0,
+      "draw": 16.0,
+      "loss": 64.0
+     },
+     "300": {
+      "win": 28.5,
+      "draw": 23.5,
+      "loss": 48.0
+     },
+     "1000": {
+      "win": 38.714285714285715,
+      "draw": 30.714285714285715,
+      "loss": 30.571428571428573
+     },
+     "3000": {
+      "win": 41.5,
+      "draw": 32.35,
+      "loss": 26.15
+     },
+     "10000": {
+      "win": 41.885714285714286,
+      "draw": 38.05714285714286,
+      "loss": 20.057142857142857
+     },
+     "20000": {
+      "win": 41.8,
+      "draw": 36.8,
+      "loss": 21.4
+     }
+    },
+    "after": {
+     "random": {
+      "win": 84.75,
+      "draw": 10.85,
+      "loss": 4.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 60.45,
+      "loss": 39.55
+     }
+    },
+    "flipped": {
+     "win": 19.35,
+     "draw": 19.35,
+     "loss": 61.3
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 1097723,
+    "updates_per_game": 54.88615
+   },
+   {
+    "arm": "lines",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 22.0,
+      "draw": 20.0,
+      "loss": 58.0
+     },
+     "300": {
+      "win": 32.5,
+      "draw": 28.0,
+      "loss": 39.5
+     },
+     "1000": {
+      "win": 31.142857142857142,
+      "draw": 44.142857142857146,
+      "loss": 24.714285714285715
+     },
+     "3000": {
+      "win": 40.75,
+      "draw": 37.7,
+      "loss": 21.55
+     },
+     "10000": {
+      "win": 40.65714285714286,
+      "draw": 36.07142857142857,
+      "loss": 23.271428571428572
+     },
+     "20000": {
+      "win": 42.18,
+      "draw": 37.04,
+      "loss": 20.78
+     }
+    },
+    "after": {
+     "random": {
+      "win": 66.85,
+      "draw": 24.25,
+      "loss": 8.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 35.2,
+      "loss": 64.8
+     }
+    },
+    "flipped": {
+     "win": 21.55,
+     "draw": 12.6,
+     "loss": 65.85
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 1105219,
+    "updates_per_game": 55.26095
+   },
+   {
+    "arm": "lines",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 35.0,
+      "draw": 8.0,
+      "loss": 57.0
+     },
+     "300": {
+      "win": 38.5,
+      "draw": 17.0,
+      "loss": 44.5
+     },
+     "1000": {
+      "win": 36.285714285714285,
+      "draw": 34.57142857142857,
+      "loss": 29.142857142857142
+     },
+     "3000": {
+      "win": 40.55,
+      "draw": 34.0,
+      "loss": 25.45
+     },
+     "10000": {
+      "win": 41.642857142857146,
+      "draw": 37.5,
+      "loss": 20.857142857142858
+     },
+     "20000": {
+      "win": 41.59,
+      "draw": 36.0,
+      "loss": 22.41
+     }
+    },
+    "after": {
+     "random": {
+      "win": 85.75,
+      "draw": 13.05,
+      "loss": 1.2
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 74.35,
+      "loss": 25.65
+     }
+    },
+    "flipped": {
+     "win": 19.25,
+     "draw": 16.8,
+     "loss": 63.95
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 1099106,
+    "updates_per_game": 54.9553
+   },
+   {
+    "arm": "lines",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 36.0,
+      "draw": 30.0,
+      "loss": 34.0
+     },
+     "300": {
+      "win": 34.0,
+      "draw": 38.0,
+      "loss": 28.0
+     },
+     "1000": {
+      "win": 27.714285714285715,
+      "draw": 47.0,
+      "loss": 25.285714285714285
+     },
+     "3000": {
+      "win": 22.6,
+      "draw": 56.4,
+      "loss": 21.0
+     },
+     "10000": {
+      "win": 21.014285714285716,
+      "draw": 56.614285714285714,
+      "loss": 22.37142857142857
+     },
+     "20000": {
+      "win": 21.38,
+      "draw": 57.46,
+      "loss": 21.16
+     }
+    },
+    "after": {
+     "random": {
+      "win": 92.55,
+      "draw": 6.2,
+      "loss": 1.25
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 87.45,
+      "loss": 12.55
+     }
+    },
+    "flipped": {
+     "win": 17.3,
+     "draw": 9.3,
+     "loss": 73.4
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 1176806,
+    "updates_per_game": 58.8403
+   },
+   {
+    "arm": "lines",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 35.0,
+      "draw": 20.0,
+      "loss": 45.0
+     },
+     "300": {
+      "win": 32.0,
+      "draw": 39.0,
+      "loss": 29.0
+     },
+     "1000": {
+      "win": 32.714285714285715,
+      "draw": 36.857142857142854,
+      "loss": 30.428571428571427
+     },
+     "3000": {
+      "win": 23.5,
+      "draw": 54.2,
+      "loss": 22.3
+     },
+     "10000": {
+      "win": 21.271428571428572,
+      "draw": 57.7,
+      "loss": 21.02857142857143
+     },
+     "20000": {
+      "win": 20.95,
+      "draw": 57.93,
+      "loss": 21.12
+     }
+    },
+    "after": {
+     "random": {
+      "win": 91.35,
+      "draw": 7.95,
+      "loss": 0.7
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 93.75,
+      "loss": 6.25
+     }
+    },
+    "flipped": {
+     "win": 15.05,
+     "draw": 9.7,
+     "loss": 75.25
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 1178827,
+    "updates_per_game": 58.94135
+   },
+   {
+    "arm": "lines",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 35.0,
+      "draw": 38.0,
+      "loss": 27.0
+     },
+     "300": {
+      "win": 35.0,
+      "draw": 35.5,
+      "loss": 29.5
+     },
+     "1000": {
+      "win": 34.42857142857143,
+      "draw": 29.428571428571427,
+      "loss": 36.142857142857146
+     },
+     "3000": {
+      "win": 21.9,
+      "draw": 55.8,
+      "loss": 22.3
+     },
+     "10000": {
+      "win": 23.728571428571428,
+      "draw": 52.77142857142857,
+      "loss": 23.5
+     },
+     "20000": {
+      "win": 21.32,
+      "draw": 57.71,
+      "loss": 20.97
+     }
+    },
+    "after": {
+     "random": {
+      "win": 88.9,
+      "draw": 9.1,
+      "loss": 2.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 63.7,
+      "loss": 36.3
+     }
+    },
+    "flipped": {
+     "win": 12.45,
+     "draw": 15.55,
+     "loss": 72.0
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 1164052,
+    "updates_per_game": 58.2026
+   },
+   {
+    "arm": "board",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 50.0,
+      "draw": 11.0,
+      "loss": 39.0
+     },
+     "300": {
+      "win": 59.5,
+      "draw": 6.0,
+      "loss": 34.5
+     },
+     "1000": {
+      "win": 63.142857142857146,
+      "draw": 9.857142857142858,
+      "loss": 27.0
+     },
+     "3000": {
+      "win": 70.15,
+      "draw": 10.1,
+      "loss": 19.75
+     },
+     "10000": {
+      "win": 78.14285714285714,
+      "draw": 9.428571428571429,
+      "loss": 12.428571428571429
+     },
+     "20000": {
+      "win": 82.29,
+      "draw": 9.21,
+      "loss": 8.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 91.3,
+      "draw": 4.95,
+      "loss": 3.75
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 34.0,
+      "loss": 66.0
+     }
+    },
+    "flipped": {
+     "win": 16.4,
+     "draw": 8.8,
+     "loss": 74.8
+    },
+    "entries": 4417,
+    "pairs": 0,
+    "updates": 154560,
+    "updates_per_game": 7.728
+   },
+   {
+    "arm": "board",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 59.0,
+      "draw": 6.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 53.5,
+      "draw": 11.0,
+      "loss": 35.5
+     },
+     "1000": {
+      "win": 61.142857142857146,
+      "draw": 9.571428571428571,
+      "loss": 29.285714285714285
+     },
+     "3000": {
+      "win": 71.55,
+      "draw": 11.9,
+      "loss": 16.55
+     },
+     "10000": {
+      "win": 77.64285714285714,
+      "draw": 10.1,
+      "loss": 12.257142857142858
+     },
+     "20000": {
+      "win": 82.68,
+      "draw": 8.48,
+      "loss": 8.84
+     }
+    },
+    "after": {
+     "random": {
+      "win": 90.85,
+      "draw": 3.75,
+      "loss": 5.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 16.65,
+      "loss": 83.35
+     }
+    },
+    "flipped": {
+     "win": 16.35,
+     "draw": 8.8,
+     "loss": 74.85
+    },
+    "entries": 4364,
+    "pairs": 0,
+    "updates": 149265,
+    "updates_per_game": 7.46325
+   },
+   {
+    "arm": "board",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 59.0,
+      "draw": 7.0,
+      "loss": 34.0
+     },
+     "300": {
+      "win": 50.0,
+      "draw": 14.0,
+      "loss": 36.0
+     },
+     "1000": {
+      "win": 67.0,
+      "draw": 10.142857142857142,
+      "loss": 22.857142857142858
+     },
+     "3000": {
+      "win": 71.15,
+      "draw": 10.2,
+      "loss": 18.65
+     },
+     "10000": {
+      "win": 79.0,
+      "draw": 8.871428571428572,
+      "loss": 12.128571428571428
+     },
+     "20000": {
+      "win": 81.81,
+      "draw": 9.16,
+      "loss": 9.03
+     }
+    },
+    "after": {
+     "random": {
+      "win": 90.05,
+      "draw": 6.25,
+      "loss": 3.7
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 56.55,
+      "loss": 43.45
+     }
+    },
+    "flipped": {
+     "win": 19.85,
+     "draw": 6.7,
+     "loss": 73.45
+    },
+    "entries": 4406,
+    "pairs": 0,
+    "updates": 154672,
+    "updates_per_game": 7.7336
+   },
+   {
+    "arm": "board",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 16.0,
+      "loss": 84.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 19.5,
+      "loss": 80.5
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 42.42857142857143,
+      "loss": 57.57142857142857
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 65.2,
+      "loss": 34.8
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 81.72857142857143,
+      "loss": 18.271428571428572
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 84.83,
+      "loss": 15.17
+     }
+    },
+    "after": {
+     "random": {
+      "win": 62.05,
+      "draw": 26.9,
+      "loss": 11.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 99.95,
+      "loss": 0.05
+     }
+    },
+    "flipped": {
+     "win": 20.85,
+     "draw": 6.3,
+     "loss": 72.85
+    },
+    "entries": 2670,
+    "pairs": 0,
+    "updates": 93646,
+    "updates_per_game": 4.6823
+   },
+   {
+    "arm": "board",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 14.0,
+      "loss": 86.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 16.0,
+      "loss": 84.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 34.142857142857146,
+      "loss": 65.85714285714286
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 64.05,
+      "loss": 35.95
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 81.71428571428571,
+      "loss": 18.285714285714285
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 84.27,
+      "loss": 15.73
+     }
+    },
+    "after": {
+     "random": {
+      "win": 64.7,
+      "draw": 25.2,
+      "loss": 10.1
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 100.0,
+      "loss": 0.0
+     }
+    },
+    "flipped": {
+     "win": 18.45,
+     "draw": 7.75,
+     "loss": 73.8
+    },
+    "entries": 2715,
+    "pairs": 0,
+    "updates": 93796,
+    "updates_per_game": 4.6898
+   },
+   {
+    "arm": "board",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 22.0,
+      "loss": 78.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 23.0,
+      "loss": 77.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 38.0,
+      "loss": 62.0
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 64.6,
+      "loss": 35.4
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 82.2,
+      "loss": 17.8
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 84.81,
+      "loss": 15.19
+     }
+    },
+    "after": {
+     "random": {
+      "win": 72.1,
+      "draw": 20.3,
+      "loss": 7.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 99.25,
+      "loss": 0.75
+     }
+    },
+    "flipped": {
+     "win": 20.9,
+     "draw": 7.9,
+     "loss": 71.2
+    },
+    "entries": 2669,
+    "pairs": 0,
+    "updates": 92768,
+    "updates_per_game": 4.6384
+   },
+   {
+    "arm": "board",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 19.0,
+      "draw": 13.0,
+      "loss": 68.0
+     },
+     "300": {
+      "win": 23.5,
+      "draw": 13.5,
+      "loss": 63.0
+     },
+     "1000": {
+      "win": 26.571428571428573,
+      "draw": 22.285714285714285,
+      "loss": 51.142857142857146
+     },
+     "3000": {
+      "win": 31.85,
+      "draw": 35.9,
+      "loss": 32.25
+     },
+     "10000": {
+      "win": 38.77142857142857,
+      "draw": 42.5,
+      "loss": 18.728571428571428
+     },
+     "20000": {
+      "win": 40.72,
+      "draw": 44.9,
+      "loss": 14.38
+     }
+    },
+    "after": {
+     "random": {
+      "win": 84.6,
+      "draw": 12.4,
+      "loss": 3.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 90.55,
+      "loss": 9.45
+     }
+    },
+    "flipped": {
+     "win": 19.95,
+     "draw": 8.5,
+     "loss": 71.55
+    },
+    "entries": 4469,
+    "pairs": 0,
+    "updates": 140850,
+    "updates_per_game": 7.0425
+   },
+   {
+    "arm": "board",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 21.0,
+      "draw": 13.0,
+      "loss": 66.0
+     },
+     "300": {
+      "win": 29.5,
+      "draw": 16.5,
+      "loss": 54.0
+     },
+     "1000": {
+      "win": 26.714285714285715,
+      "draw": 23.571428571428573,
+      "loss": 49.714285714285715
+     },
+     "3000": {
+      "win": 31.6,
+      "draw": 31.35,
+      "loss": 37.05
+     },
+     "10000": {
+      "win": 39.22857142857143,
+      "draw": 44.22857142857143,
+      "loss": 16.542857142857144
+     },
+     "20000": {
+      "win": 40.29,
+      "draw": 45.39,
+      "loss": 14.32
+     }
+    },
+    "after": {
+     "random": {
+      "win": 86.1,
+      "draw": 9.3,
+      "loss": 4.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 78.95,
+      "loss": 21.05
+     }
+    },
+    "flipped": {
+     "win": 16.15,
+     "draw": 10.1,
+     "loss": 73.75
+    },
+    "entries": 4458,
+    "pairs": 0,
+    "updates": 144827,
+    "updates_per_game": 7.24135
+   },
+   {
+    "arm": "board",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 23.0,
+      "draw": 14.0,
+      "loss": 63.0
+     },
+     "300": {
+      "win": 21.0,
+      "draw": 16.0,
+      "loss": 63.0
+     },
+     "1000": {
+      "win": 26.142857142857142,
+      "draw": 17.714285714285715,
+      "loss": 56.142857142857146
+     },
+     "3000": {
+      "win": 31.9,
+      "draw": 35.95,
+      "loss": 32.15
+     },
+     "10000": {
+      "win": 38.628571428571426,
+      "draw": 43.74285714285714,
+      "loss": 17.62857142857143
+     },
+     "20000": {
+      "win": 41.05,
+      "draw": 45.01,
+      "loss": 13.94
+     }
+    },
+    "after": {
+     "random": {
+      "win": 89.1,
+      "draw": 8.55,
+      "loss": 2.35
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 97.65,
+      "loss": 2.35
+     }
+    },
+    "flipped": {
+     "win": 16.75,
+     "draw": 6.55,
+     "loss": 76.7
+    },
+    "entries": 4500,
+    "pairs": 0,
+    "updates": 146653,
+    "updates_per_game": 7.33265
+   },
+   {
+    "arm": "board",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 42.0,
+      "draw": 20.0,
+      "loss": 38.0
+     },
+     "300": {
+      "win": 35.0,
+      "draw": 22.5,
+      "loss": 42.5
+     },
+     "1000": {
+      "win": 38.714285714285715,
+      "draw": 27.285714285714285,
+      "loss": 34.0
+     },
+     "3000": {
+      "win": 28.3,
+      "draw": 46.55,
+      "loss": 25.15
+     },
+     "10000": {
+      "win": 18.085714285714285,
+      "draw": 63.84285714285714,
+      "loss": 18.071428571428573
+     },
+     "20000": {
+      "win": 15.57,
+      "draw": 69.05,
+      "loss": 15.38
+     }
+    },
+    "after": {
+     "random": {
+      "win": 93.0,
+      "draw": 6.95,
+      "loss": 0.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 99.5,
+      "loss": 0.5
+     }
+    },
+    "flipped": {
+     "win": 14.85,
+     "draw": 12.95,
+     "loss": 72.2
+    },
+    "entries": 4776,
+    "pairs": 0,
+    "updates": 145426,
+    "updates_per_game": 7.2713
+   },
+   {
+    "arm": "board",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 43.0,
+      "draw": 9.0,
+      "loss": 48.0
+     },
+     "300": {
+      "win": 38.5,
+      "draw": 26.5,
+      "loss": 35.0
+     },
+     "1000": {
+      "win": 33.42857142857143,
+      "draw": 31.428571428571427,
+      "loss": 35.142857142857146
+     },
+     "3000": {
+      "win": 28.1,
+      "draw": 43.95,
+      "loss": 27.95
+     },
+     "10000": {
+      "win": 18.32857142857143,
+      "draw": 63.55714285714286,
+      "loss": 18.114285714285714
+     },
+     "20000": {
+      "win": 15.68,
+      "draw": 68.6,
+      "loss": 15.72
+     }
+    },
+    "after": {
+     "random": {
+      "win": 89.55,
+      "draw": 9.75,
+      "loss": 0.7
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 93.9,
+      "loss": 6.1
+     }
+    },
+    "flipped": {
+     "win": 19.45,
+     "draw": 9.05,
+     "loss": 71.5
+    },
+    "entries": 4754,
+    "pairs": 0,
+    "updates": 144943,
+    "updates_per_game": 7.24715
+   },
+   {
+    "arm": "board",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 38.0,
+      "draw": 25.0,
+      "loss": 37.0
+     },
+     "300": {
+      "win": 40.0,
+      "draw": 21.0,
+      "loss": 39.0
+     },
+     "1000": {
+      "win": 35.42857142857143,
+      "draw": 33.142857142857146,
+      "loss": 31.428571428571427
+     },
+     "3000": {
+      "win": 28.65,
+      "draw": 44.05,
+      "loss": 27.3
+     },
+     "10000": {
+      "win": 17.428571428571427,
+      "draw": 64.25714285714285,
+      "loss": 18.314285714285713
+     },
+     "20000": {
+      "win": 15.25,
+      "draw": 69.53,
+      "loss": 15.22
+     }
+    },
+    "after": {
+     "random": {
+      "win": 88.1,
+      "draw": 10.7,
+      "loss": 1.2
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 88.9,
+      "loss": 11.1
+     }
+    },
+    "flipped": {
+     "win": 18.7,
+     "draw": 11.2,
+     "loss": 70.1
+    },
+    "entries": 4734,
+    "pairs": 0,
+    "updates": 145873,
+    "updates_per_game": 7.29365
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 60.0,
+      "draw": 16.0,
+      "loss": 24.0
+     },
+     "300": {
+      "win": 74.5,
+      "draw": 8.5,
+      "loss": 17.0
+     },
+     "1000": {
+      "win": 80.14285714285714,
+      "draw": 7.714285714285714,
+      "loss": 12.142857142857142
+     },
+     "3000": {
+      "win": 81.55,
+      "draw": 9.25,
+      "loss": 9.2
+     },
+     "10000": {
+      "win": 83.11428571428571,
+      "draw": 7.785714285714286,
+      "loss": 9.1
+     },
+     "20000": {
+      "win": 83.55,
+      "draw": 7.5,
+      "loss": 8.95
+     }
+    },
+    "after": {
+     "random": {
+      "win": 81.35,
+      "draw": 11.1,
+      "loss": 7.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 40.75,
+      "loss": 59.25
+     }
+    },
+    "flipped": {
+     "win": 10.7,
+     "draw": 10.65,
+     "loss": 78.65
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 1781848,
+    "updates_per_game": 89.0924
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 60.0,
+      "draw": 12.0,
+      "loss": 28.0
+     },
+     "300": {
+      "win": 66.5,
+      "draw": 11.5,
+      "loss": 22.0
+     },
+     "1000": {
+      "win": 78.0,
+      "draw": 9.857142857142858,
+      "loss": 12.142857142857142
+     },
+     "3000": {
+      "win": 83.5,
+      "draw": 7.05,
+      "loss": 9.45
+     },
+     "10000": {
+      "win": 83.45714285714286,
+      "draw": 7.257142857142857,
+      "loss": 9.285714285714286
+     },
+     "20000": {
+      "win": 84.11,
+      "draw": 7.33,
+      "loss": 8.56
+     }
+    },
+    "after": {
+     "random": {
+      "win": 88.95,
+      "draw": 4.7,
+      "loss": 6.35
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 50.7,
+      "loss": 49.3
+     }
+    },
+    "flipped": {
+     "win": 14.25,
+     "draw": 19.3,
+     "loss": 66.45
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 1782622,
+    "updates_per_game": 89.1311
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 68.0,
+      "draw": 9.0,
+      "loss": 23.0
+     },
+     "300": {
+      "win": 68.5,
+      "draw": 12.0,
+      "loss": 19.5
+     },
+     "1000": {
+      "win": 75.85714285714286,
+      "draw": 10.0,
+      "loss": 14.142857142857142
+     },
+     "3000": {
+      "win": 83.95,
+      "draw": 8.15,
+      "loss": 7.9
+     },
+     "10000": {
+      "win": 83.05714285714286,
+      "draw": 8.042857142857143,
+      "loss": 8.9
+     },
+     "20000": {
+      "win": 83.46,
+      "draw": 7.83,
+      "loss": 8.71
+     }
+    },
+    "after": {
+     "random": {
+      "win": 85.0,
+      "draw": 6.25,
+      "loss": 8.75
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 30.1,
+      "loss": 69.9
+     }
+    },
+    "flipped": {
+     "win": 8.2,
+     "draw": 13.0,
+     "loss": 78.8
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 1783474,
+    "updates_per_game": 89.1737
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 31.0,
+      "loss": 69.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 44.0,
+      "loss": 56.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 52.285714285714285,
+      "loss": 47.714285714285715
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 66.2,
+      "loss": 33.8
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 82.64285714285714,
+      "loss": 17.357142857142858
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 82.47,
+      "loss": 17.53
+     }
+    },
+    "after": {
+     "random": {
+      "win": 78.3,
+      "draw": 20.8,
+      "loss": 0.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 93.9,
+      "loss": 6.1
+     }
+    },
+    "flipped": {
+     "win": 6.7,
+     "draw": 2.25,
+     "loss": 91.05
+    },
+    "entries": 227,
+    "pairs": 0,
+    "updates": 2376600,
+    "updates_per_game": 118.83
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 19.0,
+      "loss": 81.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 42.5,
+      "loss": 57.5
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 52.857142857142854,
+      "loss": 47.142857142857146
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 72.85,
+      "loss": 27.15
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 82.72857142857143,
+      "loss": 17.271428571428572
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 82.64,
+      "loss": 17.36
+     }
+    },
+    "after": {
+     "random": {
+      "win": 74.3,
+      "draw": 25.05,
+      "loss": 0.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 93.9,
+      "loss": 6.1
+     }
+    },
+    "flipped": {
+     "win": 16.2,
+     "draw": 4.3,
+     "loss": 79.5
+    },
+    "entries": 227,
+    "pairs": 0,
+    "updates": 2383116,
+    "updates_per_game": 119.1558
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 30.0,
+      "loss": 70.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 39.0,
+      "loss": 61.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 57.57142857142857,
+      "loss": 42.42857142857143
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 77.2,
+      "loss": 22.8
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 81.5,
+      "loss": 18.5
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 82.58,
+      "loss": 17.42
+     }
+    },
+    "after": {
+     "random": {
+      "win": 79.05,
+      "draw": 20.95,
+      "loss": 0.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 99.3,
+      "loss": 0.7
+     }
+    },
+    "flipped": {
+     "win": 22.35,
+     "draw": 2.65,
+     "loss": 75.0
+    },
+    "entries": 227,
+    "pairs": 0,
+    "updates": 2383414,
+    "updates_per_game": 119.1707
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 26.0,
+      "draw": 10.0,
+      "loss": 64.0
+     },
+     "300": {
+      "win": 36.0,
+      "draw": 14.0,
+      "loss": 50.0
+     },
+     "1000": {
+      "win": 38.57142857142857,
+      "draw": 25.857142857142858,
+      "loss": 35.57142857142857
+     },
+     "3000": {
+      "win": 39.1,
+      "draw": 38.3,
+      "loss": 22.6
+     },
+     "10000": {
+      "win": 41.128571428571426,
+      "draw": 36.47142857142857,
+      "loss": 22.4
+     },
+     "20000": {
+      "win": 40.91,
+      "draw": 36.36,
+      "loss": 22.73
+     }
+    },
+    "after": {
+     "random": {
+      "win": 93.3,
+      "draw": 5.8,
+      "loss": 0.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 81.3,
+      "loss": 18.7
+     }
+    },
+    "flipped": {
+     "win": 20.5,
+     "draw": 9.9,
+     "loss": 69.6
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 1984183,
+    "updates_per_game": 99.20915
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 18.0,
+      "draw": 21.0,
+      "loss": 61.0
+     },
+     "300": {
+      "win": 32.5,
+      "draw": 29.5,
+      "loss": 38.0
+     },
+     "1000": {
+      "win": 34.57142857142857,
+      "draw": 30.428571428571427,
+      "loss": 35.0
+     },
+     "3000": {
+      "win": 39.7,
+      "draw": 35.75,
+      "loss": 24.55
+     },
+     "10000": {
+      "win": 42.68571428571428,
+      "draw": 36.18571428571428,
+      "loss": 21.12857142857143
+     },
+     "20000": {
+      "win": 41.86,
+      "draw": 37.3,
+      "loss": 20.84
+     }
+    },
+    "after": {
+     "random": {
+      "win": 87.55,
+      "draw": 10.45,
+      "loss": 2.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 75.3,
+      "loss": 24.7
+     }
+    },
+    "flipped": {
+     "win": 11.85,
+     "draw": 11.3,
+     "loss": 76.85
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 1989846,
+    "updates_per_game": 99.4923
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 28.0,
+      "draw": 18.0,
+      "loss": 54.0
+     },
+     "300": {
+      "win": 25.5,
+      "draw": 21.5,
+      "loss": 53.0
+     },
+     "1000": {
+      "win": 36.57142857142857,
+      "draw": 35.57142857142857,
+      "loss": 27.857142857142858
+     },
+     "3000": {
+      "win": 41.7,
+      "draw": 32.8,
+      "loss": 25.5
+     },
+     "10000": {
+      "win": 42.41428571428571,
+      "draw": 38.371428571428574,
+      "loss": 19.214285714285715
+     },
+     "20000": {
+      "win": 42.81,
+      "draw": 36.38,
+      "loss": 20.81
+     }
+    },
+    "after": {
+     "random": {
+      "win": 84.15,
+      "draw": 12.2,
+      "loss": 3.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 71.5,
+      "loss": 28.5
+     }
+    },
+    "flipped": {
+     "win": 13.85,
+     "draw": 10.45,
+     "loss": 75.7
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 1995690,
+    "updates_per_game": 99.7845
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 49.0,
+      "draw": 8.0,
+      "loss": 43.0
+     },
+     "300": {
+      "win": 34.5,
+      "draw": 33.0,
+      "loss": 32.5
+     },
+     "1000": {
+      "win": 27.285714285714285,
+      "draw": 46.142857142857146,
+      "loss": 26.571428571428573
+     },
+     "3000": {
+      "win": 21.75,
+      "draw": 57.15,
+      "loss": 21.1
+     },
+     "10000": {
+      "win": 17.571428571428573,
+      "draw": 65.02857142857142,
+      "loss": 17.4
+     },
+     "20000": {
+      "win": 17.46,
+      "draw": 65.03,
+      "loss": 17.51
+     }
+    },
+    "after": {
+     "random": {
+      "win": 91.0,
+      "draw": 8.1,
+      "loss": 0.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 92.0,
+      "loss": 8.0
+     }
+    },
+    "flipped": {
+     "win": 14.15,
+     "draw": 13.6,
+     "loss": 72.25
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 2200670,
+    "updates_per_game": 110.0335
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 35.0,
+      "draw": 28.0,
+      "loss": 37.0
+     },
+     "300": {
+      "win": 41.5,
+      "draw": 13.5,
+      "loss": 45.0
+     },
+     "1000": {
+      "win": 29.428571428571427,
+      "draw": 41.57142857142857,
+      "loss": 29.0
+     },
+     "3000": {
+      "win": 21.3,
+      "draw": 55.9,
+      "loss": 22.8
+     },
+     "10000": {
+      "win": 17.8,
+      "draw": 64.34285714285714,
+      "loss": 17.857142857142858
+     },
+     "20000": {
+      "win": 17.71,
+      "draw": 64.23,
+      "loss": 18.06
+     }
+    },
+    "after": {
+     "random": {
+      "win": 89.05,
+      "draw": 9.4,
+      "loss": 1.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 78.05,
+      "loss": 21.95
+     }
+    },
+    "flipped": {
+     "win": 12.6,
+     "draw": 10.55,
+     "loss": 76.85
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 2191659,
+    "updates_per_game": 109.58295
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 32.0,
+      "draw": 26.0,
+      "loss": 42.0
+     },
+     "300": {
+      "win": 29.0,
+      "draw": 45.0,
+      "loss": 26.0
+     },
+     "1000": {
+      "win": 28.285714285714285,
+      "draw": 41.42857142857143,
+      "loss": 30.285714285714285
+     },
+     "3000": {
+      "win": 19.35,
+      "draw": 59.9,
+      "loss": 20.75
+     },
+     "10000": {
+      "win": 19.314285714285713,
+      "draw": 62.47142857142857,
+      "loss": 18.214285714285715
+     },
+     "20000": {
+      "win": 18.06,
+      "draw": 63.54,
+      "loss": 18.4
+     }
+    },
+    "after": {
+     "random": {
+      "win": 94.2,
+      "draw": 4.8,
+      "loss": 1.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 84.6,
+      "loss": 15.4
+     }
+    },
+    "flipped": {
+     "win": 10.05,
+     "draw": 7.1,
+     "loss": 82.85
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 2192946,
+    "updates_per_game": 109.6473
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 66.0,
+      "draw": 11.0,
+      "loss": 23.0
+     },
+     "300": {
+      "win": 69.0,
+      "draw": 7.0,
+      "loss": 24.0
+     },
+     "1000": {
+      "win": 81.14285714285714,
+      "draw": 8.714285714285714,
+      "loss": 10.142857142857142
+     },
+     "3000": {
+      "win": 83.75,
+      "draw": 8.15,
+      "loss": 8.1
+     },
+     "10000": {
+      "win": 84.4,
+      "draw": 7.514285714285714,
+      "loss": 8.085714285714285
+     },
+     "20000": {
+      "win": 85.28,
+      "draw": 6.92,
+      "loss": 7.8
+     }
+    },
+    "after": {
+     "random": {
+      "win": 80.95,
+      "draw": 10.05,
+      "loss": 9.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 43.1,
+      "loss": 56.9
+     }
+    },
+    "flipped": {
+     "win": 16.2,
+     "draw": 17.6,
+     "loss": 66.2
+    },
+    "entries": 4646,
+    "pairs": 0,
+    "updates": 1932392,
+    "updates_per_game": 96.6196
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 70.0,
+      "draw": 7.0,
+      "loss": 23.0
+     },
+     "300": {
+      "win": 65.5,
+      "draw": 12.0,
+      "loss": 22.5
+     },
+     "1000": {
+      "win": 83.71428571428571,
+      "draw": 8.571428571428571,
+      "loss": 7.714285714285714
+     },
+     "3000": {
+      "win": 83.9,
+      "draw": 7.05,
+      "loss": 9.05
+     },
+     "10000": {
+      "win": 83.84285714285714,
+      "draw": 7.385714285714286,
+      "loss": 8.771428571428572
+     },
+     "20000": {
+      "win": 85.48,
+      "draw": 6.66,
+      "loss": 7.86
+     }
+    },
+    "after": {
+     "random": {
+      "win": 91.2,
+      "draw": 5.95,
+      "loss": 2.85
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 43.55,
+      "loss": 56.45
+     }
+    },
+    "flipped": {
+     "win": 18.0,
+     "draw": 16.4,
+     "loss": 65.6
+    },
+    "entries": 4705,
+    "pairs": 0,
+    "updates": 1926605,
+    "updates_per_game": 96.33025
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 62.0,
+      "draw": 8.0,
+      "loss": 30.0
+     },
+     "300": {
+      "win": 64.0,
+      "draw": 11.0,
+      "loss": 25.0
+     },
+     "1000": {
+      "win": 76.0,
+      "draw": 10.857142857142858,
+      "loss": 13.142857142857142
+     },
+     "3000": {
+      "win": 82.15,
+      "draw": 9.15,
+      "loss": 8.7
+     },
+     "10000": {
+      "win": 84.08571428571429,
+      "draw": 7.428571428571429,
+      "loss": 8.485714285714286
+     },
+     "20000": {
+      "win": 85.52,
+      "draw": 6.49,
+      "loss": 7.99
+     }
+    },
+    "after": {
+     "random": {
+      "win": 91.95,
+      "draw": 3.4,
+      "loss": 4.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 1.45,
+      "loss": 98.55
+     }
+    },
+    "flipped": {
+     "win": 13.4,
+     "draw": 20.5,
+     "loss": 66.1
+    },
+    "entries": 4798,
+    "pairs": 0,
+    "updates": 1936900,
+    "updates_per_game": 96.845
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 29.0,
+      "loss": 71.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 44.0,
+      "loss": 56.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 66.14285714285714,
+      "loss": 33.857142857142854
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 83.7,
+      "loss": 16.3
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 85.37142857142857,
+      "loss": 14.628571428571428
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 85.12,
+      "loss": 14.88
+     }
+    },
+    "after": {
+     "random": {
+      "win": 65.25,
+      "draw": 34.65,
+      "loss": 0.1
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 100.0,
+      "loss": 0.0
+     }
+    },
+    "flipped": {
+     "win": 8.1,
+     "draw": 0.7,
+     "loss": 91.2
+    },
+    "entries": 2395,
+    "pairs": 0,
+    "updates": 2651665,
+    "updates_per_game": 132.58325
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 36.0,
+      "loss": 64.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 45.0,
+      "loss": 55.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 54.142857142857146,
+      "loss": 45.857142857142854
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 78.8,
+      "loss": 21.2
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 85.55714285714286,
+      "loss": 14.442857142857143
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 86.33,
+      "loss": 13.67
+     }
+    },
+    "after": {
+     "random": {
+      "win": 59.05,
+      "draw": 40.8,
+      "loss": 0.15
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 99.35,
+      "loss": 0.65
+     }
+    },
+    "flipped": {
+     "win": 15.65,
+     "draw": 1.35,
+     "loss": 83.0
+    },
+    "entries": 2442,
+    "pairs": 0,
+    "updates": 2650533,
+    "updates_per_game": 132.52665
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 42.0,
+      "loss": 58.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 40.0,
+      "loss": 60.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 58.0,
+      "loss": 42.0
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 81.75,
+      "loss": 18.25
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 85.4,
+      "loss": 14.6
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 86.23,
+      "loss": 13.77
+     }
+    },
+    "after": {
+     "random": {
+      "win": 58.75,
+      "draw": 39.85,
+      "loss": 1.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 92.7,
+      "loss": 7.3
+     }
+    },
+    "flipped": {
+     "win": 14.55,
+     "draw": 3.25,
+     "loss": 82.2
+    },
+    "entries": 2347,
+    "pairs": 0,
+    "updates": 2651674,
+    "updates_per_game": 132.5837
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 36.0,
+      "draw": 15.0,
+      "loss": 49.0
+     },
+     "300": {
+      "win": 36.0,
+      "draw": 12.0,
+      "loss": 52.0
+     },
+     "1000": {
+      "win": 35.42857142857143,
+      "draw": 33.142857142857146,
+      "loss": 31.428571428571427
+     },
+     "3000": {
+      "win": 40.2,
+      "draw": 38.75,
+      "loss": 21.05
+     },
+     "10000": {
+      "win": 42.371428571428574,
+      "draw": 39.97142857142857,
+      "loss": 17.65714285714286
+     },
+     "20000": {
+      "win": 42.72,
+      "draw": 42.17,
+      "loss": 15.11
+     }
+    },
+    "after": {
+     "random": {
+      "win": 87.65,
+      "draw": 10.3,
+      "loss": 2.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 75.25,
+      "loss": 24.75
+     }
+    },
+    "flipped": {
+     "win": 13.9,
+     "draw": 12.1,
+     "loss": 74.0
+    },
+    "entries": 4349,
+    "pairs": 0,
+    "updates": 2204815,
+    "updates_per_game": 110.24075
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 22.0,
+      "draw": 18.0,
+      "loss": 60.0
+     },
+     "300": {
+      "win": 28.0,
+      "draw": 22.0,
+      "loss": 50.0
+     },
+     "1000": {
+      "win": 37.0,
+      "draw": 30.857142857142858,
+      "loss": 32.142857142857146
+     },
+     "3000": {
+      "win": 41.75,
+      "draw": 38.95,
+      "loss": 19.3
+     },
+     "10000": {
+      "win": 42.67142857142857,
+      "draw": 40.52857142857143,
+      "loss": 16.8
+     },
+     "20000": {
+      "win": 43.13,
+      "draw": 41.46,
+      "loss": 15.41
+     }
+    },
+    "after": {
+     "random": {
+      "win": 88.5,
+      "draw": 10.65,
+      "loss": 0.85
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 93.65,
+      "loss": 6.35
+     }
+    },
+    "flipped": {
+     "win": 13.7,
+     "draw": 11.3,
+     "loss": 75.0
+    },
+    "entries": 4294,
+    "pairs": 0,
+    "updates": 2210863,
+    "updates_per_game": 110.54315
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 26.0,
+      "draw": 20.0,
+      "loss": 54.0
+     },
+     "300": {
+      "win": 29.0,
+      "draw": 22.5,
+      "loss": 48.5
+     },
+     "1000": {
+      "win": 37.142857142857146,
+      "draw": 29.857142857142858,
+      "loss": 33.0
+     },
+     "3000": {
+      "win": 40.25,
+      "draw": 38.15,
+      "loss": 21.6
+     },
+     "10000": {
+      "win": 41.22857142857143,
+      "draw": 40.42857142857143,
+      "loss": 18.34285714285714
+     },
+     "20000": {
+      "win": 43.21,
+      "draw": 42.19,
+      "loss": 14.6
+     }
+    },
+    "after": {
+     "random": {
+      "win": 84.0,
+      "draw": 14.2,
+      "loss": 1.8
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 87.1,
+      "loss": 12.9
+     }
+    },
+    "flipped": {
+     "win": 9.1,
+     "draw": 5.95,
+     "loss": 84.95
+    },
+    "entries": 4338,
+    "pairs": 0,
+    "updates": 2211735,
+    "updates_per_game": 110.58675
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 37.0,
+      "draw": 32.0,
+      "loss": 31.0
+     },
+     "300": {
+      "win": 34.0,
+      "draw": 35.0,
+      "loss": 31.0
+     },
+     "1000": {
+      "win": 26.142857142857142,
+      "draw": 51.42857142857143,
+      "loss": 22.428571428571427
+     },
+     "3000": {
+      "win": 21.2,
+      "draw": 58.8,
+      "loss": 20.0
+     },
+     "10000": {
+      "win": 15.371428571428572,
+      "draw": 69.84285714285714,
+      "loss": 14.785714285714286
+     },
+     "20000": {
+      "win": 14.98,
+      "draw": 70.37,
+      "loss": 14.65
+     }
+    },
+    "after": {
+     "random": {
+      "win": 93.7,
+      "draw": 6.15,
+      "loss": 0.15
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 97.6,
+      "loss": 2.4
+     }
+    },
+    "flipped": {
+     "win": 8.55,
+     "draw": 13.0,
+     "loss": 78.45
+    },
+    "entries": 3756,
+    "pairs": 0,
+    "updates": 2468068,
+    "updates_per_game": 123.4034
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 37.0,
+      "draw": 25.0,
+      "loss": 38.0
+     },
+     "300": {
+      "win": 26.0,
+      "draw": 53.0,
+      "loss": 21.0
+     },
+     "1000": {
+      "win": 23.428571428571427,
+      "draw": 53.714285714285715,
+      "loss": 22.857142857142858
+     },
+     "3000": {
+      "win": 19.5,
+      "draw": 61.25,
+      "loss": 19.25
+     },
+     "10000": {
+      "win": 15.585714285714285,
+      "draw": 68.78571428571429,
+      "loss": 15.628571428571428
+     },
+     "20000": {
+      "win": 14.83,
+      "draw": 71.33,
+      "loss": 13.84
+     }
+    },
+    "after": {
+     "random": {
+      "win": 90.05,
+      "draw": 9.05,
+      "loss": 0.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 91.45,
+      "loss": 8.55
+     }
+    },
+    "flipped": {
+     "win": 14.15,
+     "draw": 9.85,
+     "loss": 76.0
+    },
+    "entries": 3691,
+    "pairs": 0,
+    "updates": 2474325,
+    "updates_per_game": 123.71625
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 47.0,
+      "draw": 18.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 37.0,
+      "draw": 31.0,
+      "loss": 32.0
+     },
+     "1000": {
+      "win": 24.285714285714285,
+      "draw": 52.857142857142854,
+      "loss": 22.857142857142858
+     },
+     "3000": {
+      "win": 21.4,
+      "draw": 58.75,
+      "loss": 19.85
+     },
+     "10000": {
+      "win": 14.885714285714286,
+      "draw": 69.98571428571428,
+      "loss": 15.128571428571428
+     },
+     "20000": {
+      "win": 14.41,
+      "draw": 71.35,
+      "loss": 14.24
+     }
+    },
+    "after": {
+     "random": {
+      "win": 94.25,
+      "draw": 5.45,
+      "loss": 0.3
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 93.95,
+      "loss": 6.05
+     }
+    },
+    "flipped": {
+     "win": 11.5,
+     "draw": 7.3,
+     "loss": 81.2
+    },
+    "entries": 3794,
+    "pairs": 0,
+    "updates": 2476128,
+    "updates_per_game": 123.8064
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 54.0,
+      "draw": 8.0,
+      "loss": 38.0
+     },
+     "300": {
+      "win": 55.0,
+      "draw": 7.0,
+      "loss": 38.0
+     },
+     "1000": {
+      "win": 66.71428571428571,
+      "draw": 5.428571428571429,
+      "loss": 27.857142857142858
+     },
+     "3000": {
+      "win": 68.8,
+      "draw": 3.3,
+      "loss": 27.9
+     },
+     "10000": {
+      "win": 70.52857142857142,
+      "draw": 2.8,
+      "loss": 26.67142857142857
+     },
+     "20000": {
+      "win": 70.61,
+      "draw": 4.21,
+      "loss": 25.18
+     }
+    },
+    "after": {
+     "random": {
+      "win": 67.0,
+      "draw": 1.9,
+      "loss": 31.1
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 0.0,
+      "loss": 100.0
+     }
+    },
+    "flipped": {
+     "win": 52.9,
+     "draw": 18.05,
+     "loss": 29.05
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 4726567,
+    "updates_per_game": 236.32835
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 54.0,
+      "draw": 11.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 55.0,
+      "draw": 4.0,
+      "loss": 41.0
+     },
+     "1000": {
+      "win": 66.28571428571429,
+      "draw": 6.142857142857143,
+      "loss": 27.571428571428573
+     },
+     "3000": {
+      "win": 69.95,
+      "draw": 3.05,
+      "loss": 27.0
+     },
+     "10000": {
+      "win": 69.84285714285714,
+      "draw": 3.5428571428571427,
+      "loss": 26.614285714285714
+     },
+     "20000": {
+      "win": 69.84,
+      "draw": 3.49,
+      "loss": 26.67
+     }
+    },
+    "after": {
+     "random": {
+      "win": 61.25,
+      "draw": 2.3,
+      "loss": 36.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 0.0,
+      "loss": 100.0
+     }
+    },
+    "flipped": {
+     "win": 33.4,
+     "draw": 28.15,
+     "loss": 38.45
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 4674231,
+    "updates_per_game": 233.71155
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 55.0,
+      "draw": 8.0,
+      "loss": 37.0
+     },
+     "300": {
+      "win": 59.0,
+      "draw": 8.5,
+      "loss": 32.5
+     },
+     "1000": {
+      "win": 61.42857142857143,
+      "draw": 4.428571428571429,
+      "loss": 34.142857142857146
+     },
+     "3000": {
+      "win": 67.25,
+      "draw": 2.95,
+      "loss": 29.8
+     },
+     "10000": {
+      "win": 69.17142857142858,
+      "draw": 3.057142857142857,
+      "loss": 27.771428571428572
+     },
+     "20000": {
+      "win": 71.05,
+      "draw": 4.0,
+      "loss": 24.95
+     }
+    },
+    "after": {
+     "random": {
+      "win": 75.4,
+      "draw": 7.0,
+      "loss": 17.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 14.2,
+      "loss": 85.8
+     }
+    },
+    "flipped": {
+     "win": 35.25,
+     "draw": 27.45,
+     "loss": 37.3
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 4701537,
+    "updates_per_game": 235.07685
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 18.0,
+      "loss": 82.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 21.0,
+      "loss": 79.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 14.285714285714286,
+      "loss": 85.71428571428571
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 19.85,
+      "loss": 80.15
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 21.071428571428573,
+      "loss": 78.92857142857143
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 21.2,
+      "loss": 78.8
+     }
+    },
+    "after": {
+     "random": {
+      "win": 55.2,
+      "draw": 14.35,
+      "loss": 30.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 50.85,
+      "loss": 49.15
+     }
+    },
+    "flipped": {
+     "win": 36.35,
+     "draw": 4.95,
+     "loss": 58.7
+    },
+    "entries": 45,
+    "pairs": 18,
+    "updates": 897292,
+    "updates_per_game": 44.8646
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 24.0,
+      "loss": 76.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 28.5,
+      "loss": 71.5
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 22.0,
+      "loss": 78.0
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 14.1,
+      "loss": 85.9
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 18.014285714285716,
+      "loss": 81.98571428571428
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 19.93,
+      "loss": 80.07
+     }
+    },
+    "after": {
+     "random": {
+      "win": 38.6,
+      "draw": 17.85,
+      "loss": 43.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 2.95,
+      "loss": 97.05
+     }
+    },
+    "flipped": {
+     "win": 49.9,
+     "draw": 20.35,
+     "loss": 29.75
+    },
+    "entries": 39,
+    "pairs": 12,
+    "updates": 837819,
+    "updates_per_game": 41.89095
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 19.0,
+      "loss": 81.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 17.0,
+      "loss": 83.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 22.714285714285715,
+      "loss": 77.28571428571429
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 21.35,
+      "loss": 78.65
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 26.442857142857143,
+      "loss": 73.55714285714286
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 25.29,
+      "loss": 74.71
+     }
+    },
+    "after": {
+     "random": {
+      "win": 31.8,
+      "draw": 35.0,
+      "loss": 33.2
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 36.4,
+      "loss": 63.6
+     }
+    },
+    "flipped": {
+     "win": 34.75,
+     "draw": 19.35,
+     "loss": 45.9
+    },
+    "entries": 44,
+    "pairs": 17,
+    "updates": 938675,
+    "updates_per_game": 46.93375
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 27.0,
+      "draw": 7.0,
+      "loss": 66.0
+     },
+     "300": {
+      "win": 26.0,
+      "draw": 11.5,
+      "loss": 62.5
+     },
+     "1000": {
+      "win": 26.571428571428573,
+      "draw": 19.857142857142858,
+      "loss": 53.57142857142857
+     },
+     "3000": {
+      "win": 29.05,
+      "draw": 11.85,
+      "loss": 59.1
+     },
+     "10000": {
+      "win": 34.47142857142857,
+      "draw": 15.114285714285714,
+      "loss": 50.41428571428571
+     },
+     "20000": {
+      "win": 38.55,
+      "draw": 26.27,
+      "loss": 35.18
+     }
+    },
+    "after": {
+     "random": {
+      "win": 81.75,
+      "draw": 9.1,
+      "loss": 9.15
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 75.55,
+      "loss": 24.45
+     }
+    },
+    "flipped": {
+     "win": 42.2,
+     "draw": 20.9,
+     "loss": 36.9
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 4820979,
+    "updates_per_game": 241.04895
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 21.0,
+      "draw": 15.0,
+      "loss": 64.0
+     },
+     "300": {
+      "win": 22.0,
+      "draw": 21.0,
+      "loss": 57.0
+     },
+     "1000": {
+      "win": 26.0,
+      "draw": 20.285714285714285,
+      "loss": 53.714285714285715
+     },
+     "3000": {
+      "win": 30.9,
+      "draw": 13.6,
+      "loss": 55.5
+     },
+     "10000": {
+      "win": 34.542857142857144,
+      "draw": 15.657142857142857,
+      "loss": 49.8
+     },
+     "20000": {
+      "win": 38.83,
+      "draw": 26.29,
+      "loss": 34.88
+     }
+    },
+    "after": {
+     "random": {
+      "win": 84.2,
+      "draw": 5.7,
+      "loss": 10.1
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 72.3,
+      "loss": 27.7
+     }
+    },
+    "flipped": {
+     "win": 42.9,
+     "draw": 22.0,
+     "loss": 35.1
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 4815836,
+    "updates_per_game": 240.7918
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 28.0,
+      "draw": 10.0,
+      "loss": 62.0
+     },
+     "300": {
+      "win": 20.5,
+      "draw": 14.0,
+      "loss": 65.5
+     },
+     "1000": {
+      "win": 28.714285714285715,
+      "draw": 8.857142857142858,
+      "loss": 62.42857142857143
+     },
+     "3000": {
+      "win": 30.1,
+      "draw": 8.4,
+      "loss": 61.5
+     },
+     "10000": {
+      "win": 30.6,
+      "draw": 9.957142857142857,
+      "loss": 59.44285714285714
+     },
+     "20000": {
+      "win": 32.08,
+      "draw": 10.07,
+      "loss": 57.85
+     }
+    },
+    "after": {
+     "random": {
+      "win": 76.8,
+      "draw": 7.05,
+      "loss": 16.15
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 40.05,
+      "loss": 59.95
+     }
+    },
+    "flipped": {
+     "win": 37.05,
+     "draw": 15.55,
+     "loss": 47.4
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 4578533,
+    "updates_per_game": 228.92665
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 44.0,
+      "draw": 20.0,
+      "loss": 36.0
+     },
+     "300": {
+      "win": 48.0,
+      "draw": 10.5,
+      "loss": 41.5
+     },
+     "1000": {
+      "win": 48.42857142857143,
+      "draw": 3.857142857142857,
+      "loss": 47.714285714285715
+     },
+     "3000": {
+      "win": 50.15,
+      "draw": 0.65,
+      "loss": 49.2
+     },
+     "10000": {
+      "win": 50.44285714285714,
+      "draw": 0.11428571428571428,
+      "loss": 49.44285714285714
+     },
+     "20000": {
+      "win": 49.42,
+      "draw": 0.1,
+      "loss": 50.48
+     }
+    },
+    "after": {
+     "random": {
+      "win": 64.05,
+      "draw": 1.9,
+      "loss": 34.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 0.0,
+      "loss": 100.0
+     }
+    },
+    "flipped": {
+     "win": 32.05,
+     "draw": 25.8,
+     "loss": 42.15
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 3381731,
+    "updates_per_game": 169.08655
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 38.0,
+      "draw": 17.0,
+      "loss": 45.0
+     },
+     "300": {
+      "win": 48.5,
+      "draw": 5.0,
+      "loss": 46.5
+     },
+     "1000": {
+      "win": 48.714285714285715,
+      "draw": 1.4285714285714286,
+      "loss": 49.857142857142854
+     },
+     "3000": {
+      "win": 49.95,
+      "draw": 1.5,
+      "loss": 48.55
+     },
+     "10000": {
+      "win": 50.1,
+      "draw": 0.05714285714285714,
+      "loss": 49.84285714285714
+     },
+     "20000": {
+      "win": 49.76,
+      "draw": 0.05,
+      "loss": 50.19
+     }
+    },
+    "after": {
+     "random": {
+      "win": 68.7,
+      "draw": 3.75,
+      "loss": 27.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 13.2,
+      "loss": 86.8
+     }
+    },
+    "flipped": {
+     "win": 33.0,
+     "draw": 30.8,
+     "loss": 36.2
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 3323033,
+    "updates_per_game": 166.15165
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 44.0,
+      "draw": 13.0,
+      "loss": 43.0
+     },
+     "300": {
+      "win": 50.0,
+      "draw": 8.5,
+      "loss": 41.5
+     },
+     "1000": {
+      "win": 47.142857142857146,
+      "draw": 4.714285714285714,
+      "loss": 48.142857142857146
+     },
+     "3000": {
+      "win": 50.4,
+      "draw": 0.4,
+      "loss": 49.2
+     },
+     "10000": {
+      "win": 50.0,
+      "draw": 0.07142857142857142,
+      "loss": 49.92857142857143
+     },
+     "20000": {
+      "win": 50.45,
+      "draw": 0.07,
+      "loss": 49.48
+     }
+    },
+    "after": {
+     "random": {
+      "win": 76.3,
+      "draw": 0.7,
+      "loss": 23.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 0.0,
+      "loss": 100.0
+     }
+    },
+    "flipped": {
+     "win": 27.65,
+     "draw": 28.65,
+     "loss": 43.7
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 3362852,
+    "updates_per_game": 168.1426
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 51.0,
+      "draw": 13.0,
+      "loss": 36.0
+     },
+     "300": {
+      "win": 58.0,
+      "draw": 8.0,
+      "loss": 34.0
+     },
+     "1000": {
+      "win": 70.85714285714286,
+      "draw": 7.571428571428571,
+      "loss": 21.571428571428573
+     },
+     "3000": {
+      "win": 80.0,
+      "draw": 2.35,
+      "loss": 17.65
+     },
+     "10000": {
+      "win": 82.32857142857142,
+      "draw": 4.885714285714286,
+      "loss": 12.785714285714286
+     },
+     "20000": {
+      "win": 83.48,
+      "draw": 6.53,
+      "loss": 9.99
+     }
+    },
+    "after": {
+     "random": {
+      "win": 91.65,
+      "draw": 3.9,
+      "loss": 4.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 5.6,
+      "loss": 94.4
+     }
+    },
+    "flipped": {
+     "win": 6.85,
+     "draw": 14.3,
+     "loss": 78.85
+    },
+    "entries": 2611,
+    "pairs": 2584,
+    "updates": 14842261,
+    "updates_per_game": 742.11305
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 47.0,
+      "draw": 12.0,
+      "loss": 41.0
+     },
+     "300": {
+      "win": 55.5,
+      "draw": 13.5,
+      "loss": 31.0
+     },
+     "1000": {
+      "win": 71.14285714285714,
+      "draw": 5.428571428571429,
+      "loss": 23.428571428571427
+     },
+     "3000": {
+      "win": 77.0,
+      "draw": 3.05,
+      "loss": 19.95
+     },
+     "10000": {
+      "win": 81.94285714285714,
+      "draw": 4.442857142857143,
+      "loss": 13.614285714285714
+     },
+     "20000": {
+      "win": 83.65,
+      "draw": 6.62,
+      "loss": 9.73
+     }
+    },
+    "after": {
+     "random": {
+      "win": 85.3,
+      "draw": 10.1,
+      "loss": 4.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 61.15,
+      "loss": 38.85
+     }
+    },
+    "flipped": {
+     "win": 14.45,
+     "draw": 11.4,
+     "loss": 74.15
+    },
+    "entries": 2611,
+    "pairs": 2584,
+    "updates": 14814755,
+    "updates_per_game": 740.73775
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 58.0,
+      "draw": 7.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 57.5,
+      "draw": 12.0,
+      "loss": 30.5
+     },
+     "1000": {
+      "win": 65.42857142857143,
+      "draw": 7.714285714285714,
+      "loss": 26.857142857142858
+     },
+     "3000": {
+      "win": 78.1,
+      "draw": 3.25,
+      "loss": 18.65
+     },
+     "10000": {
+      "win": 81.64285714285714,
+      "draw": 4.828571428571428,
+      "loss": 13.528571428571428
+     },
+     "20000": {
+      "win": 83.88,
+      "draw": 5.79,
+      "loss": 10.33
+     }
+    },
+    "after": {
+     "random": {
+      "win": 86.55,
+      "draw": 6.4,
+      "loss": 7.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 52.6,
+      "loss": 47.4
+     }
+    },
+    "flipped": {
+     "win": 12.2,
+     "draw": 8.85,
+     "loss": 78.95
+    },
+    "entries": 2611,
+    "pairs": 2584,
+    "updates": 14700089,
+    "updates_per_game": 735.00445
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 18.0,
+      "loss": 82.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 21.0,
+      "loss": 79.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 18.428571428571427,
+      "loss": 81.57142857142857
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 24.85,
+      "loss": 75.15
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 29.15714285714286,
+      "loss": 70.84285714285714
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 42.46,
+      "loss": 57.54
+     }
+    },
+    "after": {
+     "random": {
+      "win": 51.4,
+      "draw": 29.7,
+      "loss": 18.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 56.35,
+      "loss": 43.65
+     }
+    },
+    "flipped": {
+     "win": 51.8,
+     "draw": 5.15,
+     "loss": 43.05
+    },
+    "entries": 85,
+    "pairs": 58,
+    "updates": 1157163,
+    "updates_per_game": 57.85815
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 24.0,
+      "loss": 76.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 28.5,
+      "loss": 71.5
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 22.0,
+      "loss": 78.0
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 14.1,
+      "loss": 85.9
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 23.571428571428573,
+      "loss": 76.42857142857143
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 38.97,
+      "loss": 61.03
+     }
+    },
+    "after": {
+     "random": {
+      "win": 29.0,
+      "draw": 33.55,
+      "loss": 37.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 41.2,
+      "loss": 58.8
+     }
+    },
+    "flipped": {
+     "win": 43.0,
+     "draw": 7.05,
+     "loss": 49.95
+    },
+    "entries": 128,
+    "pairs": 101,
+    "updates": 1128137,
+    "updates_per_game": 56.40685
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 19.0,
+      "loss": 81.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 17.0,
+      "loss": 83.0
+     },
+     "1000": {
+      "win": 0.0,
+      "draw": 23.0,
+      "loss": 77.0
+     },
+     "3000": {
+      "win": 0.0,
+      "draw": 27.95,
+      "loss": 72.05
+     },
+     "10000": {
+      "win": 0.0,
+      "draw": 33.614285714285714,
+      "loss": 66.38571428571429
+     },
+     "20000": {
+      "win": 0.0,
+      "draw": 35.49,
+      "loss": 64.51
+     }
+    },
+    "after": {
+     "random": {
+      "win": 32.65,
+      "draw": 33.7,
+      "loss": 33.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 44.1,
+      "loss": 55.9
+     }
+    },
+    "flipped": {
+     "win": 33.75,
+     "draw": 22.45,
+     "loss": 43.8
+    },
+    "entries": 92,
+    "pairs": 65,
+    "updates": 1130103,
+    "updates_per_game": 56.50515
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 22.0,
+      "draw": 8.0,
+      "loss": 70.0
+     },
+     "300": {
+      "win": 28.5,
+      "draw": 13.0,
+      "loss": 58.5
+     },
+     "1000": {
+      "win": 29.857142857142858,
+      "draw": 21.857142857142858,
+      "loss": 48.285714285714285
+     },
+     "3000": {
+      "win": 39.7,
+      "draw": 23.15,
+      "loss": 37.15
+     },
+     "10000": {
+      "win": 40.785714285714285,
+      "draw": 32.68571428571428,
+      "loss": 26.52857142857143
+     },
+     "20000": {
+      "win": 42.47,
+      "draw": 35.98,
+      "loss": 21.55
+     }
+    },
+    "after": {
+     "random": {
+      "win": 90.05,
+      "draw": 7.35,
+      "loss": 2.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 88.7,
+      "loss": 11.3
+     }
+    },
+    "flipped": {
+     "win": 11.1,
+     "draw": 11.25,
+     "loss": 77.65
+    },
+    "entries": 2611,
+    "pairs": 2584,
+    "updates": 16356890,
+    "updates_per_game": 817.8445
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 23.0,
+      "draw": 15.0,
+      "loss": 62.0
+     },
+     "300": {
+      "win": 24.0,
+      "draw": 18.5,
+      "loss": 57.5
+     },
+     "1000": {
+      "win": 33.0,
+      "draw": 16.714285714285715,
+      "loss": 50.285714285714285
+     },
+     "3000": {
+      "win": 36.0,
+      "draw": 26.35,
+      "loss": 37.65
+     },
+     "10000": {
+      "win": 41.15714285714286,
+      "draw": 30.685714285714287,
+      "loss": 28.15714285714286
+     },
+     "20000": {
+      "win": 42.8,
+      "draw": 38.67,
+      "loss": 18.53
+     }
+    },
+    "after": {
+     "random": {
+      "win": 82.3,
+      "draw": 12.75,
+      "loss": 4.95
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 62.25,
+      "loss": 37.75
+     }
+    },
+    "flipped": {
+     "win": 12.75,
+     "draw": 8.1,
+     "loss": 79.15
+    },
+    "entries": 2611,
+    "pairs": 2584,
+    "updates": 16497394,
+    "updates_per_game": 824.8697
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 30.0,
+      "draw": 10.0,
+      "loss": 60.0
+     },
+     "300": {
+      "win": 27.5,
+      "draw": 9.0,
+      "loss": 63.5
+     },
+     "1000": {
+      "win": 28.428571428571427,
+      "draw": 14.0,
+      "loss": 57.57142857142857
+     },
+     "3000": {
+      "win": 37.45,
+      "draw": 17.55,
+      "loss": 45.0
+     },
+     "10000": {
+      "win": 41.1,
+      "draw": 32.55714285714286,
+      "loss": 26.34285714285714
+     },
+     "20000": {
+      "win": 42.97,
+      "draw": 37.17,
+      "loss": 19.86
+     }
+    },
+    "after": {
+     "random": {
+      "win": 91.25,
+      "draw": 8.45,
+      "loss": 0.3
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 97.9,
+      "loss": 2.1
+     }
+    },
+    "flipped": {
+     "win": 11.85,
+     "draw": 8.65,
+     "loss": 79.5
+    },
+    "entries": 2611,
+    "pairs": 2584,
+    "updates": 16439524,
+    "updates_per_game": 821.9762
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 44.0,
+      "draw": 20.0,
+      "loss": 36.0
+     },
+     "300": {
+      "win": 44.5,
+      "draw": 6.0,
+      "loss": 49.5
+     },
+     "1000": {
+      "win": 49.714285714285715,
+      "draw": 2.4285714285714284,
+      "loss": 47.857142857142854
+     },
+     "3000": {
+      "win": 48.2,
+      "draw": 3.85,
+      "loss": 47.95
+     },
+     "10000": {
+      "win": 21.32857142857143,
+      "draw": 58.05714285714286,
+      "loss": 20.614285714285714
+     },
+     "20000": {
+      "win": 17.12,
+      "draw": 65.65,
+      "loss": 17.23
+     }
+    },
+    "after": {
+     "random": {
+      "win": 85.65,
+      "draw": 11.1,
+      "loss": 3.25
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 57.75,
+      "loss": 42.25
+     }
+    },
+    "flipped": {
+     "win": 18.75,
+     "draw": 7.4,
+     "loss": 73.85
+    },
+    "entries": 2577,
+    "pairs": 2550,
+    "updates": 16846836,
+    "updates_per_game": 842.3418
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 35.0,
+      "draw": 16.0,
+      "loss": 49.0
+     },
+     "300": {
+      "win": 51.0,
+      "draw": 6.5,
+      "loss": 42.5
+     },
+     "1000": {
+      "win": 48.857142857142854,
+      "draw": 3.5714285714285716,
+      "loss": 47.57142857142857
+     },
+     "3000": {
+      "win": 45.9,
+      "draw": 9.05,
+      "loss": 45.05
+     },
+     "10000": {
+      "win": 18.914285714285715,
+      "draw": 61.142857142857146,
+      "loss": 19.942857142857143
+     },
+     "20000": {
+      "win": 17.1,
+      "draw": 66.45,
+      "loss": 16.45
+     }
+    },
+    "after": {
+     "random": {
+      "win": 87.6,
+      "draw": 7.8,
+      "loss": 4.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 60.2,
+      "loss": 39.8
+     }
+    },
+    "flipped": {
+     "win": 14.85,
+     "draw": 12.15,
+     "loss": 73.0
+    },
+    "entries": 2556,
+    "pairs": 2529,
+    "updates": 16156963,
+    "updates_per_game": 807.84815
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 52.0,
+      "draw": 8.0,
+      "loss": 40.0
+     },
+     "300": {
+      "win": 47.0,
+      "draw": 4.0,
+      "loss": 49.0
+     },
+     "1000": {
+      "win": 46.142857142857146,
+      "draw": 9.571428571428571,
+      "loss": 44.285714285714285
+     },
+     "3000": {
+      "win": 48.6,
+      "draw": 3.55,
+      "loss": 47.85
+     },
+     "10000": {
+      "win": 20.885714285714286,
+      "draw": 57.98571428571429,
+      "loss": 21.12857142857143
+     },
+     "20000": {
+      "win": 17.31,
+      "draw": 65.38,
+      "loss": 17.31
+     }
+    },
+    "after": {
+     "random": {
+      "win": 92.25,
+      "draw": 6.7,
+      "loss": 1.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 88.85,
+      "loss": 11.15
+     }
+    },
+    "flipped": {
+     "win": 10.7,
+     "draw": 5.5,
+     "loss": 83.8
+    },
+    "entries": 2556,
+    "pairs": 2529,
+    "updates": 15545017,
+    "updates_per_game": 777.25085
+   }
+  ],
+  "empty_table": [
+   {
+    "random": {
+     "win": 51.3,
+     "draw": 8.55,
+     "loss": 40.15
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 6.25,
+     "loss": 93.75
+    }
+   },
+   {
+    "random": {
+     "win": 49.75,
+     "draw": 8.45,
+     "loss": 41.8
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 4.9,
+     "loss": 95.1
+    }
+   },
+   {
+    "random": {
+     "win": 51.25,
+     "draw": 8.9,
+     "loss": 39.85
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 6.1,
+     "loss": 93.9
+    }
+   }
+  ]
+ },
+ "drive trial 20": {
+  "roads": 20,
+  "lives": [
+   {
+    "arm": "level 1 only",
+    "seed": 0,
+    "curve": {
+     "10": {
+      "distance": 70.2,
+      "completed": 0.0,
+      "offset": 0.958547492440341
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.15870372335946004,
+     "steering_change": 0.41310625
+    },
+    "noisy": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.38925245187909535,
+     "steering_change": 0.4727625
+    },
+    "entries": 206,
+    "pairs": 0,
+    "updates_per_step": 44.145583832335326,
+    "steps": 2672.0
+   },
+   {
+    "arm": "level 1 only",
+    "seed": 1,
+    "curve": {
+     "10": {
+      "distance": 66.4,
+      "completed": 10.0,
+      "offset": 1.1164581060181842
+     }
+    },
+    "after": {
+     "distance": 392.275,
+     "worst": 13.0,
+     "completed": 98.0,
+     "offset": 0.25243963853491497,
+     "steering_change": 0.21334522974953796
+    },
+    "noisy": {
+     "distance": 212.96,
+     "worst": 11.0,
+     "completed": 24.0,
+     "offset": 0.5977322663424479,
+     "steering_change": 0.3296745867768595
+    },
+    "entries": 207,
+    "pairs": 0,
+    "updates_per_step": 56.84160756501182,
+    "steps": 4230.0
+   },
+   {
+    "arm": "level 1 only",
+    "seed": 2,
+    "curve": {
+     "10": {
+      "distance": 209.4,
+      "completed": 50.0,
+      "offset": 0.7529271230940857
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.06301593502308628,
+     "steering_change": 0.708875
+    },
+    "noisy": {
+     "distance": 388.13,
+     "worst": 14.0,
+     "completed": 94.0,
+     "offset": 0.24217663727806746,
+     "steering_change": 0.5759990209465901
+    },
+    "entries": 198,
+    "pairs": 0,
+    "updates_per_step": 47.291270101739414,
+    "steps": 6094.0
+   },
+   {
+    "arm": "grows pairs",
+    "seed": 0,
+    "curve": {
+     "10": {
+      "distance": 135.6,
+      "completed": 0.0,
+      "offset": 0.8184862167701553
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.08078189077989993,
+     "steering_change": 0.8540875
+    },
+    "noisy": {
+     "distance": 258.585,
+     "worst": 15.0,
+     "completed": 36.0,
+     "offset": 0.7815117313465464,
+     "steering_change": 0.35370381112593535
+    },
+    "entries": 1197,
+    "pairs": 1066,
+    "updates_per_step": 290.7439218812276,
+    "steps": 5018.0
+   },
+   {
+    "arm": "grows pairs",
+    "seed": 1,
+    "curve": {
+     "10": {
+      "distance": 66.4,
+      "completed": 10.0,
+      "offset": 1.1141450875687604
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.0736831535267313,
+     "steering_change": 0.80010625
+    },
+    "noisy": {
+     "distance": 206.59,
+     "worst": 12.0,
+     "completed": 18.5,
+     "offset": 0.6092272093070462,
+     "steering_change": 0.4617600077448086
+    },
+    "entries": 922,
+    "pairs": 786,
+    "updates_per_step": 293.35649935649934,
+    "steps": 4662.0
+   },
+   {
+    "arm": "grows pairs",
+    "seed": 2,
+    "curve": {
+     "10": {
+      "distance": 138.4,
+      "completed": 20.0,
+      "offset": 0.8558278486309734
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.19441303785664435,
+     "steering_change": 0.38215625
+    },
+    "noisy": {
+     "distance": 342.1,
+     "worst": 14.0,
+     "completed": 72.5,
+     "offset": 0.44279963952541396,
+     "steering_change": 0.3854647763811751
+    },
+    "entries": 1071,
+    "pairs": 952,
+    "updates_per_step": 277.8785377358491,
+    "steps": 4240.0
+   },
+   {
+    "arm": "all pairs",
+    "seed": 0,
+    "curve": {
+     "10": {
+      "distance": 90.8,
+      "completed": 10.0,
+      "offset": 0.860740744756925
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.1636241312342162,
+     "steering_change": 0.34016875
+    },
+    "noisy": {
+     "distance": 387.565,
+     "worst": 16.0,
+     "completed": 93.5,
+     "offset": 0.3197206609770607,
+     "steering_change": 0.33379562137963953
+    },
+    "entries": 2375,
+    "pairs": 0,
+    "updates_per_step": 284.96903015484924,
+    "steps": 4908.0
+   },
+   {
+    "arm": "all pairs",
+    "seed": 1,
+    "curve": {
+     "10": {
+      "distance": 247.1,
+      "completed": 60.0,
+      "offset": 0.6571636362843529
+     }
+    },
+    "after": {
+     "distance": 386.345,
+     "worst": 5.0,
+     "completed": 96.5,
+     "offset": 0.08781760362093673,
+     "steering_change": 0.353078207301764
+    },
+    "noisy": {
+     "distance": 188.075,
+     "worst": 6.0,
+     "completed": 19.5,
+     "offset": 0.3346487642943763,
+     "steering_change": 0.41935398112455136
+    },
+    "entries": 1807,
+    "pairs": 0,
+    "updates_per_step": 301.57193633132437,
+    "steps": 6471.0
+   },
+   {
+    "arm": "all pairs",
+    "seed": 2,
+    "curve": {
+     "10": {
+      "distance": 97.8,
+      "completed": 20.0,
+      "offset": 1.1207892811204632
+     }
+    },
+    "after": {
+     "distance": 371.035,
+     "worst": 10.0,
+     "completed": 92.5,
+     "offset": 0.07136284872743685,
+     "steering_change": 0.6377498079695986
+    },
+    "noisy": {
+     "distance": 101.295,
+     "worst": 10.0,
+     "completed": 3.0,
+     "offset": 0.45738383101961566,
+     "steering_change": 0.4350412162495681
+    },
+    "entries": 2335,
+    "pairs": 0,
+    "updates_per_step": 299.9666532744074,
+    "steps": 4978.0
+   }
+  ],
+  "empty_table": {
+   "distance": 39.765,
+   "worst": 10.0,
+   "completed": 0.0,
+   "offset": 1.2006547744655995,
+   "steering_change": 0.0
+  },
+  "hand_rule": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.018128749185069216,
+   "steering_change": 0.011365478174625193
+  },
+  "hand_rule_noise": {
+   "distance": 399.525,
+   "worst": 305.0,
+   "completed": 99.5,
+   "offset": 0.28397699981283236,
+   "steering_change": 0.410109640811522
+  }
+ },
+ "tictactoe trial 300": {
+  "games": 300,
+  "test": 2000,
+  "lives": [
+   {
+    "arm": "cells",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 41.0,
+      "draw": 20.0,
+      "loss": 39.0
+     },
+     "300": {
+      "win": 55.5,
+      "draw": 10.5,
+      "loss": 34.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 44.2,
+      "draw": 5.55,
+      "loss": 50.25
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 0.0,
+      "loss": 100.0
+     }
+    },
+    "flipped": {
+     "win": 39.8,
+     "draw": 10.35,
+     "loss": 49.85
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 14255,
+    "updates_per_game": 47.516666666666666
+   },
+   {
+    "arm": "cells",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 50.0,
+      "draw": 15.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 48.5,
+      "draw": 7.5,
+      "loss": 44.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 62.0,
+      "draw": 10.45,
+      "loss": 27.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 40.45,
+      "loss": 59.55
+     }
+    },
+    "flipped": {
+     "win": 47.1,
+     "draw": 11.7,
+     "loss": 41.2
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 13133,
+    "updates_per_game": 43.776666666666664
+   },
+   {
+    "arm": "cells",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 48.0,
+      "draw": 15.0,
+      "loss": 37.0
+     },
+     "300": {
+      "win": 45.0,
+      "draw": 18.0,
+      "loss": 37.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 60.05,
+      "draw": 5.35,
+      "loss": 34.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 5.85,
+      "loss": 94.15
+     }
+    },
+    "flipped": {
+     "win": 38.9,
+     "draw": 4.5,
+     "loss": 56.6
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 13677,
+    "updates_per_game": 45.59
+   },
+   {
+    "arm": "cells",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 21.0,
+      "loss": 79.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 20.5,
+      "loss": 79.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 57.1,
+      "draw": 10.5,
+      "loss": 32.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 16.75,
+      "loss": 83.25
+     }
+    },
+    "flipped": {
+     "win": 31.8,
+     "draw": 11.55,
+     "loss": 56.65
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 12085,
+    "updates_per_game": 40.28333333333333
+   },
+   {
+    "arm": "cells",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 24.0,
+      "loss": 76.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 30.0,
+      "loss": 70.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 39.1,
+      "draw": 31.25,
+      "loss": 29.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 42.25,
+      "loss": 57.75
+     }
+    },
+    "flipped": {
+     "win": 27.6,
+     "draw": 23.75,
+     "loss": 48.65
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 12685,
+    "updates_per_game": 42.28333333333333
+   },
+   {
+    "arm": "cells",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 16.0,
+      "loss": 84.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 21.5,
+      "loss": 78.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 33.6,
+      "draw": 28.95,
+      "loss": 37.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 30.55,
+      "loss": 69.45
+     }
+    },
+    "flipped": {
+     "win": 28.85,
+     "draw": 33.9,
+     "loss": 37.25
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 11817,
+    "updates_per_game": 39.39
+   },
+   {
+    "arm": "cells",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 23.0,
+      "draw": 18.0,
+      "loss": 59.0
+     },
+     "300": {
+      "win": 24.5,
+      "draw": 15.5,
+      "loss": 60.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 47.3,
+      "draw": 13.65,
+      "loss": 39.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 34.65,
+      "loss": 65.35
+     }
+    },
+    "flipped": {
+     "win": 30.8,
+     "draw": 18.5,
+     "loss": 50.7
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 12528,
+    "updates_per_game": 41.76
+   },
+   {
+    "arm": "cells",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 26.0,
+      "draw": 10.0,
+      "loss": 64.0
+     },
+     "300": {
+      "win": 26.5,
+      "draw": 13.5,
+      "loss": 60.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 36.4,
+      "draw": 25.65,
+      "loss": 37.95
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 29.45,
+      "loss": 70.55
+     }
+    },
+    "flipped": {
+     "win": 34.3,
+     "draw": 22.45,
+     "loss": 43.25
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 12018,
+    "updates_per_game": 40.06
+   },
+   {
+    "arm": "cells",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 25.0,
+      "draw": 15.0,
+      "loss": 60.0
+     },
+     "300": {
+      "win": 21.5,
+      "draw": 7.0,
+      "loss": 71.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 52.7,
+      "draw": 16.0,
+      "loss": 31.3
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 31.8,
+      "loss": 68.2
+     }
+    },
+    "flipped": {
+     "win": 29.9,
+     "draw": 14.7,
+     "loss": 55.4
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 12160,
+    "updates_per_game": 40.53333333333333
+   },
+   {
+    "arm": "cells",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 46.0,
+      "draw": 14.0,
+      "loss": 40.0
+     },
+     "300": {
+      "win": 40.5,
+      "draw": 18.0,
+      "loss": 41.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 59.15,
+      "draw": 12.0,
+      "loss": 28.85
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 5.15,
+      "loss": 94.85
+     }
+    },
+    "flipped": {
+     "win": 27.25,
+     "draw": 11.95,
+     "loss": 60.8
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 13102,
+    "updates_per_game": 43.67333333333333
+   },
+   {
+    "arm": "cells",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 47.0,
+      "draw": 9.0,
+      "loss": 44.0
+     },
+     "300": {
+      "win": 40.0,
+      "draw": 9.5,
+      "loss": 50.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 43.5,
+      "draw": 21.9,
+      "loss": 34.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 1.25,
+      "loss": 98.75
+     }
+    },
+    "flipped": {
+     "win": 25.35,
+     "draw": 24.4,
+     "loss": 50.25
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 12765,
+    "updates_per_game": 42.55
+   },
+   {
+    "arm": "cells",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 47.0,
+      "draw": 14.0,
+      "loss": 39.0
+     },
+     "300": {
+      "win": 38.5,
+      "draw": 16.0,
+      "loss": 45.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 40.2,
+      "draw": 20.35,
+      "loss": 39.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 23.35,
+      "loss": 76.65
+     }
+    },
+    "flipped": {
+     "win": 31.5,
+     "draw": 24.5,
+     "loss": 44.0
+    },
+    "entries": 27,
+    "pairs": 0,
+    "updates": 12718,
+    "updates_per_game": 42.39333333333333
+   },
+   {
+    "arm": "lines",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 66.0,
+      "draw": 13.0,
+      "loss": 21.0
+     },
+     "300": {
+      "win": 81.5,
+      "draw": 7.5,
+      "loss": 11.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 84.95,
+      "draw": 8.35,
+      "loss": 6.7
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 34.5,
+      "loss": 65.5
+     }
+    },
+    "flipped": {
+     "win": 15.35,
+     "draw": 12.3,
+     "loss": 72.35
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 15204,
+    "updates_per_game": 50.68
+   },
+   {
+    "arm": "lines",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 68.0,
+      "draw": 6.0,
+      "loss": 26.0
+     },
+     "300": {
+      "win": 78.5,
+      "draw": 7.5,
+      "loss": 14.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 81.55,
+      "draw": 5.0,
+      "loss": 13.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 44.6,
+      "loss": 55.4
+     }
+    },
+    "flipped": {
+     "win": 24.95,
+     "draw": 14.65,
+     "loss": 60.4
+    },
+    "entries": 206,
+    "pairs": 0,
+    "updates": 14127,
+    "updates_per_game": 47.09
+   },
+   {
+    "arm": "lines",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 61.0,
+      "draw": 13.0,
+      "loss": 26.0
+     },
+     "300": {
+      "win": 71.0,
+      "draw": 10.0,
+      "loss": 19.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 76.4,
+      "draw": 9.8,
+      "loss": 13.8
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 40.1,
+      "loss": 59.9
+     }
+    },
+    "flipped": {
+     "win": 19.35,
+     "draw": 16.3,
+     "loss": 64.35
+    },
+    "entries": 207,
+    "pairs": 0,
+    "updates": 15345,
+    "updates_per_game": 51.15
+   },
+   {
+    "arm": "lines",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 31.0,
+      "loss": 69.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 51.0,
+      "loss": 49.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 48.6,
+      "draw": 28.85,
+      "loss": 22.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 55.35,
+      "loss": 44.65
+     }
+    },
+    "flipped": {
+     "win": 30.3,
+     "draw": 2.6,
+     "loss": 67.1
+    },
+    "entries": 200,
+    "pairs": 0,
+    "updates": 17298,
+    "updates_per_game": 57.66
+   },
+   {
+    "arm": "lines",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 37.0,
+      "loss": 63.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 49.5,
+      "loss": 50.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 39.55,
+      "draw": 40.45,
+      "loss": 20.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 59.0,
+      "loss": 41.0
+     }
+    },
+    "flipped": {
+     "win": 30.8,
+     "draw": 4.9,
+     "loss": 64.3
+    },
+    "entries": 200,
+    "pairs": 0,
+    "updates": 17172,
+    "updates_per_game": 57.24
+   },
+   {
+    "arm": "lines",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 32.0,
+      "loss": 68.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 42.0,
+      "loss": 58.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 43.8,
+      "draw": 40.4,
+      "loss": 15.8
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 61.7,
+      "loss": 38.3
+     }
+    },
+    "flipped": {
+     "win": 31.6,
+     "draw": 4.6,
+     "loss": 63.8
+    },
+    "entries": 200,
+    "pairs": 0,
+    "updates": 16726,
+    "updates_per_game": 55.75333333333333
+   },
+   {
+    "arm": "lines",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 20.0,
+      "draw": 16.0,
+      "loss": 64.0
+     },
+     "300": {
+      "win": 28.5,
+      "draw": 23.5,
+      "loss": 48.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 70.45,
+      "draw": 13.4,
+      "loss": 16.15
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 21.85,
+      "loss": 78.15
+     }
+    },
+    "flipped": {
+     "win": 19.4,
+     "draw": 12.55,
+     "loss": 68.05
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 15858,
+    "updates_per_game": 52.86
+   },
+   {
+    "arm": "lines",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 22.0,
+      "draw": 20.0,
+      "loss": 58.0
+     },
+     "300": {
+      "win": 32.5,
+      "draw": 28.0,
+      "loss": 39.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 75.15,
+      "draw": 15.1,
+      "loss": 9.75
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 70.55,
+      "loss": 29.45
+     }
+    },
+    "flipped": {
+     "win": 24.2,
+     "draw": 11.3,
+     "loss": 64.5
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 16619,
+    "updates_per_game": 55.39666666666667
+   },
+   {
+    "arm": "lines",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 35.0,
+      "draw": 8.0,
+      "loss": 57.0
+     },
+     "300": {
+      "win": 38.5,
+      "draw": 17.0,
+      "loss": 44.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 72.25,
+      "draw": 14.75,
+      "loss": 13.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 42.05,
+      "loss": 57.95
+     }
+    },
+    "flipped": {
+     "win": 17.75,
+     "draw": 11.2,
+     "loss": 71.05
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 15435,
+    "updates_per_game": 51.45
+   },
+   {
+    "arm": "lines",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 36.0,
+      "draw": 30.0,
+      "loss": 34.0
+     },
+     "300": {
+      "win": 34.0,
+      "draw": 38.0,
+      "loss": 28.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 88.45,
+      "draw": 6.4,
+      "loss": 5.15
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 44.75,
+      "loss": 55.25
+     }
+    },
+    "flipped": {
+     "win": 13.15,
+     "draw": 10.55,
+     "loss": 76.3
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 16323,
+    "updates_per_game": 54.41
+   },
+   {
+    "arm": "lines",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 35.0,
+      "draw": 20.0,
+      "loss": 45.0
+     },
+     "300": {
+      "win": 32.0,
+      "draw": 39.0,
+      "loss": 29.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 91.45,
+      "draw": 6.45,
+      "loss": 2.1
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 85.5,
+      "loss": 14.5
+     }
+    },
+    "flipped": {
+     "win": 8.55,
+     "draw": 13.6,
+     "loss": 77.85
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 16062,
+    "updates_per_game": 53.54
+   },
+   {
+    "arm": "lines",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 35.0,
+      "draw": 38.0,
+      "loss": 27.0
+     },
+     "300": {
+      "win": 35.0,
+      "draw": 35.5,
+      "loss": 29.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 83.6,
+      "draw": 11.8,
+      "loss": 4.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 72.95,
+      "loss": 27.05
+     }
+    },
+    "flipped": {
+     "win": 17.45,
+     "draw": 15.8,
+     "loss": 66.75
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates": 15720,
+    "updates_per_game": 52.4
+   },
+   {
+    "arm": "board",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 50.0,
+      "draw": 11.0,
+      "loss": 39.0
+     },
+     "300": {
+      "win": 59.5,
+      "draw": 6.0,
+      "loss": 34.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 55.1,
+      "draw": 12.5,
+      "loss": 32.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 23.1,
+      "loss": 76.9
+     }
+    },
+    "flipped": {
+     "win": 40.7,
+     "draw": 11.55,
+     "loss": 47.75
+    },
+    "entries": 573,
+    "pairs": 0,
+    "updates": 1733,
+    "updates_per_game": 5.776666666666666
+   },
+   {
+    "arm": "board",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 59.0,
+      "draw": 6.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 53.5,
+      "draw": 11.0,
+      "loss": 35.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 62.85,
+      "draw": 9.6,
+      "loss": 27.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 12.95,
+      "loss": 87.05
+     }
+    },
+    "flipped": {
+     "win": 34.95,
+     "draw": 11.65,
+     "loss": 53.4
+    },
+    "entries": 588,
+    "pairs": 0,
+    "updates": 1641,
+    "updates_per_game": 5.47
+   },
+   {
+    "arm": "board",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 59.0,
+      "draw": 7.0,
+      "loss": 34.0
+     },
+     "300": {
+      "win": 50.0,
+      "draw": 14.0,
+      "loss": 36.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 60.4,
+      "draw": 10.65,
+      "loss": 28.95
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 17.65,
+      "loss": 82.35
+     }
+    },
+    "flipped": {
+     "win": 39.7,
+     "draw": 12.7,
+     "loss": 47.6
+    },
+    "entries": 579,
+    "pairs": 0,
+    "updates": 1625,
+    "updates_per_game": 5.416666666666667
+   },
+   {
+    "arm": "board",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 16.0,
+      "loss": 84.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 19.5,
+      "loss": 80.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 48.05,
+      "draw": 13.5,
+      "loss": 38.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 35.3,
+      "loss": 64.7
+     }
+    },
+    "flipped": {
+     "win": 42.4,
+     "draw": 11.45,
+     "loss": 46.15
+    },
+    "entries": 587,
+    "pairs": 0,
+    "updates": 1065,
+    "updates_per_game": 3.55
+   },
+   {
+    "arm": "board",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 14.0,
+      "loss": 86.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 16.0,
+      "loss": 84.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 43.65,
+      "draw": 16.45,
+      "loss": 39.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 28.95,
+      "loss": 71.05
+     }
+    },
+    "flipped": {
+     "win": 39.5,
+     "draw": 12.3,
+     "loss": 48.2
+    },
+    "entries": 573,
+    "pairs": 0,
+    "updates": 1118,
+    "updates_per_game": 3.7266666666666666
+   },
+   {
+    "arm": "board",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 22.0,
+      "loss": 78.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 23.0,
+      "loss": 77.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 42.25,
+      "draw": 14.9,
+      "loss": 42.85
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 32.35,
+      "loss": 67.65
+     }
+    },
+    "flipped": {
+     "win": 42.5,
+     "draw": 8.85,
+     "loss": 48.65
+    },
+    "entries": 550,
+    "pairs": 0,
+    "updates": 990,
+    "updates_per_game": 3.3
+   },
+   {
+    "arm": "board",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 19.0,
+      "draw": 13.0,
+      "loss": 68.0
+     },
+     "300": {
+      "win": 23.5,
+      "draw": 13.5,
+      "loss": 63.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 52.85,
+      "draw": 11.3,
+      "loss": 35.85
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 17.6,
+      "loss": 82.4
+     }
+    },
+    "flipped": {
+     "win": 36.35,
+     "draw": 11.8,
+     "loss": 51.85
+    },
+    "entries": 658,
+    "pairs": 0,
+    "updates": 1301,
+    "updates_per_game": 4.336666666666667
+   },
+   {
+    "arm": "board",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 21.0,
+      "draw": 13.0,
+      "loss": 66.0
+     },
+     "300": {
+      "win": 29.5,
+      "draw": 16.5,
+      "loss": 54.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 49.45,
+      "draw": 14.2,
+      "loss": 36.35
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 4.45,
+      "loss": 95.55
+     }
+    },
+    "flipped": {
+     "win": 37.6,
+     "draw": 8.0,
+     "loss": 54.4
+    },
+    "entries": 624,
+    "pairs": 0,
+    "updates": 1329,
+    "updates_per_game": 4.43
+   },
+   {
+    "arm": "board",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 23.0,
+      "draw": 14.0,
+      "loss": 63.0
+     },
+     "300": {
+      "win": 21.0,
+      "draw": 16.0,
+      "loss": 63.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 50.2,
+      "draw": 13.3,
+      "loss": 36.5
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 37.8,
+      "loss": 62.2
+     }
+    },
+    "flipped": {
+     "win": 41.45,
+     "draw": 8.95,
+     "loss": 49.6
+    },
+    "entries": 631,
+    "pairs": 0,
+    "updates": 1325,
+    "updates_per_game": 4.416666666666667
+   },
+   {
+    "arm": "board",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 42.0,
+      "draw": 20.0,
+      "loss": 38.0
+     },
+     "300": {
+      "win": 35.0,
+      "draw": 22.5,
+      "loss": 42.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 56.35,
+      "draw": 10.65,
+      "loss": 33.0
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 17.35,
+      "loss": 82.65
+     }
+    },
+    "flipped": {
+     "win": 34.75,
+     "draw": 12.05,
+     "loss": 53.2
+    },
+    "entries": 1031,
+    "pairs": 0,
+    "updates": 1544,
+    "updates_per_game": 5.1466666666666665
+   },
+   {
+    "arm": "board",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 43.0,
+      "draw": 9.0,
+      "loss": 48.0
+     },
+     "300": {
+      "win": 38.5,
+      "draw": 26.5,
+      "loss": 35.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 63.65,
+      "draw": 12.6,
+      "loss": 23.75
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 11.7,
+      "loss": 88.3
+     }
+    },
+    "flipped": {
+     "win": 39.4,
+     "draw": 8.75,
+     "loss": 51.85
+    },
+    "entries": 1039,
+    "pairs": 0,
+    "updates": 1576,
+    "updates_per_game": 5.253333333333333
+   },
+   {
+    "arm": "board",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 38.0,
+      "draw": 25.0,
+      "loss": 37.0
+     },
+     "300": {
+      "win": 40.0,
+      "draw": 21.0,
+      "loss": 39.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 63.85,
+      "draw": 9.2,
+      "loss": 26.95
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 38.65,
+      "loss": 61.35
+     }
+    },
+    "flipped": {
+     "win": 37.5,
+     "draw": 8.3,
+     "loss": 54.2
+    },
+    "entries": 1011,
+    "pairs": 0,
+    "updates": 1496,
+    "updates_per_game": 4.986666666666666
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 60.0,
+      "draw": 16.0,
+      "loss": 24.0
+     },
+     "300": {
+      "win": 74.5,
+      "draw": 8.5,
+      "loss": 17.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 79.8,
+      "draw": 4.85,
+      "loss": 15.35
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 28.65,
+      "loss": 71.35
+     }
+    },
+    "flipped": {
+     "win": 33.35,
+     "draw": 6.65,
+     "loss": 60.0
+    },
+    "entries": 233,
+    "pairs": 0,
+    "updates": 27640,
+    "updates_per_game": 92.13333333333334
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 60.0,
+      "draw": 12.0,
+      "loss": 28.0
+     },
+     "300": {
+      "win": 66.5,
+      "draw": 11.5,
+      "loss": 22.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 65.75,
+      "draw": 14.9,
+      "loss": 19.35
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 48.0,
+      "loss": 52.0
+     }
+    },
+    "flipped": {
+     "win": 15.55,
+     "draw": 6.85,
+     "loss": 77.6
+    },
+    "entries": 234,
+    "pairs": 0,
+    "updates": 28670,
+    "updates_per_game": 95.56666666666666
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 68.0,
+      "draw": 9.0,
+      "loss": 23.0
+     },
+     "300": {
+      "win": 68.5,
+      "draw": 12.0,
+      "loss": 19.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 81.05,
+      "draw": 8.3,
+      "loss": 10.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 11.7,
+      "loss": 88.3
+     }
+    },
+    "flipped": {
+     "win": 14.25,
+     "draw": 7.25,
+     "loss": 78.5
+    },
+    "entries": 234,
+    "pairs": 0,
+    "updates": 28442,
+    "updates_per_game": 94.80666666666667
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 31.0,
+      "loss": 69.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 44.0,
+      "loss": 56.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 34.75,
+      "draw": 38.65,
+      "loss": 26.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 56.9,
+      "loss": 43.1
+     }
+    },
+    "flipped": {
+     "win": 42.8,
+     "draw": 11.35,
+     "loss": 45.85
+    },
+    "entries": 227,
+    "pairs": 0,
+    "updates": 30707,
+    "updates_per_game": 102.35666666666667
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 19.0,
+      "loss": 81.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 42.5,
+      "loss": 57.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 50.05,
+      "draw": 29.9,
+      "loss": 20.05
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 50.5,
+      "loss": 49.5
+     }
+    },
+    "flipped": {
+     "win": 26.5,
+     "draw": 5.8,
+     "loss": 67.7
+    },
+    "entries": 226,
+    "pairs": 0,
+    "updates": 29040,
+    "updates_per_game": 96.8
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 30.0,
+      "loss": 70.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 39.0,
+      "loss": 61.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 41.1,
+      "draw": 35.15,
+      "loss": 23.75
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 44.35,
+      "loss": 55.65
+     }
+    },
+    "flipped": {
+     "win": 33.35,
+     "draw": 7.1,
+     "loss": 59.55
+    },
+    "entries": 225,
+    "pairs": 0,
+    "updates": 29473,
+    "updates_per_game": 98.24333333333334
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 26.0,
+      "draw": 10.0,
+      "loss": 64.0
+     },
+     "300": {
+      "win": 36.0,
+      "draw": 14.0,
+      "loss": 50.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 64.45,
+      "draw": 16.15,
+      "loss": 19.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 55.95,
+      "loss": 44.05
+     }
+    },
+    "flipped": {
+     "win": 29.45,
+     "draw": 17.05,
+     "loss": 53.5
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 26081,
+    "updates_per_game": 86.93666666666667
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 18.0,
+      "draw": 21.0,
+      "loss": 61.0
+     },
+     "300": {
+      "win": 32.5,
+      "draw": 29.5,
+      "loss": 38.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 69.65,
+      "draw": 18.0,
+      "loss": 12.35
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 55.4,
+      "loss": 44.6
+     }
+    },
+    "flipped": {
+     "win": 19.65,
+     "draw": 9.45,
+     "loss": 70.9
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 29569,
+    "updates_per_game": 98.56333333333333
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 28.0,
+      "draw": 18.0,
+      "loss": 54.0
+     },
+     "300": {
+      "win": 25.5,
+      "draw": 21.5,
+      "loss": 53.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 68.25,
+      "draw": 17.45,
+      "loss": 14.3
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 44.25,
+      "loss": 55.75
+     }
+    },
+    "flipped": {
+     "win": 34.1,
+     "draw": 8.2,
+     "loss": 57.7
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 27859,
+    "updates_per_game": 92.86333333333333
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 49.0,
+      "draw": 8.0,
+      "loss": 43.0
+     },
+     "300": {
+      "win": 34.5,
+      "draw": 33.0,
+      "loss": 32.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 79.45,
+      "draw": 12.35,
+      "loss": 8.2
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 22.0,
+      "loss": 78.0
+     }
+    },
+    "flipped": {
+     "win": 12.35,
+     "draw": 3.85,
+     "loss": 83.8
+    },
+    "entries": 234,
+    "pairs": 0,
+    "updates": 26946,
+    "updates_per_game": 89.82
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 35.0,
+      "draw": 28.0,
+      "loss": 37.0
+     },
+     "300": {
+      "win": 41.5,
+      "draw": 13.5,
+      "loss": 45.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 85.7,
+      "draw": 6.05,
+      "loss": 8.25
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 37.4,
+      "loss": 62.6
+     }
+    },
+    "flipped": {
+     "win": 16.25,
+     "draw": 13.05,
+     "loss": 70.7
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 25320,
+    "updates_per_game": 84.4
+   },
+   {
+    "arm": "cells + lines",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 32.0,
+      "draw": 26.0,
+      "loss": 42.0
+     },
+     "300": {
+      "win": 29.0,
+      "draw": 45.0,
+      "loss": 26.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 80.1,
+      "draw": 11.1,
+      "loss": 8.8
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 59.35,
+      "loss": 40.65
+     }
+    },
+    "flipped": {
+     "win": 13.15,
+     "draw": 9.6,
+     "loss": 77.25
+    },
+    "entries": 235,
+    "pairs": 0,
+    "updates": 29873,
+    "updates_per_game": 99.57666666666667
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 66.0,
+      "draw": 11.0,
+      "loss": 23.0
+     },
+     "300": {
+      "win": 69.0,
+      "draw": 7.0,
+      "loss": 24.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 83.95,
+      "draw": 4.3,
+      "loss": 11.75
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 5.35,
+      "loss": 94.65
+     }
+    },
+    "flipped": {
+     "win": 26.1,
+     "draw": 10.05,
+     "loss": 63.85
+    },
+    "entries": 831,
+    "pairs": 0,
+    "updates": 29649,
+    "updates_per_game": 98.83
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 70.0,
+      "draw": 7.0,
+      "loss": 23.0
+     },
+     "300": {
+      "win": 65.5,
+      "draw": 12.0,
+      "loss": 22.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 75.15,
+      "draw": 10.95,
+      "loss": 13.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 38.5,
+      "loss": 61.5
+     }
+    },
+    "flipped": {
+     "win": 17.5,
+     "draw": 15.0,
+     "loss": 67.5
+    },
+    "entries": 849,
+    "pairs": 0,
+    "updates": 29846,
+    "updates_per_game": 99.48666666666666
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 62.0,
+      "draw": 8.0,
+      "loss": 30.0
+     },
+     "300": {
+      "win": 64.0,
+      "draw": 11.0,
+      "loss": 25.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 75.05,
+      "draw": 9.6,
+      "loss": 15.35
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 38.55,
+      "loss": 61.45
+     }
+    },
+    "flipped": {
+     "win": 15.2,
+     "draw": 4.7,
+     "loss": 80.1
+    },
+    "entries": 850,
+    "pairs": 0,
+    "updates": 30229,
+    "updates_per_game": 100.76333333333334
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 29.0,
+      "loss": 71.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 44.0,
+      "loss": 56.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 42.45,
+      "draw": 35.35,
+      "loss": 22.2
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 45.1,
+      "loss": 54.9
+     }
+    },
+    "flipped": {
+     "win": 39.9,
+     "draw": 7.75,
+     "loss": 52.35
+    },
+    "entries": 633,
+    "pairs": 0,
+    "updates": 31533,
+    "updates_per_game": 105.11
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 36.0,
+      "loss": 64.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 45.0,
+      "loss": 55.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 36.45,
+      "draw": 33.75,
+      "loss": 29.8
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 53.35,
+      "loss": 46.65
+     }
+    },
+    "flipped": {
+     "win": 27.8,
+     "draw": 6.55,
+     "loss": 65.65
+    },
+    "entries": 570,
+    "pairs": 0,
+    "updates": 33358,
+    "updates_per_game": 111.19333333333333
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 42.0,
+      "loss": 58.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 40.0,
+      "loss": 60.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 42.75,
+      "draw": 34.85,
+      "loss": 22.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 60.8,
+      "loss": 39.2
+     }
+    },
+    "flipped": {
+     "win": 37.1,
+     "draw": 10.1,
+     "loss": 52.8
+    },
+    "entries": 622,
+    "pairs": 0,
+    "updates": 33210,
+    "updates_per_game": 110.7
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 36.0,
+      "draw": 15.0,
+      "loss": 49.0
+     },
+     "300": {
+      "win": 36.0,
+      "draw": 12.0,
+      "loss": 52.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 71.95,
+      "draw": 11.65,
+      "loss": 16.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 51.35,
+      "loss": 48.65
+     }
+    },
+    "flipped": {
+     "win": 25.8,
+     "draw": 3.75,
+     "loss": 70.45
+    },
+    "entries": 802,
+    "pairs": 0,
+    "updates": 29570,
+    "updates_per_game": 98.56666666666666
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 22.0,
+      "draw": 18.0,
+      "loss": 60.0
+     },
+     "300": {
+      "win": 28.0,
+      "draw": 22.0,
+      "loss": 50.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 80.15,
+      "draw": 9.45,
+      "loss": 10.4
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 10.75,
+      "loss": 89.25
+     }
+    },
+    "flipped": {
+     "win": 24.5,
+     "draw": 11.0,
+     "loss": 64.5
+    },
+    "entries": 858,
+    "pairs": 0,
+    "updates": 30568,
+    "updates_per_game": 101.89333333333333
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 26.0,
+      "draw": 20.0,
+      "loss": 54.0
+     },
+     "300": {
+      "win": 29.0,
+      "draw": 22.5,
+      "loss": 48.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 74.15,
+      "draw": 13.9,
+      "loss": 11.95
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 38.95,
+      "loss": 61.05
+     }
+    },
+    "flipped": {
+     "win": 18.6,
+     "draw": 16.2,
+     "loss": 65.2
+    },
+    "entries": 841,
+    "pairs": 0,
+    "updates": 31099,
+    "updates_per_game": 103.66333333333333
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 37.0,
+      "draw": 32.0,
+      "loss": 31.0
+     },
+     "300": {
+      "win": 34.0,
+      "draw": 35.0,
+      "loss": 31.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 81.45,
+      "draw": 8.4,
+      "loss": 10.15
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 56.95,
+      "loss": 43.05
+     }
+    },
+    "flipped": {
+     "win": 23.65,
+     "draw": 10.75,
+     "loss": 65.6
+    },
+    "entries": 1019,
+    "pairs": 0,
+    "updates": 30813,
+    "updates_per_game": 102.71
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 37.0,
+      "draw": 25.0,
+      "loss": 38.0
+     },
+     "300": {
+      "win": 26.0,
+      "draw": 53.0,
+      "loss": 21.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 86.6,
+      "draw": 7.3,
+      "loss": 6.1
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 60.8,
+      "loss": 39.2
+     }
+    },
+    "flipped": {
+     "win": 12.9,
+     "draw": 4.25,
+     "loss": 82.85
+    },
+    "entries": 987,
+    "pairs": 0,
+    "updates": 33550,
+    "updates_per_game": 111.83333333333333
+   },
+   {
+    "arm": "cells + lines + board",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 47.0,
+      "draw": 18.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 37.0,
+      "draw": 31.0,
+      "loss": 32.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 83.05,
+      "draw": 9.8,
+      "loss": 7.15
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 48.1,
+      "loss": 51.9
+     }
+    },
+    "flipped": {
+     "win": 13.1,
+     "draw": 6.45,
+     "loss": 80.45
+    },
+    "entries": 949,
+    "pairs": 0,
+    "updates": 29292,
+    "updates_per_game": 97.64
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 54.0,
+      "draw": 8.0,
+      "loss": 38.0
+     },
+     "300": {
+      "win": 55.0,
+      "draw": 7.0,
+      "loss": 38.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 51.8,
+      "draw": 7.25,
+      "loss": 40.95
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 10.6,
+      "loss": 89.4
+     }
+    },
+    "flipped": {
+     "win": 35.5,
+     "draw": 21.45,
+     "loss": 43.05
+    },
+    "entries": 350,
+    "pairs": 323,
+    "updates": 63887,
+    "updates_per_game": 212.95666666666668
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 54.0,
+      "draw": 11.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 55.0,
+      "draw": 4.0,
+      "loss": 41.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 60.75,
+      "draw": 2.5,
+      "loss": 36.75
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 0.25,
+      "loss": 99.75
+     }
+    },
+    "flipped": {
+     "win": 55.25,
+     "draw": 13.85,
+     "loss": 30.9
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 64288,
+    "updates_per_game": 214.29333333333332
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 55.0,
+      "draw": 8.0,
+      "loss": 37.0
+     },
+     "300": {
+      "win": 59.0,
+      "draw": 8.5,
+      "loss": 32.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 59.8,
+      "draw": 11.6,
+      "loss": 28.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 25.3,
+      "loss": 74.7
+     }
+    },
+    "flipped": {
+     "win": 46.05,
+     "draw": 9.0,
+     "loss": 44.95
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 66353,
+    "updates_per_game": 221.17666666666668
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 18.0,
+      "loss": 82.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 21.0,
+      "loss": 79.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 36.2,
+      "draw": 11.15,
+      "loss": 52.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 5.5,
+      "loss": 94.5
+     }
+    },
+    "flipped": {
+     "win": 50.9,
+     "draw": 19.9,
+     "loss": 29.2
+    },
+    "entries": 45,
+    "pairs": 18,
+    "updates": 12946,
+    "updates_per_game": 43.153333333333336
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 24.0,
+      "loss": 76.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 28.5,
+      "loss": 71.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 38.35,
+      "draw": 8.75,
+      "loss": 52.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 13.35,
+      "loss": 86.65
+     }
+    },
+    "flipped": {
+     "win": 44.85,
+     "draw": 19.05,
+     "loss": 36.1
+    },
+    "entries": 39,
+    "pairs": 12,
+    "updates": 12997,
+    "updates_per_game": 43.32333333333333
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 19.0,
+      "loss": 81.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 17.0,
+      "loss": 83.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 34.55,
+      "draw": 23.9,
+      "loss": 41.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 41.0,
+      "loss": 59.0
+     }
+    },
+    "flipped": {
+     "win": 48.0,
+     "draw": 6.9,
+     "loss": 45.1
+    },
+    "entries": 44,
+    "pairs": 17,
+    "updates": 12719,
+    "updates_per_game": 42.39666666666667
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 27.0,
+      "draw": 7.0,
+      "loss": 66.0
+     },
+     "300": {
+      "win": 26.0,
+      "draw": 11.5,
+      "loss": 62.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 45.1,
+      "draw": 19.4,
+      "loss": 35.5
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 37.65,
+      "loss": 62.35
+     }
+    },
+    "flipped": {
+     "win": 47.6,
+     "draw": 3.65,
+     "loss": 48.75
+    },
+    "entries": 351,
+    "pairs": 324,
+    "updates": 58137,
+    "updates_per_game": 193.79
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 21.0,
+      "draw": 15.0,
+      "loss": 64.0
+     },
+     "300": {
+      "win": 22.0,
+      "draw": 21.0,
+      "loss": 57.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 41.8,
+      "draw": 25.1,
+      "loss": 33.1
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 34.75,
+      "loss": 65.25
+     }
+    },
+    "flipped": {
+     "win": 61.1,
+     "draw": 9.65,
+     "loss": 29.25
+    },
+    "entries": 348,
+    "pairs": 321,
+    "updates": 61923,
+    "updates_per_game": 206.41
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 28.0,
+      "draw": 10.0,
+      "loss": 62.0
+     },
+     "300": {
+      "win": 20.5,
+      "draw": 14.0,
+      "loss": 65.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 60.15,
+      "draw": 8.3,
+      "loss": 31.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 20.65,
+      "loss": 79.35
+     }
+    },
+    "flipped": {
+     "win": 44.6,
+     "draw": 15.65,
+     "loss": 39.75
+    },
+    "entries": 345,
+    "pairs": 318,
+    "updates": 56679,
+    "updates_per_game": 188.93
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 44.0,
+      "draw": 20.0,
+      "loss": 36.0
+     },
+     "300": {
+      "win": 48.0,
+      "draw": 10.5,
+      "loss": 41.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 52.9,
+      "draw": 15.85,
+      "loss": 31.25
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 24.7,
+      "loss": 75.3
+     }
+    },
+    "flipped": {
+     "win": 23.8,
+     "draw": 16.9,
+     "loss": 59.3
+    },
+    "entries": 320,
+    "pairs": 293,
+    "updates": 37347,
+    "updates_per_game": 124.49
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 38.0,
+      "draw": 17.0,
+      "loss": 45.0
+     },
+     "300": {
+      "win": 48.5,
+      "draw": 5.0,
+      "loss": 46.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 56.5,
+      "draw": 6.7,
+      "loss": 36.8
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 14.8,
+      "loss": 85.2
+     }
+    },
+    "flipped": {
+     "win": 27.2,
+     "draw": 21.15,
+     "loss": 51.65
+    },
+    "entries": 257,
+    "pairs": 230,
+    "updates": 30700,
+    "updates_per_game": 102.33333333333333
+   },
+   {
+    "arm": "cells, grows its own pairs",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 44.0,
+      "draw": 13.0,
+      "loss": 43.0
+     },
+     "300": {
+      "win": 50.0,
+      "draw": 8.5,
+      "loss": 41.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 57.5,
+      "draw": 6.0,
+      "loss": 36.5
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 0.3,
+      "loss": 99.7
+     }
+    },
+    "flipped": {
+     "win": 31.3,
+     "draw": 15.6,
+     "loss": 53.1
+    },
+    "entries": 344,
+    "pairs": 317,
+    "updates": 54027,
+    "updates_per_game": 180.09
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "random",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 51.0,
+      "draw": 13.0,
+      "loss": 36.0
+     },
+     "300": {
+      "win": 58.0,
+      "draw": 8.0,
+      "loss": 34.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 45.35,
+      "draw": 17.05,
+      "loss": 37.6
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 31.0,
+      "loss": 69.0
+     }
+    },
+    "flipped": {
+     "win": 51.15,
+     "draw": 17.6,
+     "loss": 31.25
+    },
+    "entries": 2211,
+    "pairs": 2278,
+    "updates": 131138,
+    "updates_per_game": 437.12666666666667
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "random",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 47.0,
+      "draw": 12.0,
+      "loss": 41.0
+     },
+     "300": {
+      "win": 55.5,
+      "draw": 13.5,
+      "loss": 31.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 59.05,
+      "draw": 8.25,
+      "loss": 32.7
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 14.9,
+      "loss": 85.1
+     }
+    },
+    "flipped": {
+     "win": 35.7,
+     "draw": 9.7,
+     "loss": 54.6
+    },
+    "entries": 2043,
+    "pairs": 2136,
+    "updates": 132620,
+    "updates_per_game": 442.06666666666666
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "random",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 58.0,
+      "draw": 7.0,
+      "loss": 35.0
+     },
+     "300": {
+      "win": 57.5,
+      "draw": 12.0,
+      "loss": 30.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 57.2,
+      "draw": 6.3,
+      "loss": 36.5
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 4.3,
+      "loss": 95.7
+     }
+    },
+    "flipped": {
+     "win": 65.3,
+     "draw": 9.45,
+     "loss": 25.25
+    },
+    "entries": 1978,
+    "pairs": 2070,
+    "updates": 116950,
+    "updates_per_game": 389.8333333333333
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "perfect",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 18.0,
+      "loss": 82.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 21.0,
+      "loss": 79.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 36.2,
+      "draw": 11.15,
+      "loss": 52.65
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 5.5,
+      "loss": 94.5
+     }
+    },
+    "flipped": {
+     "win": 50.9,
+     "draw": 19.9,
+     "loss": 29.2
+    },
+    "entries": 45,
+    "pairs": 18,
+    "updates": 12946,
+    "updates_per_game": 43.153333333333336
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "perfect",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 24.0,
+      "loss": 76.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 28.5,
+      "loss": 71.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 38.35,
+      "draw": 8.75,
+      "loss": 52.9
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 13.35,
+      "loss": 86.65
+     }
+    },
+    "flipped": {
+     "win": 44.85,
+     "draw": 19.05,
+     "loss": 36.1
+    },
+    "entries": 39,
+    "pairs": 12,
+    "updates": 12997,
+    "updates_per_game": 43.32333333333333
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "perfect",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 0.0,
+      "draw": 19.0,
+      "loss": 81.0
+     },
+     "300": {
+      "win": 0.0,
+      "draw": 17.0,
+      "loss": 83.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 34.55,
+      "draw": 23.9,
+      "loss": 41.55
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 41.0,
+      "loss": 59.0
+     }
+    },
+    "flipped": {
+     "win": 48.0,
+     "draw": 6.9,
+     "loss": 45.1
+    },
+    "entries": 44,
+    "pairs": 17,
+    "updates": 12719,
+    "updates_per_game": 42.39666666666667
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "both",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 22.0,
+      "draw": 8.0,
+      "loss": 70.0
+     },
+     "300": {
+      "win": 28.5,
+      "draw": 13.0,
+      "loss": 58.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 74.95,
+      "draw": 7.55,
+      "loss": 17.5
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 11.75,
+      "loss": 88.25
+     }
+    },
+    "flipped": {
+     "win": 35.6,
+     "draw": 15.8,
+     "loss": 48.6
+    },
+    "entries": 1889,
+    "pairs": 1993,
+    "updates": 109918,
+    "updates_per_game": 366.3933333333333
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "both",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 23.0,
+      "draw": 15.0,
+      "loss": 62.0
+     },
+     "300": {
+      "win": 24.0,
+      "draw": 18.5,
+      "loss": 57.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 63.35,
+      "draw": 13.3,
+      "loss": 23.35
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 1.85,
+      "loss": 98.15
+     }
+    },
+    "flipped": {
+     "win": 54.55,
+     "draw": 13.8,
+     "loss": 31.65
+    },
+    "entries": 1905,
+    "pairs": 2018,
+    "updates": 122525,
+    "updates_per_game": 408.4166666666667
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "both",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 30.0,
+      "draw": 10.0,
+      "loss": 60.0
+     },
+     "300": {
+      "win": 27.5,
+      "draw": 9.0,
+      "loss": 63.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 58.9,
+      "draw": 6.65,
+      "loss": 34.45
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 1.2,
+      "loss": 98.8
+     }
+    },
+    "flipped": {
+     "win": 32.45,
+     "draw": 15.25,
+     "loss": 52.3
+    },
+    "entries": 2318,
+    "pairs": 2362,
+    "updates": 117748,
+    "updates_per_game": 392.49333333333334
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "itself",
+    "seed": 0,
+    "curve": {
+     "100": {
+      "win": 44.0,
+      "draw": 20.0,
+      "loss": 36.0
+     },
+     "300": {
+      "win": 44.5,
+      "draw": 6.0,
+      "loss": 49.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 74.05,
+      "draw": 3.6,
+      "loss": 22.35
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 1.5,
+      "loss": 98.5
+     }
+    },
+    "flipped": {
+     "win": 36.7,
+     "draw": 15.3,
+     "loss": 48.0
+    },
+    "entries": 1111,
+    "pairs": 1162,
+    "updates": 43708,
+    "updates_per_game": 145.69333333333333
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "itself",
+    "seed": 1,
+    "curve": {
+     "100": {
+      "win": 35.0,
+      "draw": 16.0,
+      "loss": 49.0
+     },
+     "300": {
+      "win": 51.0,
+      "draw": 6.5,
+      "loss": 42.5
+     }
+    },
+    "after": {
+     "random": {
+      "win": 59.6,
+      "draw": 7.7,
+      "loss": 32.7
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 20.8,
+      "loss": 79.2
+     }
+    },
+    "flipped": {
+     "win": 43.6,
+     "draw": 16.3,
+     "loss": 40.1
+    },
+    "entries": 1219,
+    "pairs": 1283,
+    "updates": 47495,
+    "updates_per_game": 158.31666666666666
+   },
+   {
+    "arm": "cells, grows to triples",
+    "trainer": "itself",
+    "seed": 2,
+    "curve": {
+     "100": {
+      "win": 52.0,
+      "draw": 8.0,
+      "loss": 40.0
+     },
+     "300": {
+      "win": 47.0,
+      "draw": 4.0,
+      "loss": 49.0
+     }
+    },
+    "after": {
+     "random": {
+      "win": 70.55,
+      "draw": 4.5,
+      "loss": 24.95
+     },
+     "perfect": {
+      "win": 0.0,
+      "draw": 0.0,
+      "loss": 100.0
+     }
+    },
+    "flipped": {
+     "win": 38.65,
+     "draw": 8.55,
+     "loss": 52.8
+    },
+    "entries": 968,
+    "pairs": 1031,
+    "updates": 44334,
+    "updates_per_game": 147.78
+   }
+  ],
+  "empty_table": [
+   {
+    "random": {
+     "win": 51.3,
+     "draw": 8.55,
+     "loss": 40.15
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 6.25,
+     "loss": 93.75
+    }
+   },
+   {
+    "random": {
+     "win": 49.75,
+     "draw": 8.45,
+     "loss": 41.8
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 4.9,
+     "loss": 95.1
+    }
+   },
+   {
+    "random": {
+     "win": 51.25,
+     "draw": 8.9,
+     "loss": 39.85
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 6.1,
+     "loss": 93.9
+    }
+   }
+  ]
+ },
+ "drive": {
+  "roads": 200,
+  "lives": [
+   {
+    "arm": "level 1 only",
+    "seed": 0,
+    "curve": {
+     "10": {
+      "distance": 70.2,
+      "completed": 0.0,
+      "offset": 0.958547492440341
+     },
+     "25": {
+      "distance": 264.6666666666667,
+      "completed": 60.0,
+      "offset": 0.4926738354043307
+     },
+     "50": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.1190103991424052
+     },
+     "100": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.0938821119505506
+     },
+     "200": {
+      "distance": 394.8,
+      "completed": 98.0,
+      "offset": 0.09669922918722933
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.050453274251495,
+     "steering_change": 0.70613125
+    },
+    "noisy": {
+     "distance": 394.06,
+     "worst": 58.0,
+     "completed": 97.5,
+     "offset": 0.31763891944200495,
+     "steering_change": 0.4279614779475207
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates_per_step": 77.9607427985759,
+    "steps": 74152.0
+   },
+   {
+    "arm": "level 1 only",
+    "seed": 1,
+    "curve": {
+     "10": {
+      "distance": 66.4,
+      "completed": 10.0,
+      "offset": 1.1164581060181842
+     },
+     "25": {
+      "distance": 371.06666666666666,
+      "completed": 86.66666666666667,
+      "offset": 0.29314844262274614
+     },
+     "50": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.11941133000427785
+     },
+     "100": {
+      "distance": 389.34,
+      "completed": 96.0,
+      "offset": 0.13431261995913374
+     },
+     "200": {
+      "distance": 397.45,
+      "completed": 99.0,
+      "offset": 0.0911907673428109
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.08550778081677117,
+     "steering_change": 0.93686875
+    },
+    "noisy": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.2815653192371007,
+     "steering_change": 0.411325
+    },
+    "entries": 208,
+    "pairs": 0,
+    "updates_per_step": 76.960525966968,
+    "steps": 75442.0
+   },
+   {
+    "arm": "level 1 only",
+    "seed": 2,
+    "curve": {
+     "10": {
+      "distance": 209.4,
+      "completed": 50.0,
+      "offset": 0.7529271230940857
+     },
+     "25": {
+      "distance": 367.8,
+      "completed": 80.0,
+      "offset": 0.22326572209270673
+     },
+     "50": {
+      "distance": 313.08,
+      "completed": 72.0,
+      "offset": 0.47888679480505586
+     },
+     "100": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.09530442844403066
+     },
+     "200": {
+      "distance": 391.31,
+      "completed": 97.0,
+      "offset": 0.12910718536003973
+     }
+    },
+    "after": {
+     "distance": 394.205,
+     "worst": 13.0,
+     "completed": 98.5,
+     "offset": 0.10658784877609981,
+     "steering_change": 0.4329917175073883
+    },
+    "noisy": {
+     "distance": 100.595,
+     "worst": 9.0,
+     "completed": 2.0,
+     "offset": 0.5568501027182549,
+     "steering_change": 0.3700979173915204
+    },
+    "entries": 210,
+    "pairs": 0,
+    "updates_per_step": 80.92975633306065,
+    "steps": 74569.0
+   },
+   {
+    "arm": "grows pairs",
+    "seed": 0,
+    "curve": {
+     "10": {
+      "distance": 135.6,
+      "completed": 0.0,
+      "offset": 0.8184862167701553
+     },
+     "25": {
+      "distance": 377.46666666666664,
+      "completed": 93.33333333333333,
+      "offset": 0.24737580544152232
+     },
+     "50": {
+      "distance": 386.52,
+      "completed": 96.0,
+      "offset": 0.17666278509444083
+     },
+     "100": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.08510061574739618
+     },
+     "200": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.06708879343182625
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.059734151538494096,
+     "steering_change": 0.2317
+    },
+    "noisy": {
+     "distance": 374.34,
+     "worst": 15.0,
+     "completed": 87.5,
+     "offset": 0.32613670253348015,
+     "steering_change": 0.4722645188865737
+    },
+    "entries": 1693,
+    "pairs": 1636,
+    "updates_per_step": 665.7640093373848,
+    "steps": 76681.0
+   },
+   {
+    "arm": "grows pairs",
+    "seed": 1,
+    "curve": {
+     "10": {
+      "distance": 66.4,
+      "completed": 10.0,
+      "offset": 1.1141450875687604
+     },
+     "25": {
+      "distance": 399.8666666666667,
+      "completed": 93.33333333333333,
+      "offset": 0.17422429266996942
+     },
+     "50": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.08105672540804562
+     },
+     "100": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.07961273066641224
+     },
+     "200": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.07071260480125391
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.061700621225352394,
+     "steering_change": 0.68090625
+    },
+    "noisy": {
+     "distance": 365.6,
+     "worst": 30.0,
+     "completed": 85.5,
+     "offset": 0.39936978325209094,
+     "steering_change": 0.531222647702407
+    },
+    "entries": 1506,
+    "pairs": 1425,
+    "updates_per_step": 630.1647491586444,
+    "steps": 76662.0
+   },
+   {
+    "arm": "grows pairs",
+    "seed": 2,
+    "curve": {
+     "10": {
+      "distance": 138.4,
+      "completed": 20.0,
+      "offset": 0.8558278486309734
+     },
+     "25": {
+      "distance": 281.8,
+      "completed": 66.66666666666667,
+      "offset": 0.5825573176219877
+     },
+     "50": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.12270356289813869
+     },
+     "100": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.10149356404062593
+     },
+     "200": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.06658546421950337
+     }
+    },
+    "after": {
+     "distance": 398.07,
+     "worst": 14.0,
+     "completed": 99.5,
+     "offset": 0.06119182159128705,
+     "steering_change": 0.6718667571030221
+    },
+    "noisy": {
+     "distance": 154.17,
+     "worst": 11.0,
+     "completed": 9.0,
+     "offset": 0.668908275301374,
+     "steering_change": 0.41833690082376596
+    },
+    "entries": 1781,
+    "pairs": 1728,
+    "updates_per_step": 678.2009495972808,
+    "steps": 75611.0
+   },
+   {
+    "arm": "all pairs",
+    "seed": 0,
+    "curve": {
+     "10": {
+      "distance": 90.8,
+      "completed": 10.0,
+      "offset": 0.860740744756925
+     },
+     "25": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.10272750840527968
+     },
+     "50": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.08224575307759824
+     },
+     "100": {
+      "distance": 398.56,
+      "completed": 98.0,
+      "offset": 0.07689361874247226
+     },
+     "200": {
+      "distance": 396.18,
+      "completed": 99.0,
+      "offset": 0.07361191112899548
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.057916718030964785,
+     "steering_change": 0.54049375
+    },
+    "noisy": {
+     "distance": 397.465,
+     "worst": 96.0,
+     "completed": 99.0,
+     "offset": 0.283084036132578,
+     "steering_change": 0.26633162668411053
+    },
+    "entries": 2593,
+    "pairs": 0,
+    "updates_per_step": 496.62094854422264,
+    "steps": 76454.0
+   },
+   {
+    "arm": "all pairs",
+    "seed": 1,
+    "curve": {
+     "10": {
+      "distance": 247.1,
+      "completed": 60.0,
+      "offset": 0.6571636362843529
+     },
+     "25": {
+      "distance": 376.2,
+      "completed": 86.66666666666667,
+      "offset": 0.21205993451901356
+     },
+     "50": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.07257080900383088
+     },
+     "100": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.06245552854052464
+     },
+     "200": {
+      "distance": 392.27,
+      "completed": 98.0,
+      "offset": 0.1009408324167622
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.09759474536470764,
+     "steering_change": 0.8939125
+    },
+    "noisy": {
+     "distance": 394.88,
+     "worst": 51.0,
+     "completed": 96.5,
+     "offset": 0.31683784297254336,
+     "steering_change": 0.34592787682333875
+    },
+    "entries": 2334,
+    "pairs": 0,
+    "updates_per_step": 506.7489042034626,
+    "steps": 77341.0
+   },
+   {
+    "arm": "all pairs",
+    "seed": 2,
+    "curve": {
+     "10": {
+      "distance": 97.8,
+      "completed": 20.0,
+      "offset": 1.1207892811204632
+     },
+     "25": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.11427322366407273
+     },
+     "50": {
+      "distance": 396.52,
+      "completed": 96.0,
+      "offset": 0.08517969051075075
+     },
+     "100": {
+      "distance": 400.0,
+      "completed": 100.0,
+      "offset": 0.07528044447492792
+     },
+     "200": {
+      "distance": 388.41,
+      "completed": 97.0,
+      "offset": 0.10177125351147959
+     }
+    },
+    "after": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.06227663660586077,
+     "steering_change": 0.4652875
+    },
+    "noisy": {
+     "distance": 394.415,
+     "worst": 8.0,
+     "completed": 97.5,
+     "offset": 0.25396520266712985,
+     "steering_change": 0.3489788674365833
+    },
+    "entries": 2619,
+    "pairs": 0,
+    "updates_per_step": 520.0628532192468,
+    "steps": 75732.0
+   }
+  ],
+  "empty_table": {
+   "distance": 39.765,
+   "worst": 10.0,
+   "completed": 0.0,
+   "offset": 1.2006547744655995,
+   "steering_change": 0.0
+  },
+  "hand_rule": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.018128749185069216,
+   "steering_change": 0.011365478174625193
+  },
+  "hand_rule_noise": {
+   "distance": 399.525,
+   "worst": 305.0,
+   "completed": 99.5,
+   "offset": 0.28397699981283236,
+   "steering_change": 0.410109640811522
+  }
+ }
+}

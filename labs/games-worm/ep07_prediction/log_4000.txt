@@ -1,0 +1,199 @@
+Evolved by the Rust engine: 4000 generations, 128 snakes, 16 kept, 8 games of at most 1500 moves.
+ENGINE RUNS - game moves simulated and engine seconds (on a machine that was doing other work)
+  critic + actor, seed 0         1468 million moves      989 s
+  critic + actor, seed 1         1614 million moves     1009 s
+  critic + actor, seed 2         1881 million moves     1327 s
+  critic, seed 0                 1591 million moves      650 s
+  critic, seed 1                 1294 million moves      523 s
+  critic, seed 2                 1314 million moves      537 s
+  fixed, seed 0                  1485 million moves      526 s
+  fixed, seed 1                  1830 million moves      650 s
+  fixed, seed 2                  1799 million moves      653 s
+  raw reward, seed 0             1290 million moves      541 s
+  raw reward, seed 1             1479 million moves      648 s
+  raw reward, seed 2             1868 million moves      882 s
+
+TRAINING HISTORY - the best snake's mean moves lived in its 8 training games (of at most 1500), mean over 100 generations. Evolved by the Rust engine: 4000 generations, 128 snakes, 16 kept, 8 games of at most 1500 moves.
+  arm             seed      1-100    801-900  1601-1700  2401-2500  3201-3300  3901-4000  last 100 minus the 100 before  generations
+  fixed              0        414        749        877        899        822        875                            +15         4000
+  fixed              1        424        793        848        839        818        832                            +39         4000
+  fixed              2        441        808        811        840        825        832                             +3         4000
+  critic             0        407        752        904        944        872        917                            -21         4000
+  critic             1        411        438        494        499        498        489                             -1         4000
+  critic             2        429        506        501        550        534        615                            +67         4000
+  critic + actor     0        438        499        740        771        719        695                             +4         4000
+  critic + actor     1        430        492        498        865        891        902                             +1         4000
+  critic + actor     2        405        829        816        841        873        841                             -5         4000
+  raw reward         0        409        501        524        539        528        545                             +6         4000
+  raw reward         1        441        518        715        792        786        804                            +27         4000
+  raw reward         2        416        865        862        879        876        851                             -2         4000
+
+THE USUAL - per game, mean of 200 games the evolution never saw (at most 6000 moves), real Universal neurons
+  arm             seed  moves lived  health   food  bonus  poison  bites   bumps  alive at the cap    synapses changed per life  rate  critic rate  gamma  fade   batched copy agrees
+  hand rule (told)    -         2116    87.1   29.7   12.7    0.49    5.0    33.7                 0
+  fixed              0          696    57.5    1.1    0.9    0.75    0.6     0.2                 0                     0.0 of 0     -            -      -     -   200 of 200
+  fixed              1         1163    58.5    7.6    0.9    0.68    1.2     3.2                12                     0.0 of 0     -            -      -     -   200 of 200
+  fixed              2         1010    60.7    5.2    1.3    0.87    2.7     4.8                 2                     0.0 of 0     -            -      -     -   200 of 200
+  critic             0          833    56.7    1.8    0.5    0.74    0.5     0.7                 0                     0.0 of 0     -         0.40   0.50  0.80   200 of 200
+  critic             1          389    50.4    0.1    0.1    0.15    0.2     0.5                 0                     0.0 of 0     -         0.40   0.90  0.50   200 of 200
+  critic             2          477    54.0    0.4    0.1    0.45    0.3     1.1                 0                     0.0 of 0     -         0.20   0.90  0.90   200 of 200
+  critic + actor     0          508    56.2    0.7    0.3    0.60    0.3     0.5                 0                   0.0 of 105  0.25         0.20   0.80  0.00   200 of 200
+  critic + actor     1         1412    59.3    4.7    0.9    0.36    1.6     6.8                 6                   0.2 of 118  0.25         0.20   0.50  0.00   200 of 200
+  critic + actor     2         1335    61.9   11.2    1.2    0.72    2.7     9.5                 1                   0.7 of 113  0.25         0.10   0.95  0.50   200 of 200
+  raw reward         0          428    50.9    0.2    0.1    0.23    0.3     0.2                 0                   0.2 of 134  0.25            -      -  0.50   200 of 200
+  raw reward         1          579    57.8    1.2    0.5    1.00    0.2     0.3                 0                   0.9 of 112  0.25            -      -  0.00   200 of 200
+  raw reward         2         1515    62.7   12.3    1.4    0.90    1.7    10.1                 7                   3.2 of 123  0.25            -      -  0.00   200 of 200
+
+THE ABLATION - the same brain in the same 200 games with learning switched OFF from move 0, and with learning FROZEN at move 500. Real Universal neurons.
+  'on minus off': mean over the games of (moves lived with learning) - (moves lived without), +- one standard error of that mean, and in how many games learning lived longer / the same / shorter.
+  A difference smaller than about two standard errors cannot be told from chance.
+  arm             seed  moves lived: on    off  frozen |  on minus off  longer / same / shorter |  on minus frozen  longer / same / shorter |  food: on    off  frozen  on minus off |  poison: on    off  frozen |  bites: on    off  frozen |  batched agrees: off  frozen
+  critic             0              833    843     956 |     -10 +- 48            25 / 131 / 44 |       -123 +- 55            29 / 140 / 31 |       1.8    1.9     2.3 -0.12 +- 0.20 |        0.74   0.76    0.77 |        0.5    0.5     0.6 |                  200     200
+  critic             1              389    391     392 |       -2 +- 5             8 / 173 / 19 |          -3 +- 2              2 / 196 / 2 |       0.1    0.1     0.1 +0.01 +- 0.01 |        0.15   0.14    0.16 |        0.2    0.2     0.2 |                  200     200
+  critic             2              477    471     469 |      +6 +- 12            48 / 113 / 39 |         +8 +- 10            17 / 169 / 14 |       0.4    0.4     0.4 -0.01 +- 0.03 |        0.45   0.44    0.45 |        0.3    0.4     0.3 |                  200     200
+  critic + actor     0              508    521     515 |     -12 +- 18            30 / 123 / 47 |         -6 +- 11            12 / 171 / 17 |       0.7    0.7     0.7 -0.05 +- 0.07 |        0.60   0.62    0.60 |        0.3    0.3     0.3 |                  200     200
+  critic + actor     1             1412   1539    1742 |    -127 +- 88             65 / 66 / 69 |       -330 +- 92            37 / 112 / 51 |       4.7    5.0     6.7 -0.36 +- 0.41 |        0.36   0.36    0.36 |        1.6    1.4     1.6 |                  200     200
+  critic + actor     2             1335   1528    1566 |    -193 +- 77             77 / 42 / 81 |       -231 +- 88            39 / 111 / 50 |      11.2   11.9    13.2 -0.61 +- 0.78 |        0.72   0.71    0.69 |        2.7    2.8     3.3 |                  200     200
+  raw reward         0              428    428     428 |       +0 +- 0              0 / 200 / 0 |          +0 +- 0              0 / 200 / 0 |       0.2    0.2     0.2 +0.00 +- 0.00 |        0.23   0.23    0.23 |        0.3    0.3     0.3 |                  200     200
+  raw reward         1              579    620     620 |     -41 +- 16             2 / 186 / 12 |        -41 +- 16             2 / 186 / 12 |       1.2    1.3     1.3 -0.14 +- 0.07 |        1.00   1.00    1.00 |        0.2    0.2     0.2 |                  200     200
+  raw reward         2             1515   1664    1664 |    -149 +- 48            13 / 157 / 30 |       -149 +- 48            13 / 157 / 30 |      12.3   14.8    14.8 -2.53 +- 0.59 |        0.90   0.94    0.94 |        1.7    1.8     1.8 |                  200     200
+
+THE ABLATION WITHIN THE FIRST 1500 MOVES - the same lives, counted only up to move 1500, the length of the games the brains were evolved in (learning on against off from move 0)
+  arm             seed  moves lived: on    off |  on minus off  longer / same / shorter |  food: on    off   on minus off
+  critic             0              625    643 |      -18 +- 8            11 / 157 / 32 |      1.21   1.24  -0.03 +- 0.04
+  critic             1              389    391 |       -2 +- 5             8 / 173 / 19 |      0.09   0.09  +0.01 +- 0.01
+  critic             2              477    471 |      +6 +- 12            48 / 113 / 39 |      0.42   0.44  -0.01 +- 0.03
+  critic + actor     0              498    514 |     -16 +- 13            30 / 123 / 47 |      0.67   0.71  -0.04 +- 0.06
+  critic + actor     1              777    777 |      -0 +- 15            40 / 120 / 40 |      1.96   1.80  +0.15 +- 0.06
+  critic + actor     2              760    769 |      -9 +- 18            47 / 104 / 49 |      5.12   4.67  +0.45 +- 0.14
+  raw reward         0              428    428 |       +0 +- 0              0 / 200 / 0 |      0.22   0.22  +0.00 +- 0.00
+  raw reward         1              573    575 |       -2 +- 3              2 / 192 / 6 |      1.17   1.17  +0.00 +- 0.03
+  raw reward         2              742    742 |       +0 +- 0              0 / 200 / 0 |      5.10   5.10  +0.00 +- 0.00
+
+PREDICTION QUALITY WITHIN A LIFE - the critic's prediction p on the move that led to a meeting, by how many times the snake had met that thing before in this life.
+  A critic that learns comes to expect good (p above 0) before food and the bonus, and bad (p below 0) before poison and a bite. In brackets: the number of meetings the mean rests on.
+  arm             seed    thing              1st              2nd              3rd             4th+
+  critic             0     food   +0.004 (   87)   +0.172 (   55)   +0.228 (   40)   +0.381 (  182)
+  critic             0    bonus   +0.028 (   43)   +0.199 (   25)   +0.385 (   17)   +0.345 (   21)
+  critic             0   poison   +0.013 (  112)   -0.031 (   30)   +0.043 (    5)        - (    0)
+  critic             0     bite   -0.000 (   86)   +0.002 (   20)   -0.063 (    1)        - (    0)
+  critic             1     food   -0.069 (   16)   +0.763 (    2)        - (    0)        - (    0)
+  critic             1    bonus   -0.000 (   13)   +0.865 (    3)        - (    0)        - (    0)
+  critic             1   poison   +0.000 (   27)   -0.558 (    4)        - (    0)        - (    0)
+  critic             1     bite   -0.003 (   30)   -0.042 (    6)   -0.099 (    3)        - (    0)
+  critic             2     food   +0.007 (   66)   +0.203 (   16)   +0.386 (    3)        - (    0)
+  critic             2    bonus   +0.032 (   22)   +0.301 (    3)        - (    0)        - (    0)
+  critic             2   poison   +0.043 (   84)   -0.058 (    5)   -0.068 (    1)        - (    0)
+  critic             2     bite   +0.009 (   60)   +0.024 (    6)        - (    0)        - (    0)
+  critic + actor     0     food   +0.003 (   75)   +0.199 (   29)   +0.465 (   13)   +0.512 (   18)
+  critic + actor     0    bonus   +0.028 (   47)   +0.372 (   10)   +0.769 (    1)   +0.797 (    2)
+  critic + actor     0   poison   +0.030 (  104)   -0.102 (   15)   -0.073 (    1)        - (    0)
+  critic + actor     0     bite   +0.013 (   47)   -0.007 (   12)   -0.012 (    1)        - (    0)
+  critic + actor     1     food   +0.011 (   60)   +0.086 (   56)   +0.198 (   55)   +0.347 (  759)
+  critic + actor     1    bonus   +0.000 (   44)   +0.166 (   32)   +0.299 (   25)   +0.369 (   79)
+  critic + actor     1   poison   +0.007 (   58)   -0.040 (   12)        - (    0)        - (    0)
+  critic + actor     1     bite   +0.002 (  149)   -0.010 (   95)   -0.031 (   45)   -0.008 (   18)
+  critic + actor     2     food   +0.001 (   67)   +0.016 (   58)   +0.056 (   57)   +0.332 ( 2063)
+  critic + actor     2    bonus   +0.025 (   58)   +0.077 (   38)   +0.165 (   30)   +0.376 (  121)
+  critic + actor     2   poison   +0.056 (   77)   -0.036 (   53)   -0.073 (   10)   -0.099 (    2)
+  critic + actor     2     bite   +0.036 (  156)   +0.025 (  128)   +0.016 (  102)   +0.038 (  155)
+
+SURPRISE AT EACH MEETING - on the move after the meeting: r, what the meeting gave or took (health / 50), then after the slash delta, the surprise it caused. Same meetings as above.
+  With no prediction, delta = r. A critic that has learned is surprised by LESS than what happened: 'not predicted' = mean delta / mean r, 100% at a first meeting if nothing was expected.
+  (r itself changes with experience: a snake near the floor of 5 health loses less to a hurt, and a hungrier snake gains more from food. So compare delta with r, not delta with delta.)
+  arm             seed    thing               1st               2nd               3rd              4th+ | not predicted:    1st    2nd    3rd   4th+
+  critic             0     food   +1.059 / +1.036   +1.057 / +0.791   +0.998 / +0.655   +1.030 / +0.544 |                   98%    75%    66%    53%
+  critic             0    bonus   +1.411 / +1.359   +1.499 / +1.123   +1.241 / +0.700   +1.455 / +1.005 |                   96%    75%    56%    69%
+  critic             0   poison   -0.446 / -0.455   -0.361 / -0.315   -0.412 / -0.412        - /      - |                  102%    87%   100%      -
+  critic             0     bite   -0.256 / -0.247   -0.159 / -0.144   -0.400 / -0.372        - /      - |                   96%    91%    93%      -
+  critic             1     food   +0.596 / +0.615   +0.978 / +0.178        - /      -        - /      - |                  103%    18%      -      -
+  critic             1    bonus   +0.826 / +0.828   +1.147 / +0.330        - /      -        - /      - |                  100%    29%      -      -
+  critic             1   poison   -0.566 / -0.573   -0.326 / +0.121        - /      -        - /      - |                  101%   -37%      -      -
+  critic             1     bite   -0.400 / -0.398   -0.400 / -0.395   -0.227 / -0.220        - /      - |                   99%    99%    97%      -
+  critic             2     food   +1.133 / +1.121   +1.282 / +1.051   +1.575 / +1.125        - /      - |                   99%    82%    71%      -
+  critic             2    bonus   +1.491 / +1.446   +1.732 / +1.353        - /      -        - /      - |                   97%    78%      -      -
+  critic             2   poison   -0.405 / -0.445   -0.290 / -0.239   -0.525 / -0.426        - /      - |                  110%    83%    81%      -
+  critic             2     bite   -0.225 / -0.226   -0.191 / -0.180        - /      -        - /      - |                  100%    94%      -      -
+  critic + actor     0     food   +0.851 / +0.842   +0.958 / +0.753   +1.003 / +0.532   +0.986 / +0.454 |                   99%    79%    53%    46%
+  critic + actor     0    bonus   +1.154 / +1.123   +1.156 / +0.774   +2.115 / +1.349   +1.593 / +0.662 |                   97%    67%    64%    42%
+  critic + actor     0   poison   -0.505 / -0.532   -0.328 / -0.199   -0.600 / -0.536        - /      - |                  105%    61%    89%      -
+  critic + actor     0     bite   -0.356 / -0.349   -0.355 / -0.344   -0.080 / -0.110        - /      - |                   98%    97%   138%      -
+  critic + actor     1     food   +0.960 / +0.950   +0.989 / +0.879   +1.002 / +0.770   +1.014 / +0.643 |                   99%    89%    77%    63%
+  critic + actor     1    bonus   +1.525 / +1.527   +1.530 / +1.304   +1.455 / +1.081   +1.574 / +1.172 |                  100%    85%    74%    74%
+  critic + actor     1   poison   -0.436 / -0.440   -0.067 / -0.019        - /      -        - /      - |                  101%    28%      -      -
+  critic + actor     1     bite   -0.357 / -0.348   -0.314 / -0.301   -0.229 / -0.207   -0.317 / -0.313 |                   97%    96%    90%    99%
+  critic + actor     2     food   +0.305 / +0.303   +0.462 / +0.454   +0.481 / +0.455   +0.474 / +0.202 |                   99%    98%    94%    43%
+  critic + actor     2    bonus   +0.818 / +0.801   +1.218 / +1.151   +1.265 / +1.125   +1.152 / +0.803 |                   98%    95%    89%    70%
+  critic + actor     2   poison   -0.598 / -0.616   -0.480 / -0.443   -0.302 / -0.232   -0.323 / -0.201 |                  103%    92%    77%    62%
+  critic + actor     2     bite   -0.390 / -0.389   -0.382 / -0.376   -0.316 / -0.310   -0.377 / -0.362 |                  100%    98%    98%    96%
+
+SURPRISE PER MOVE - the mean size of delta over all moves, in moves 0-400 against moves 800-1200 of the same life (lives of at least 1200 moves); and meetings left out above because two things happened on one move
+  arm             seed  lives    early     late  left out
+  critic             0     35   0.0085   0.0211         1
+  critic             1      0        -        -         0
+  critic             2      5   0.0061   0.0085         0
+  critic + actor     0      8   0.0077   0.0148         0
+  critic + actor     1     74   0.0075   0.0157         3
+  critic + actor     2     79   0.0085   0.0115         5
+
+WHAT THE CRITIC ENDS UP BELIEVING - its prediction, with the weights it has at the end of each life, when one thing alone is one cell straight ahead (every other sense 0).
+  Right sign: above 0 for food and the bonus, below 0 for poison and the predator. 'met': lives in which the snake ate that thing (was bitten) at least once. All 200 lives, then the lives that met it.
+  arm             seed      food: belief  right sign  met: belief  right sign     bonus: belief  right sign  met: belief  right sign    poison: belief  right sign  met: belief  right sign  predator: belief  right sign  met: belief  right sign
+  critic             0            +0.243  109 of 200       +0.566    84 of 88            +0.164   97 of 200       +0.734    43 of 43            -0.027  131 of 200       -0.085   93 of 112            +0.033  101 of 200       +0.063    38 of 87
+  critic             1            +0.022   41 of 200       +0.358    13 of 16            +0.025   33 of 200       +0.559    12 of 13            -0.031   43 of 200       -0.301    25 of 27            -0.007   48 of 200       -0.088    27 of 30
+  critic             2            +0.073   78 of 200       +0.236    65 of 66            +0.045   76 of 200       +0.302    22 of 22            -0.003   92 of 200       -0.052    68 of 84            +0.018   91 of 200       +0.009    35 of 62
+  critic + actor     0            +0.121  105 of 200       +0.341    72 of 75            +0.091   85 of 200       +0.387    46 of 47            -0.040  116 of 200       -0.122   94 of 104            +0.013  102 of 200       -0.012    36 of 48
+  critic + actor     1            +0.210  127 of 200       +0.611    60 of 60            +0.155  111 of 200       +0.534    44 of 44            +0.045  105 of 200       -0.070    54 of 59            +0.040  122 of 200       +0.045   93 of 151
+  critic + actor     2            +0.157   97 of 200       +0.442    66 of 67            +0.090   97 of 200       +0.293    56 of 58            +0.005  127 of 200       -0.057    68 of 79            -0.022  153 of 200       -0.024  118 of 156
+
+THE SCORECARD (episode 6's measures; 'off' = the same brain with learning switched off from move 0, in the same games)
+1 LEARNS, POISON - share of moves that step closer to the poison in moves 45 to 195 after the snake's FIRST poison, against lives of the same brain that over the same moves had not met it (a learner steps closer LESS often).  2 REMEMBERS - the same share 1000 moves after the first poison.
+  arm             seed  lives that met it  with a not-yet-met match   after  not yet met  difference  lives on the learner side |  off: lives  difference |  remembers: lives  late share  the same lives, early  still on the learner side
+  fixed              0                121                        24   50.0%        49.9%        +0.1                   12 of 24 |           -           - |                 4       50.8%                  46.5%                     2 of 4
+  fixed              1                 84                        29   50.6%        49.9%        +0.7                   12 of 29 |           -           - |                17       51.6%                  49.4%                    6 of 17
+  fixed              2                100                        36   50.5%        50.2%        +0.4                   16 of 36 |           -           - |                16       49.8%                  49.2%                    8 of 16
+  critic             0                112                        17   53.7%        50.9%        +2.8                    8 of 17 |          16        +4.1 |                 1       41.3%                  44.7%                     1 of 1
+  critic             1                 27                         7   55.0%        50.0%        +5.1                     2 of 7 |           8        +0.9 |                 0           -                      -                     0 of 0
+  critic             2                 84                         4   60.0%        51.0%        +9.0                     1 of 4 |           4        -3.0 |                 0           -                      -                     0 of 0
+  critic + actor     0                104                        14   46.9%        50.5%        -3.6                   10 of 14 |          20        -0.8 |                 2       58.3%                  44.3%                     0 of 2
+  critic + actor     1                 59                         8   51.6%        50.0%        +1.6                     3 of 8 |           7        -3.9 |                 5       49.7%                  56.1%                     3 of 5
+  critic + actor     2                 79                        29   48.3%        49.9%        -1.5                   17 of 29 |          30        +1.0 |                18       52.1%                  48.8%                    8 of 18
+  raw reward         0                 42                         4   53.8%        50.4%        +3.4                     1 of 4 |           4        +3.3 |                 0           -                      -                     0 of 0
+  raw reward         1                148                        40   50.7%        49.8%        +0.9                   23 of 40 |          40        +0.8 |                 6       54.1%                  47.4%                     2 of 6
+  raw reward         2                 94                        33   51.6%        50.3%        +1.3                   15 of 33 |          39        +1.5 |                29       50.6%                  50.8%                   14 of 29
+1 LEARNS, FOOD - share of moves that step closer to the food in moves 45 to 195 after the snake's FIRST food, against lives of the same brain that over the same moves had not met it (a learner steps closer MORE often).  2 REMEMBERS - the same share 1000 moves after the first food.
+  arm             seed  lives that met it  with a not-yet-met match   after  not yet met  difference  lives on the learner side |  off: lives  difference |  remembers: lives  late share  the same lives, early  still on the learner side
+  fixed              0                 95                        92   52.9%        49.8%        +3.1                   58 of 92 |           -           - |                12       54.5%                  51.7%                    8 of 12
+  fixed              1                 57                        53   66.9%        50.2%       +16.6                   45 of 53 |           -           - |                40       69.7%                  69.6%                   32 of 40
+  fixed              2                 77                        71   63.2%        50.0%       +13.2                   51 of 71 |           -           - |                44       67.5%                  64.4%                   35 of 44
+  critic             0                 88                        86   56.6%        51.3%        +5.3                   49 of 86 |          90        +5.5 |                30       54.0%                  57.4%                   12 of 30
+  critic             1                 16                        16   53.0%        49.9%        +3.2                   11 of 16 |          15        +2.3 |                 0           -                      -                     0 of 0
+  critic             2                 66                        65   52.4%        49.4%        +3.0                   41 of 65 |          64        +3.1 |                 0           -                      -                     0 of 0
+  critic + actor     0                 75                        72   55.1%        50.2%        +4.9                   45 of 72 |          81        +4.1 |                 4       50.7%                  67.5%                     2 of 4
+  critic + actor     1                 60                        59   56.4%        49.5%        +6.9                   44 of 59 |          60        +7.4 |                49       59.3%                  57.3%                   41 of 49
+  critic + actor     2                 67                        63   71.6%        50.2%       +21.4                   58 of 63 |          59       +22.7 |                56       76.5%                  72.4%                   54 of 56
+  raw reward         0                 37                        36   54.6%        51.7%        +3.0                   22 of 36 |          36        +2.7 |                 0           -                      -                     0 of 0
+  raw reward         1                106                       102   54.1%        48.9%        +5.2                  61 of 102 |         102        +5.1 |                 6       62.4%                  59.3%                     4 of 6
+  raw reward         2                 76                        70   73.3%        51.1%       +22.2                   64 of 70 |          70       +22.5 |                61       77.4%                  75.8%                   59 of 61
+3 IMPROVES - lives of at least 1200 moves: meals (food + bonus) and hurts (poison + bites) per 100 moves, in moves 0-400 against moves 800-1200 of the same life.   4 ONE-TRIAL - after its first poison, how many MORE poisons the snake eats before its next 5 good meals (lower is better).
+  arm             seed  lives  meals early   late  more meals late  hurts early   late  fewer hurts late |  off: lives  meals early   late  hurts early   late |  one-trial: lives  more poisons  lives with none |  off: lives  more poisons  lives with none
+  fixed              0     24         0.43   0.36          4 of 24         0.18   0.01          12 of 24 |           -            -      -            -      - |                 5          0.00           5 of 5 |           -             -                -
+  fixed              1     55         0.85   0.74         15 of 55         0.12   0.03          20 of 55 |           -            -      -            -      - |                16          0.12         14 of 16 |           -             -                -
+  fixed              2     56         0.68   0.77         22 of 56         0.22   0.21          15 of 56 |           -            -      -            -      - |                23          0.17         19 of 23 |           -             -                -
+  critic             0     35         0.33   0.39         14 of 35         0.02   0.01           3 of 35 |          41         0.31   0.40         0.03   0.02 |                 1          0.00           1 of 1 |           3          0.33           2 of 3
+  critic             1      0            -      -           0 of 0            -      -            0 of 0 |           0            -      -            -      - |                 0             -           0 of 0 |           0             -           0 of 0
+  critic             2      5         0.25   0.25           1 of 5         0.00   0.05            0 of 5 |           4         0.25   0.31         0.06   0.06 |                 0             -           0 of 0 |           0             -           0 of 0
+  critic + actor     0      8         0.34   0.38           3 of 8         0.09   0.16            2 of 8 |           6         0.46   0.29         0.04   0.00 |                 2          0.00           2 of 2 |           1          0.00           1 of 1
+  critic + actor     1     74         0.34   0.45         33 of 74         0.04   0.08           7 of 74 |          73         0.33   0.42         0.03   0.03 |                 5          0.00           5 of 5 |           2          0.00           2 of 2
+  critic + actor     2     79         0.99   0.96         25 of 79         0.18   0.20          23 of 79 |          80         0.86   0.86         0.16   0.12 |                22          0.14         20 of 22 |          25          0.12         23 of 25
+  raw reward         0      0            -      -           0 of 0            -      -            0 of 0 |           0            -      -            -      - |                 0             -           0 of 0 |           0             -           0 of 0
+  raw reward         1     15         0.48   0.38          1 of 15         0.17   0.05           6 of 15 |          15         0.48   0.38         0.13   0.05 |                 7          0.29           6 of 7 |           6          0.00           6 of 6
+  raw reward         2     76         0.99   1.03         31 of 76         0.07   0.07          14 of 76 |          76         0.99   1.03         0.07   0.07 |                31          0.16         27 of 31 |          37          0.11         33 of 37
+
+PER ARM - mean of its seeds (each seed's number is a mean over 200 games), and its best seed by moves lived
+  arm             seeds  moves lived   food  poison  bites |  learning off: moves lived   food |  on minus off: moves   food |  frozen at 500: moves lived   food |  best seed  moves lived   food |  seeds that forage (5 food a game or more)
+  fixed               3          956    4.6    0.77    1.5 |                          -      - |                    -      - |                           -      - |          1         1163    7.6 |                                      2 of 3
+  critic              3          567    0.8    0.45    0.4 |                        569    0.8 |                   -2   -0.0 |                         606    0.9 |          0          833    1.8 |                                      0 of 3
+  critic + actor      3         1085    5.5    0.56    1.5 |                       1196    5.9 |                 -111   -0.3 |                        1274    6.9 |          1         1412    4.7 |                                      1 of 3
+  raw reward          3          841    4.6    0.71    0.7 |                        904    5.4 |                  -64   -0.9 |                         904    5.4 |          2         1515   12.3 |                                      1 of 3
+-> results_4000.json

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "source_branch": "alpha-0.1",
+  "packages": [
+    {
+      "path": "vendor/aether-assets-0.2.0-alpha.32.tgz",
+      "sha256": "c1317de2ce0c1111a1888e0002b9e818997456f53f8fd0f801e4c699c867c3c0",
+      "bytes": 125177173,
+      "url": null
+    },
+    {
+      "path": "vendor/aether-ui-0.2.0-alpha.296.tgz",
+      "sha256": "9045978d2c5524922427f1e3b25eed861bd0e27c13ff54f28a60b51d092b0992",
+      "bytes": 563305,
+      "url": null
+    }
+  ]
+}

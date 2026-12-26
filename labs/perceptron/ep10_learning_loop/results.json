@@ -1,0 +1,1873 @@
+{
+ "program": {
+  "T1": {
+   "1-10": {
+    "learner": {
+     "reward": 0.26,
+     "right": 0.625
+    },
+    "frozen": {
+     "reward": -0.025,
+     "right": 0.485
+    },
+    "random": {
+     "reward": 0.07,
+     "right": 0.515
+    }
+   },
+   "11-20": {
+    "learner": {
+     "reward": 0.865,
+     "right": 0.845
+    },
+    "frozen": {
+     "reward": 0.24,
+     "right": 0.55
+    },
+    "random": {
+     "reward": 0.25,
+     "right": 0.525
+    }
+   },
+   "21-40": {
+    "learner": {
+     "reward": 0.8625,
+     "right": 0.915
+    },
+    "frozen": {
+     "reward": 0.0375,
+     "right": 0.51
+    },
+    "random": {
+     "reward": 0.075,
+     "right": 0.5225
+    }
+   },
+   "41-80": {
+    "learner": {
+     "reward": 0.905,
+     "right": 0.945
+    },
+    "frozen": {
+     "reward": 0.015,
+     "right": 0.50625
+    },
+    "random": {
+     "reward": 0.01875,
+     "right": 0.50375
+    }
+   },
+   "81-160": {
+    "learner": {
+     "reward": 0.87,
+     "right": 0.94375
+    },
+    "frozen": {
+     "reward": -0.034375,
+     "right": 0.49
+    },
+    "random": {
+     "reward": -0.014375,
+     "right": 0.4925
+    }
+   },
+   "161-300": {
+    "learner": {
+     "reward": 0.8682142857142857,
+     "right": 0.945
+    },
+    "frozen": {
+     "reward": -0.012142857142857143,
+     "right": 0.4975
+    },
+    "random": {
+     "reward": 0.008214285714285714,
+     "right": 0.5125
+    }
+   },
+   "end": {
+    "gap_good": 6.58969823152944e-11,
+    "gap_bad": 0.25319010416666665,
+    "sign_right": 1.0
+   }
+  },
+  "T2": {
+   "kept": 20,
+   "last 5 meetings before the gap": {
+    "learner": 0.93,
+    "frozen": 0.5,
+    "random": 0.49
+   },
+   "first 5 meetings after the gap": {
+    "learner": 0.94,
+    "frozen": 0.51,
+    "random": 0.58
+   },
+   "first meeting after the gap": {
+    "learner": 0.95,
+    "frozen": 0.5,
+    "random": 0.45
+   }
+  },
+  "T3": {
+   "-40..-20": {
+    "learner": {
+     "reward": 0.9325,
+     "right": 0.9675,
+     "surprise": 0.007578568846687024
+    },
+    "frozen": {
+     "reward": 0.9325,
+     "right": 0.9675,
+     "surprise": 0.007578568846687024
+    },
+    "random": {
+     "reward": 0.095,
+     "right": 0.54,
+     "surprise": 0.0
+    }
+   },
+   "-20..0": {
+    "learner": {
+     "reward": 0.8675,
+     "right": 0.94,
+     "surprise": 0.031902766292263345
+    },
+    "frozen": {
+     "reward": 0.8675,
+     "right": 0.94,
+     "surprise": 0.031902766292263345
+    },
+    "random": {
+     "reward": 0.0325,
+     "right": 0.5175,
+     "surprise": 0.0
+    }
+   },
+   "0..5": {
+    "learner": {
+     "reward": 0.27,
+     "right": 0.57,
+     "surprise": 2.0989583280556365
+    },
+    "frozen": {
+     "reward": 0.2,
+     "right": 0.54,
+     "surprise": 2.19763513032848
+    },
+    "random": {
+     "reward": 0.24,
+     "right": 0.55,
+     "surprise": 0.0
+    }
+   },
+   "5..10": {
+    "learner": {
+     "reward": 0.34,
+     "right": 0.64,
+     "surprise": 1.4562499978475696
+    },
+    "frozen": {
+     "reward": 0.2,
+     "right": 0.58,
+     "surprise": 2.0349264665965165
+    },
+    "random": {
+     "reward": 0.11,
+     "right": 0.52,
+     "surprise": 0.0
+    }
+   },
+   "10..20": {
+    "learner": {
+     "reward": 0.24,
+     "right": 0.62,
+     "surprise": 1.4214680912594577
+    },
+    "frozen": {
+     "reward": -0.2,
+     "right": 0.43,
+     "surprise": 2.9330906583687337
+    },
+    "random": {
+     "reward": -0.015,
+     "right": 0.505,
+     "surprise": 0.0
+    }
+   },
+   "20..40": {
+    "learner": {
+     "reward": 0.5375,
+     "right": 0.765,
+     "surprise": 0.4634263013787344
+    },
+    "frozen": {
+     "reward": -0.055,
+     "right": 0.5025,
+     "surprise": 2.6317748912594046
+    },
+    "random": {
+     "reward": 0.04,
+     "right": 0.5375,
+     "surprise": 0.0
+    }
+   },
+   "40..80": {
+    "learner": {
+     "reward": 0.65625,
+     "right": 0.79125,
+     "surprise": 0.2665072399944445
+    },
+    "frozen": {
+     "reward": -0.045,
+     "right": 0.47875,
+     "surprise": 2.527876068702659
+    },
+    "random": {
+     "reward": -0.04375,
+     "right": 0.465,
+     "surprise": 0.0
+    }
+   },
+   "80..160": {
+    "learner": {
+     "reward": 0.75375,
+     "right": 0.885,
+     "surprise": 0.13209305169917246
+    },
+    "frozen": {
+     "reward": -0.055,
+     "right": 0.496875,
+     "surprise": 2.5220937980741405
+    },
+    "random": {
+     "reward": -0.04125,
+     "right": 0.5025,
+     "surprise": 0.0
+    }
+   },
+   "160..400": {
+    "learner": {
+     "reward": 0.8447916666666667,
+     "right": 0.9160416666666666,
+     "surprise": 0.03177263227445525
+    },
+    "frozen": {
+     "reward": -0.05645833333333333,
+     "right": 0.4766666666666667,
+     "surprise": 2.5011555151716016
+    },
+    "random": {
+     "reward": 0.024583333333333332,
+     "right": 0.49895833333333334,
+     "surprise": 0.0
+    }
+   },
+   "knowledge back": {
+    "lives": 17,
+    "median": 92
+   },
+   "turned bad": {
+    "things": 31,
+    "relearned": 31,
+    "median": 11,
+    "slowest": 40
+   },
+   "turned good": {
+    "things": 31,
+    "relearned": 28,
+    "median": 69.0,
+    "slowest": 348
+   }
+  },
+  "T4": {
+   "180..200": {
+    "learner": 0.94,
+    "frozen": 0.485,
+    "random": 0.5175
+   },
+   "200..201": {
+    "learner": 1.0,
+    "frozen": 0.75,
+    "random": 0.6
+   },
+   "200..210": {
+    "learner": 0.935,
+    "frozen": 0.51,
+    "random": 0.48
+   },
+   "210..300": {
+    "learner": 0.9505555555555556,
+    "frozen": 0.49944444444444447,
+    "random": 0.4955555555555556
+   },
+   "300..301": {
+    "learner": 0.85,
+    "frozen": 0.15,
+    "random": 0.4
+   },
+   "300..310": {
+    "learner": 0.93,
+    "frozen": 0.46,
+    "random": 0.505
+   },
+   "310..400": {
+    "learner": 0.9516666666666667,
+    "frozen": 0.5072222222222222,
+    "random": 0.5127777777777778
+   },
+   "probe right of 12": 12
+  },
+  "T5": {
+   "1-1": {
+    "learner": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "full trace": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    }
+   },
+   "2-2": {
+    "learner": {
+     "bell": 0.28,
+     "buzzer": -0.21333333333333337,
+     "sign": 0.75
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "full trace": {
+     "bell": 0.4375,
+     "buzzer": -0.3333333333333333,
+     "sign": 0.75
+    }
+   },
+   "3-4": {
+    "learner": {
+     "bell": 0.27529411764705886,
+     "buzzer": -0.3145652173913044,
+     "sign": 0.7
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": 0.0,
+     "buzzer": 0.005434782608695652,
+     "sign": 0.075
+    },
+    "full trace": {
+     "bell": 0.40441176470588236,
+     "buzzer": -0.4782608695652174,
+     "sign": 0.7
+    }
+   },
+   "5-8": {
+    "learner": {
+     "bell": 0.5017116477272728,
+     "buzzer": -0.5443836805555556,
+     "sign": 0.975
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": -0.03107244318181818,
+     "buzzer": 0.020616319444444444,
+     "sign": 0.35
+    },
+    "full trace": {
+     "bell": 0.7686434659090909,
+     "buzzer": -0.8337673611111112,
+     "sign": 0.975
+    }
+   },
+   "9-16": {
+    "learner": {
+     "bell": 0.6060801295230265,
+     "buzzer": -0.6151690237862725,
+     "sign": 0.99375
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": -0.022078664679276317,
+     "buzzer": 0.009013221377418154,
+     "sign": 0.4375
+    },
+    "full trace": {
+     "bell": 0.9493472450657895,
+     "buzzer": -0.9437081473214286,
+     "sign": 0.99375
+    }
+   },
+   "17-32": {
+    "learner": {
+     "bell": 0.6713305140022345,
+     "buzzer": -0.6358284991888294,
+     "sign": 1.0
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": 0.06863501701158231,
+     "buzzer": 0.015162069530049765,
+     "sign": 0.55
+    },
+    "full trace": {
+     "bell": 0.9979406859346492,
+     "buzzer": -0.9981540854460274,
+     "sign": 1.0
+    }
+   },
+   "33-60": {
+    "learner": {
+     "bell": 0.6221274647776978,
+     "buzzer": -0.6610597663640375,
+     "sign": 1.0
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": -0.03952198537165062,
+     "buzzer": -0.05601086736117825,
+     "sign": 0.48214285714285715
+    },
+    "full trace": {
+     "bell": 0.9999931150054585,
+     "buzzer": -0.9999843340930515,
+     "sign": 1.0
+    }
+   },
+   "end": {
+    "learner": {
+     "bell": 0.5781215741767748,
+     "buzzer": -0.6560901639009289,
+     "hall 1": -0.1516681666135135,
+     "hall 2": -0.1508920688053736
+    },
+    "no trace": {
+     "bell": -0.1041971968861006,
+     "buzzer": -0.02260040236537452,
+     "hall 1": -0.1547725578460732,
+     "hall 2": -0.1508920688053736
+    },
+    "full trace": {
+     "bell": 0.9999999826872227,
+     "buzzer": -0.9999999914483851,
+     "hall 1": -0.1508920688053736,
+     "hall 2": -0.1508920688053736
+    }
+   }
+  }
+ },
+ "worm program": {
+  "lives": {
+   "learner": {
+    "lives": 200,
+    "moves": 1137.06,
+    "food": 9.085,
+    "bonus": 2.965,
+    "poison": 1.095,
+    "bites": 2.875,
+    "bumps": 18.855,
+    "alive_at_end": 0,
+    "median": 1120.0
+   },
+   "learning off": {
+    "lives": 200,
+    "moves": 174.865,
+    "food": 0.375,
+    "bonus": 0.275,
+    "poison": 0.44,
+    "bites": 3.385,
+    "bumps": 0.12,
+    "alive_at_end": 0,
+    "median": 159.0
+   },
+   "random walker": {
+    "lives": 200,
+    "moves": 354.945,
+    "food": 0.065,
+    "bonus": 0.045,
+    "poison": 0.07,
+    "bites": 0.87,
+    "bumps": 0.0,
+    "alive_at_end": 0,
+    "median": 319.0
+   }
+  },
+  "boxed": {
+   "bumps": 3771,
+   "boxed": 3705,
+   "lives_ended_boxed": 112
+  },
+  "quarters": {
+   "1": {
+    "learner": [
+     1.195969986261317,
+     0.8313664705675133,
+     200
+    ],
+    "learning off": [
+     0.9960620801482511,
+     1.5751679406995598,
+     200
+    ],
+    "random walker": [
+     0.02838328792007266,
+     0.1589464123524069,
+     200
+    ]
+   },
+   "2": {
+    "learner": [
+     1.1867088607594938,
+     0.2250351617440225,
+     200
+    ],
+    "learning off": [
+     0.38737609661615585,
+     2.25589609205879,
+     200
+    ],
+    "random walker": [
+     0.06745741750519985,
+     0.23610096126819946,
+     200
+    ]
+   },
+   "3": {
+    "learner": [
+     1.0346283783783783,
+     0.15484234234234234,
+     200
+    ],
+    "learning off": [
+     0.11428571428571428,
+     2.5028571428571427,
+     200
+    ],
+    "random walker": [
+     0.028119903267532758,
+     0.2530791294077948,
+     200
+    ]
+   },
+   "4": {
+    "learner": [
+     0.8221199451920037,
+     6.610336225977585,
+     200
+    ],
+    "learning off": [
+     0.0,
+     2.598729005901044,
+     200
+    ],
+    "random walker": [
+     0.0,
+     0.41004325113744877,
+     200
+    ]
+   },
+   "moves 0-100": [
+    1.005,
+    1.535,
+    200
+   ],
+   "moves 100-200": [
+    1.2034883720930232,
+    0.8953488372093024,
+    172
+   ],
+   "moves 200-400": [
+    1.2766666666666666,
+    0.4266666666666667,
+    150
+   ],
+   "moves 400-800": [
+    1.177734375,
+    0.16796875,
+    128
+   ],
+   "moves 800-1600": [
+    1.0294117647058822,
+    0.22303921568627452,
+    51
+   ],
+   "moves 1600-3200": [
+    0.90625,
+    0.125,
+    2
+   ]
+  },
+  "table": {
+   "food": {
+    "lives": 169,
+    "end": 0.31627366985442373,
+    "gave": 0.4670170268500327,
+    "sign": 0.9467455621301775,
+    "meetings": 1527
+   },
+   "bonus": {
+    "lives": 156,
+    "end": 0.787920764042781,
+    "gave": 0.8582758620689656,
+    "sign": 0.9871794871794872,
+    "meetings": 609
+   },
+   "poison": {
+    "lives": 198,
+    "end": -0.09073665734493375,
+    "gave": -0.544030172413793,
+    "sign": 0.98989898989899,
+    "meetings": 232
+   },
+   "predator": {
+    "lives": 200,
+    "end": -0.2541687347983942,
+    "gave": -0.3070579494799406,
+    "sign": 0.96,
+    "meetings": 673
+   }
+  },
+  "surprise": {
+   "food": [
+    [
+     0.4974556213017751,
+     169
+    ],
+    [
+     0.4734032258064516,
+     155
+    ],
+    [
+     0.4118269230769231,
+     143
+    ],
+    [
+     0.32894549920083777,
+     135
+    ],
+    [
+     0.2829663021209368,
+     62
+    ]
+   ],
+   "bonus": [
+    [
+     0.44410907451923076,
+     156
+    ],
+    [
+     0.4295240625,
+     125
+    ],
+    [
+     0.3408177375793457,
+     96
+    ],
+    [
+     0.31728963108086033,
+     78
+    ],
+    [
+     0.21902669270833333,
+     2
+    ]
+   ],
+   "poison": [
+    [
+     1.09739898989899,
+     198
+    ],
+    [
+     0.4954504394531249,
+     30
+    ],
+    [
+     0.7137227376302082,
+     3
+    ],
+    [
+     0.618729248046875,
+     1
+    ],
+    [
+     NaN,
+     0
+    ]
+   ],
+   "predator": [
+    [
+     0.9135000000000001,
+     200
+    ],
+    [
+     0.46165155440414507,
+     193
+    ],
+    [
+     0.3201829686658135,
+     116
+    ],
+    [
+     0.2600795973789545,
+     54
+    ],
+    [
+     0.04994655744541067,
+     4
+    ]
+   ]
+  },
+  "flip": {
+   "life 5, the 300 moves before the flip": [
+    1.0,
+    0.3333333333333333,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "life 5, after the flip, to its death": [
+    0.0,
+    0.0,
+    0.0,
+    1.9801980198019802,
+    19.801980198019802
+   ],
+   "life 5 without the flip, the same moves": [
+    0.9900990099009901,
+    0.9900990099009901,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all flipped": [
+    0.0,
+    0.0,
+    0.09814052100219323,
+    1.5342232678071985,
+    6.32429286484003
+   ],
+   "all not flipped": [
+    0.7356651354552775,
+    0.36247454219919617,
+    0.0,
+    0.04875976589493204,
+    2.4805145657368657
+   ]
+  }
+ },
+ "worm network": {
+  "lives": {
+   "learner": {
+    "lives": 200,
+    "moves": 1137.06,
+    "food": 9.085,
+    "bonus": 2.965,
+    "poison": 1.095,
+    "bites": 2.875,
+    "bumps": 18.855,
+    "alive_at_end": 0,
+    "median": 1120.0
+   },
+   "learning off": {
+    "lives": 200,
+    "moves": 174.865,
+    "food": 0.375,
+    "bonus": 0.275,
+    "poison": 0.44,
+    "bites": 3.385,
+    "bumps": 0.12,
+    "alive_at_end": 0,
+    "median": 159.0
+   },
+   "random walker": {
+    "lives": 200,
+    "moves": 354.945,
+    "food": 0.065,
+    "bonus": 0.045,
+    "poison": 0.07,
+    "bites": 0.87,
+    "bumps": 0.0,
+    "alive_at_end": 0,
+    "median": 319.0
+   }
+  },
+  "boxed": {
+   "bumps": 3771,
+   "boxed": 3705,
+   "lives_ended_boxed": 112
+  },
+  "quarters": {
+   "1": {
+    "learner": [
+     1.195969986261317,
+     0.8313664705675133,
+     200
+    ],
+    "learning off": [
+     0.9960620801482511,
+     1.5751679406995598,
+     200
+    ],
+    "random walker": [
+     0.02838328792007266,
+     0.1589464123524069,
+     200
+    ]
+   },
+   "2": {
+    "learner": [
+     1.1867088607594938,
+     0.2250351617440225,
+     200
+    ],
+    "learning off": [
+     0.38737609661615585,
+     2.25589609205879,
+     200
+    ],
+    "random walker": [
+     0.06745741750519985,
+     0.23610096126819946,
+     200
+    ]
+   },
+   "3": {
+    "learner": [
+     1.0346283783783783,
+     0.15484234234234234,
+     200
+    ],
+    "learning off": [
+     0.11428571428571428,
+     2.5028571428571427,
+     200
+    ],
+    "random walker": [
+     0.028119903267532758,
+     0.2530791294077948,
+     200
+    ]
+   },
+   "4": {
+    "learner": [
+     0.8221199451920037,
+     6.610336225977585,
+     200
+    ],
+    "learning off": [
+     0.0,
+     2.598729005901044,
+     200
+    ],
+    "random walker": [
+     0.0,
+     0.41004325113744877,
+     200
+    ]
+   },
+   "moves 0-100": [
+    1.005,
+    1.535,
+    200
+   ],
+   "moves 100-200": [
+    1.2034883720930232,
+    0.8953488372093024,
+    172
+   ],
+   "moves 200-400": [
+    1.2766666666666666,
+    0.4266666666666667,
+    150
+   ],
+   "moves 400-800": [
+    1.177734375,
+    0.16796875,
+    128
+   ],
+   "moves 800-1600": [
+    1.0294117647058822,
+    0.22303921568627452,
+    51
+   ],
+   "moves 1600-3200": [
+    0.90625,
+    0.125,
+    2
+   ]
+  },
+  "table": {
+   "food": {
+    "lives": 169,
+    "end": 0.3162736698546273,
+    "gave": 0.4670170268500327,
+    "sign": 0.9467455621301775,
+    "meetings": 1527
+   },
+   "bonus": {
+    "lives": 156,
+    "end": 0.7879207640429323,
+    "gave": 0.8582758620689656,
+    "sign": 0.9871794871794872,
+    "meetings": 609
+   },
+   "poison": {
+    "lives": 198,
+    "end": -0.09073665734479525,
+    "gave": -0.544030172413793,
+    "sign": 0.98989898989899,
+    "meetings": 232
+   },
+   "predator": {
+    "lives": 200,
+    "end": -0.254168734798287,
+    "gave": -0.3070579494799406,
+    "sign": 0.96,
+    "meetings": 673
+   }
+  },
+  "surprise": {
+   "food": [
+    [
+     0.49745562130173965,
+     169
+    ],
+    [
+     0.473403225806279,
+     155
+    ],
+    [
+     0.4118269230768042,
+     143
+    ],
+    [
+     0.32894549920073796,
+     135
+    ],
+    [
+     0.28296630212083684,
+     62
+    ]
+   ],
+   "bonus": [
+    [
+     0.4441090745192127,
+     156
+    ],
+    [
+     0.4295240624999167,
+     125
+    ],
+    [
+     0.34081773757924605,
+     96
+    ],
+    [
+     0.31728963108076286,
+     78
+    ],
+    [
+     0.2190266927081924,
+     2
+    ]
+   ],
+   "poison": [
+    [
+     1.097398989898692,
+     198
+    ],
+    [
+     0.4954504394532508,
+     30
+    ],
+    [
+     0.7137227376301181,
+     3
+    ],
+    [
+     0.6187292480466025,
+     1
+    ],
+    [
+     NaN,
+     0
+    ]
+   ],
+   "predator": [
+    [
+     0.9134999999997102,
+     200
+    ],
+    [
+     0.46165155440399797,
+     193
+    ],
+    [
+     0.32018296866604845,
+     116
+    ],
+    [
+     0.2600795973789145,
+     54
+    ],
+    [
+     0.04994655744536549,
+     4
+    ]
+   ]
+  },
+  "flip": {
+   "life 5, the 300 moves before the flip": [
+    1.0,
+    0.3333333333333333,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "life 5, after the flip, to its death": [
+    0.0,
+    0.0,
+    0.0,
+    1.9801980198019802,
+    19.801980198019802
+   ],
+   "life 5 without the flip, the same moves": [
+    0.9900990099009901,
+    0.9900990099009901,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "all flipped": [
+    0.0,
+    0.0,
+    0.09814052100219323,
+    1.5342232678071985,
+    6.32429286484003
+   ],
+   "all not flipped": [
+    0.7356651354552775,
+    0.36247454219919617,
+    0.0,
+    0.04875976589493204,
+    2.4805145657368657
+   ]
+  }
+ },
+ "worm equivalence": {
+  "learning": {
+   "moves": 227612,
+   "same": 227612,
+   "lives_same_turns": 200,
+   "lives_same_length": 200,
+   "max_table_gap": 4.387878949074775e-13,
+   "same_events": true,
+   "meetings": [
+    2946,
+    2946
+   ],
+   "max_surprise_gap": 6.227518500878659e-13
+  },
+  "learning off": {
+   "moves": 35173,
+   "same": 35173,
+   "lives_same_turns": 200,
+   "lives_same_length": 200,
+   "max_table_gap": 0.0,
+   "same_events": true,
+   "meetings": [
+    794,
+    794
+   ],
+   "max_surprise_gap": 4.78617145915905e-13
+  },
+  "random walker (empty table)": {
+   "moves": 71189,
+   "same": 71189,
+   "lives_same_turns": 200,
+   "lives_same_length": 200,
+   "max_table_gap": 0.0,
+   "same_events": true,
+   "meetings": [
+    197,
+    197
+   ],
+   "max_surprise_gap": 9.420242363944453e-14
+  },
+  "goal flipped at move 1501": {
+   "moves": 202289,
+   "same": 202289,
+   "lives_same_turns": 200,
+   "lives_same_length": 200,
+   "max_table_gap": 4.387878949074775e-13,
+   "same_events": true,
+   "meetings": [
+    2765,
+    2765
+   ],
+   "max_surprise_gap": 6.227518500878659e-13
+  }
+ },
+ "worm cost": {
+  "neurons": 41,
+  "wires": 96,
+  "plastic": 12,
+  "amounts": 4,
+  "per_tone_neurons": 3,
+  "boards": {
+   "sense": [
+    16,
+    "yes / no",
+    23
+   ],
+   "value": [
+    4,
+    "level",
+    10
+   ],
+   "logic": [
+    6,
+    "yes / no",
+    11
+   ],
+   "surprise": [
+    2,
+    "level",
+    8
+   ],
+   "pull": [
+    2,
+    "yes / no",
+    18
+   ],
+   "gate": [
+    6,
+    "yes / no",
+    12
+   ],
+   "free": [
+    2,
+    "yes / no",
+    6
+   ],
+   "side": [
+    2,
+    "yes / no",
+    6
+   ],
+   "motor": [
+    1,
+    "yes / no",
+    2
+   ]
+  }
+ },
+ "network": {
+  "T1": {
+   "1-10": {
+    "learner": {
+     "reward": 0.26,
+     "right": 0.625
+    },
+    "frozen": {
+     "reward": -0.025,
+     "right": 0.485
+    },
+    "random": {
+     "reward": 0.07,
+     "right": 0.515
+    }
+   },
+   "11-20": {
+    "learner": {
+     "reward": 0.865,
+     "right": 0.845
+    },
+    "frozen": {
+     "reward": 0.24,
+     "right": 0.55
+    },
+    "random": {
+     "reward": 0.25,
+     "right": 0.525
+    }
+   },
+   "21-40": {
+    "learner": {
+     "reward": 0.8625,
+     "right": 0.915
+    },
+    "frozen": {
+     "reward": 0.0375,
+     "right": 0.51
+    },
+    "random": {
+     "reward": 0.075,
+     "right": 0.5225
+    }
+   },
+   "41-80": {
+    "learner": {
+     "reward": 0.905,
+     "right": 0.945
+    },
+    "frozen": {
+     "reward": 0.015,
+     "right": 0.50625
+    },
+    "random": {
+     "reward": 0.01875,
+     "right": 0.50375
+    }
+   },
+   "81-160": {
+    "learner": {
+     "reward": 0.87,
+     "right": 0.94375
+    },
+    "frozen": {
+     "reward": -0.034375,
+     "right": 0.49
+    },
+    "random": {
+     "reward": -0.014375,
+     "right": 0.4925
+    }
+   },
+   "161-300": {
+    "learner": {
+     "reward": 0.8682142857142857,
+     "right": 0.945
+    },
+    "frozen": {
+     "reward": -0.012142857142857143,
+     "right": 0.4975
+    },
+    "random": {
+     "reward": 0.008214285714285714,
+     "right": 0.5125
+    }
+   },
+   "end": {
+    "gap_good": 6.591710510761573e-11,
+    "gap_bad": 0.2531901041666545,
+    "sign_right": 1.0
+   }
+  },
+  "T2": {
+   "kept": 20,
+   "last 5 meetings before the gap": {
+    "learner": 0.93,
+    "frozen": 0.5,
+    "random": 0.49
+   },
+   "first 5 meetings after the gap": {
+    "learner": 0.94,
+    "frozen": 0.51,
+    "random": 0.58
+   },
+   "first meeting after the gap": {
+    "learner": 0.95,
+    "frozen": 0.5,
+    "random": 0.45
+   }
+  },
+  "T3": {
+   "-40..-20": {
+    "learner": {
+     "reward": 0.9325,
+     "right": 0.9675,
+     "surprise": 0.007578568846689869
+    },
+    "frozen": {
+     "reward": 0.9325,
+     "right": 0.9675,
+     "surprise": 0.007578568846689869
+    },
+    "random": {
+     "reward": 0.095,
+     "right": 0.54,
+     "surprise": 0.0
+    }
+   },
+   "-20..0": {
+    "learner": {
+     "reward": 0.8675,
+     "right": 0.94,
+     "surprise": 0.03190276629227312
+    },
+    "frozen": {
+     "reward": 0.8675,
+     "right": 0.94,
+     "surprise": 0.03190276629227312
+    },
+    "random": {
+     "reward": 0.0325,
+     "right": 0.5175,
+     "surprise": 0.0
+    }
+   },
+   "0..5": {
+    "learner": {
+     "reward": 0.27,
+     "right": 0.57,
+     "surprise": 2.0989583280554887
+    },
+    "frozen": {
+     "reward": 0.2,
+     "right": 0.54,
+     "surprise": 2.1976351303283015
+    },
+    "random": {
+     "reward": 0.24,
+     "right": 0.55,
+     "surprise": 0.0
+    }
+   },
+   "5..10": {
+    "learner": {
+     "reward": 0.34,
+     "right": 0.64,
+     "surprise": 1.4562499978474508
+    },
+    "frozen": {
+     "reward": 0.2,
+     "right": 0.58,
+     "surprise": 2.034926466596306
+    },
+    "random": {
+     "reward": 0.11,
+     "right": 0.52,
+     "surprise": 0.0
+    }
+   },
+   "10..20": {
+    "learner": {
+     "reward": 0.24,
+     "right": 0.62,
+     "surprise": 1.421468091259502
+    },
+    "frozen": {
+     "reward": -0.2,
+     "right": 0.43,
+     "surprise": 2.9330906583684944
+    },
+    "random": {
+     "reward": -0.015,
+     "right": 0.505,
+     "surprise": 0.0
+    }
+   },
+   "20..40": {
+    "learner": {
+     "reward": 0.5375,
+     "right": 0.765,
+     "surprise": 0.46342630137881163
+    },
+    "frozen": {
+     "reward": -0.055,
+     "right": 0.5025,
+     "surprise": 2.6317748912591723
+    },
+    "random": {
+     "reward": 0.04,
+     "right": 0.5375,
+     "surprise": 0.0
+    }
+   },
+   "40..80": {
+    "learner": {
+     "reward": 0.65625,
+     "right": 0.79125,
+     "surprise": 0.2665072399944792
+    },
+    "frozen": {
+     "reward": -0.045,
+     "right": 0.47875,
+     "surprise": 2.527876068702423
+    },
+    "random": {
+     "reward": -0.04375,
+     "right": 0.465,
+     "surprise": 0.0
+    }
+   },
+   "80..160": {
+    "learner": {
+     "reward": 0.75375,
+     "right": 0.885,
+     "surprise": 0.13209305169920066
+    },
+    "frozen": {
+     "reward": -0.055,
+     "right": 0.496875,
+     "surprise": 2.522093798073888
+    },
+    "random": {
+     "reward": -0.04125,
+     "right": 0.5025,
+     "surprise": 0.0
+    }
+   },
+   "160..400": {
+    "learner": {
+     "reward": 0.8447916666666667,
+     "right": 0.9160416666666666,
+     "surprise": 0.031772632274465286
+    },
+    "frozen": {
+     "reward": -0.05645833333333333,
+     "right": 0.4766666666666667,
+     "surprise": 2.501155515171362
+    },
+    "random": {
+     "reward": 0.024583333333333332,
+     "right": 0.49895833333333334,
+     "surprise": 0.0
+    }
+   },
+   "knowledge back": {
+    "lives": 17,
+    "median": 92
+   },
+   "turned bad": {
+    "things": 31,
+    "relearned": 31,
+    "median": 11,
+    "slowest": 40
+   },
+   "turned good": {
+    "things": 31,
+    "relearned": 28,
+    "median": 69.0,
+    "slowest": 348
+   }
+  },
+  "T4": {
+   "180..200": {
+    "learner": 0.94,
+    "frozen": 0.485,
+    "random": 0.5175
+   },
+   "200..201": {
+    "learner": 1.0,
+    "frozen": 0.75,
+    "random": 0.6
+   },
+   "200..210": {
+    "learner": 0.935,
+    "frozen": 0.51,
+    "random": 0.48
+   },
+   "210..300": {
+    "learner": 0.9505555555555556,
+    "frozen": 0.49944444444444447,
+    "random": 0.4955555555555556
+   },
+   "300..301": {
+    "learner": 0.85,
+    "frozen": 0.15,
+    "random": 0.4
+   },
+   "300..310": {
+    "learner": 0.93,
+    "frozen": 0.46,
+    "random": 0.505
+   },
+   "310..400": {
+    "learner": 0.9516666666666667,
+    "frozen": 0.5072222222222222,
+    "random": 0.5127777777777778
+   },
+   "probe right of 12": 12
+  },
+  "T5": {
+   "1-1": {
+    "learner": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "full trace": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    }
+   },
+   "2-2": {
+    "learner": {
+     "bell": 0.2799999999997902,
+     "buzzer": -0.2133333333331735,
+     "sign": 0.75
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "full trace": {
+     "bell": 0.4374999999997524,
+     "buzzer": -0.3333333333331447,
+     "sign": 0.75
+    }
+   },
+   "3-4": {
+    "learner": {
+     "bell": 0.27529411764690886,
+     "buzzer": -0.3145652173911369,
+     "sign": 0.7
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": -1.959217102279688e-17,
+     "buzzer": 0.005434782608683286,
+     "sign": 0.075
+    },
+    "full trace": {
+     "bell": 0.4044117647057143,
+     "buzzer": -0.4782608695650211,
+     "sign": 0.7
+    }
+   },
+   "5-8": {
+    "learner": {
+     "bell": 0.5017116477271052,
+     "buzzer": -0.5443836805553999,
+     "sign": 0.975
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": -0.031072443181822094,
+     "buzzer": 0.020616319444433966,
+     "sign": 0.35
+    },
+    "full trace": {
+     "bell": 0.7686434659088985,
+     "buzzer": -0.8337673611109184,
+     "sign": 0.975
+    }
+   },
+   "9-16": {
+    "learner": {
+     "bell": 0.6060801295229161,
+     "buzzer": -0.615169023786177,
+     "sign": 0.99375
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": -0.022078664679237626,
+     "buzzer": 0.0090132213773891,
+     "sign": 0.4375
+    },
+    "full trace": {
+     "bell": 0.9493472450656425,
+     "buzzer": -0.9437081473212959,
+     "sign": 0.99375
+    }
+   },
+   "17-32": {
+    "learner": {
+     "bell": 0.6713305140021725,
+     "buzzer": -0.6358284991887465,
+     "sign": 1.0
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": 0.06863501701153665,
+     "buzzer": 0.01516206953006654,
+     "sign": 0.55
+    },
+    "full trace": {
+     "bell": 0.9979406859345522,
+     "buzzer": -0.9981540854458953,
+     "sign": 1.0
+    }
+   },
+   "33-60": {
+    "learner": {
+     "bell": 0.6221274647776152,
+     "buzzer": -0.6610597663639739,
+     "sign": 1.0
+    },
+    "frozen": {
+     "bell": 0.0,
+     "buzzer": 0.0,
+     "sign": 0.0
+    },
+    "no trace": {
+     "bell": -0.039521985371643205,
+     "buzzer": -0.05601086736117147,
+     "sign": 0.48214285714285715
+    },
+    "full trace": {
+     "bell": 0.9999931150053052,
+     "buzzer": -0.9999843340929374,
+     "sign": 1.0
+    }
+   },
+   "end": {
+    "learner": {
+     "bell": 0.5781215741767567,
+     "buzzer": -0.6560901639009804,
+     "hall 1": -0.15166816661354984,
+     "hall 2": -0.15089206880540407
+    },
+    "no trace": {
+     "bell": -0.10419719688617238,
+     "buzzer": -0.02260040236532842,
+     "hall 1": -0.15477255784609642,
+     "hall 2": -0.15089206880540176
+    },
+    "full trace": {
+     "bell": 0.9999999826871278,
+     "buzzer": -0.9999999914483837,
+     "hall 1": -0.15089206880540487,
+     "hall 2": -0.15089206880540537
+    }
+   }
+  }
+ },
+ "cost": {
+  "decimal": {
+   "things": 6,
+   "neurons": 32,
+   "wires": 80,
+   "plastic": 6,
+   "per_thing": {
+    "neurons": 3,
+    "wires": 9,
+    "plastic": 1
+   },
+   "fixed": {
+    "neurons": 14,
+    "wires": 26
+   }
+  },
+  "bank": {
+   "things": 6,
+   "neurons": 32,
+   "wires": 260,
+   "plastic": 96,
+   "per_thing": {
+    "neurons": 3,
+    "wires": 39,
+    "plastic": 16
+   },
+   "fixed": {
+    "neurons": 14,
+    "wires": 26
+   }
+  }
+ },
+ "equivalence": {
+  "decimal": {
+   "T1 learn": {
+    "steps": 6000,
+    "same": 6000,
+    "lives_identical": 20,
+    "max_value_gap": 2.0050627824730327e-13,
+    "max_prediction_gap": 3.1885605267234496e-13,
+    "max_surprise_gap": 3.128608483393691e-13,
+    "smallest_margin": 0.001,
+    "mean_end_gap": 7.79667996830824e-14,
+    "program": 0.9286666666666666,
+    "network": 0.9286666666666666,
+    "first_difference": []
+   },
+   "T2 retain": {
+    "steps": 14000,
+    "same": 14000,
+    "lives_identical": 20,
+    "max_value_gap": 2.0050627824730327e-13,
+    "max_prediction_gap": 3.219646771412954e-13,
+    "max_surprise_gap": 3.19300141882195e-13,
+    "smallest_margin": 0.001,
+    "mean_end_gap": 1.1161719696654397e-13,
+    "program": 0.9418571428571428,
+    "network": 0.9418571428571428,
+    "first_difference": []
+   },
+   "T3 changed world": {
+    "steps": 12000,
+    "same": 12000,
+    "lives_identical": 20,
+    "max_value_gap": 6.106226635438361e-13,
+    "max_prediction_gap": 7.52065076881081e-13,
+    "max_surprise_gap": 7.37632177560954e-13,
+    "smallest_margin": 0.0009999552965164185,
+    "mean_end_gap": 1.3721523917098465e-13,
+    "program": 0.8905,
+    "network": 0.8905,
+    "first_difference": []
+   },
+   "T4 goal flips": {
+    "steps": 8000,
+    "same": 8000,
+    "lives_identical": 20,
+    "max_value_gap": 2.0050627824730327e-13,
+    "max_prediction_gap": 3.1885605267234496e-13,
+    "max_surprise_gap": 3.128608483393691e-13,
+    "smallest_margin": 0.001,
+    "mean_end_gap": 1.0397238625614591e-13,
+    "program": 0.93575,
+    "network": 0.93575,
+    "first_difference": []
+   },
+   "T5 across time": {
+    "steps": 1200,
+    "same": 1200,
+    "lives_identical": 20,
+    "max_value_gap": 5.874745134804016e-13,
+    "max_prediction_gap": 3.0542235407438056e-13,
+    "max_surprise_gap": 6.945555242054979e-13,
+    "smallest_margin": null,
+    "mean_end_gap": 1.1916509445875079e-13,
+    "program": 0.35708546705388156,
+    "network": 0.357085467053954,
+    "first_difference": []
+   }
+  },
+  "bank": {
+   "T1 learn": {
+    "steps": 6000,
+    "same": 6000,
+    "lives_identical": 20,
+    "max_value_gap": 0.1875,
+    "max_prediction_gap": 0.18749999999989875,
+    "max_surprise_gap": 0.1874999999999233,
+    "smallest_margin": 0.001,
+    "mean_end_gap": 0.03076171878294849,
+    "program": 0.9286666666666666,
+    "network": 0.9286666666666666,
+    "first_difference": []
+   },
+   "T2 retain": {
+    "steps": 14000,
+    "same": 14000,
+    "lives_identical": 20,
+    "max_value_gap": 0.1875,
+    "max_prediction_gap": 0.18749999999989875,
+    "max_surprise_gap": 0.1874999999999233,
+    "smallest_margin": 0.001,
+    "mean_end_gap": 0.016424560546943485,
+    "program": 0.9418571428571428,
+    "network": 0.9418571428571428,
+    "first_difference": []
+   },
+   "T3 changed world": {
+    "steps": 12000,
+    "same": 11990,
+    "lives_identical": 16,
+    "max_value_gap": 2.63671875,
+    "max_prediction_gap": 2.63671875,
+    "max_surprise_gap": 2.6367187499998477,
+    "smallest_margin": 0.0009999552965164185,
+    "mean_end_gap": 0.057554117729601284,
+    "program": 0.8905,
+    "network": 0.8896666666666667,
+    "first_difference": [
+     227,
+     398,
+     424,
+     553
+    ]
+   },
+   "T4 goal flips": {
+    "steps": 8000,
+    "same": 8000,
+    "lives_identical": 20,
+    "max_value_gap": 0.1875,
+    "max_prediction_gap": 0.18749999999989875,
+    "max_surprise_gap": 0.1874999999999233,
+    "smallest_margin": 0.001,
+    "mean_end_gap": 1.990326381236529e-05,
+    "program": 0.93575,
+    "network": 0.93575,
+    "first_difference": []
+   },
+   "T5 across time": {
+    "steps": 1200,
+    "same": 1200,
+    "lives_identical": 20,
+    "max_value_gap": 0.5682540905475615,
+    "max_prediction_gap": 0.5682540905474605,
+    "max_surprise_gap": 0.19970703124989175,
+    "smallest_margin": null,
+    "mean_end_gap": 0.14306289826316315,
+    "program": 0.35708546705388156,
+    "network": 0.22812500000010777,
+    "first_difference": []
+   }
+  }
+ }
+}

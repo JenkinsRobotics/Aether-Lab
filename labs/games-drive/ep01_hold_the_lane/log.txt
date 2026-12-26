@@ -1,0 +1,76 @@
+evolution: 128 brains per generation, the best 16 kept, 8 new roads per generation, 100 generations, 3 processes, CPU; fitness and distance of the best brain on its training roads
+evolved level 1, no leak, seed 2: generation 1 / 50 / 100: score 0.834 / 0.986 / 0.992, distance m 400 / 400 / 400   (235 s)
+evolved level 1, no leak, seed 0: generation 1 / 50 / 100: score 0.740 / 0.983 / 0.988, distance m 400 / 400 / 400   (235 s)
+evolved level 1, no leak, seed 1: generation 1 / 50 / 100: score 0.274 / 0.989 / 0.990, distance m 204 / 400 / 400   (242 s)
+evolved level 1, capacitor, seed 1: generation 1 / 50 / 100: score 0.168 / 0.975 / 0.983, distance m 106 / 400 / 400   (508 s)
+evolved level 1, capacitor, seed 0: generation 1 / 50 / 100: score 0.645 / 0.972 / 0.984, distance m 354 / 400 / 400   (508 s)
+evolved level 1, capacitor, seed 2: generation 1 / 50 / 100: score 0.416 / 0.976 / 0.985, distance m 310 / 400 / 400   (522 s)
+evolved level 1, capacitor arms, seed 1: generation 1 / 50 / 100: score 0.043 / 0.953 / 0.964, distance m 28 / 400 / 400   (784 s)
+evolved level 1, capacitor arms, seed 0: generation 1 / 50 / 100: score 0.139 / 0.930 / 0.959, distance m 98 / 400 / 400   (790 s)
+evolved level 1, capacitor arms, seed 2: generation 1 / 50 / 100: score 0.094 / 0.959 / 0.967, distance m 59 / 400 / 400   (803 s)
+evolved level 1, liquid, seed 0: generation 1 / 50 / 100: score 0.141 / 0.960 / 0.972, distance m 79 / 400 / 400   (1096 s)
+evolved level 1, liquid, seed 1: generation 1 / 50 / 100: score 0.048 / 0.936 / 0.975, distance m 39 / 400 / 400   (1102 s)
+evolved level 1, liquid, seed 2: generation 1 / 50 / 100: score 0.108 / 0.945 / 0.967, distance m 65 / 400 / 400   (1119 s)
+evolution: 128 brains per generation, the best 16 kept, 8 new roads per generation, 100 generations, 3 processes, CPU; fitness and distance of the best brain on its training roads
+evolved level 1, liquid arms, seed 0: generation 1 / 50 / 100: score 0.343 / 0.962 / 0.977, distance m 194 / 400 / 400   (415 s)
+evolved level 1, liquid arms, seed 2: generation 1 / 50 / 100: score 0.069 / 0.946 / 0.981, distance m 50 / 400 / 400   (419 s)
+evolved level 1, liquid arms, seed 1: generation 1 / 50 / 100: score 0.167 / 0.962 / 0.970, distance m 93 / 400 / 400   (419 s)
+the batched copy against the real Universal neuron: 400 ticks of random senses, 8 cars, every saved brain
+  no leak        largest difference in a charge 3.6e-15   outputs that differ 0 of 182400
+  capacitor      largest difference in a charge 0.0e+00   outputs that differ 0 of 182400
+  capacitor arms largest difference in a charge 1.4e-14   outputs that differ 0 of 182400
+  liquid         largest difference in a charge 7.1e-15   outputs that differ 0 of 182400
+  liquid arms    largest difference in a charge 6.2e-15   outputs that differ 0 of 182400
+hand rule: KP chosen on 200 roads used for nothing else (seed 555558)
+  KP   0.5   score 0.976   distance  400.0 m   completed 100.0%
+  KP   1.0   score 0.989   distance  400.0 m   completed 100.0%
+  KP   2.0   score 0.995   distance  400.0 m   completed 100.0%
+  KP   4.0   score 0.995   distance  400.0 m   completed 100.0%
+  KP   8.0   score 0.643   distance  344.7 m   completed  68.5%
+  KP  16.0   score 0.318   distance  173.6 m   completed  20.0%
+  -> KP 4.0
+LEVEL 1: 200 roads the evolution never saw, 400 m cap, real Universal neurons, no noise, 10 m/s
+  brain                evo seed distance m  worst m  completed  offset m  steer change  links   batched copy agrees
+  hand rule (KP 4.0)          -      400.0    400.0     100.0%     0.015         0.008      -
+  no leak                     0      400.0    400.0     100.0%     0.042         0.465    115   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  no leak                     1      400.0    400.0     100.0%     0.033         0.311    130   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  no leak                     2      400.0    400.0     100.0%     0.033         0.382    137   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  capacitor                   0      400.0    400.0     100.0%     0.060         0.359    124   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  capacitor                   1      400.0    400.0     100.0%     0.055         0.737    119   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  capacitor                   2      400.0    400.0     100.0%     0.055         0.910    125   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  capacitor arms              0      400.0    400.0     100.0%     0.163         0.388    365   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  capacitor arms              1      400.0    400.0     100.0%     0.107         0.277    363   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  capacitor arms              2      400.0    400.0     100.0%     0.101         0.576    381   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  liquid                      0      400.0    400.0     100.0%     0.098         0.296    368   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  liquid                      1      400.0    400.0     100.0%     0.080         0.283    361   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  liquid                      2      400.0    400.0     100.0%     0.110         0.464    352   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  liquid arms                 0      400.0    400.0     100.0%     0.087         0.640    479   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  liquid arms                 1      400.0    400.0     100.0%     0.088         0.384    478   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  liquid arms                 2      400.0    400.0     100.0%     0.061         0.257    516   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  mean of the 3 evolution seeds
+  no leak                  mean      400.0    400.0     100.0%     0.036         0.386 
+  capacitor                mean      400.0    400.0     100.0%     0.057         0.669 
+  capacitor arms           mean      400.0    400.0     100.0%     0.123         0.414 
+  liquid                   mean      400.0    400.0     100.0%     0.096         0.347 
+  liquid arms              mean      400.0    400.0     100.0%     0.079         0.427 
+what evolution chose
+  capacitor      seed 0: neuron leak (time constant in ticks: neurons)  0.05: 6, 1.0: 5, 2.0: 2, 4.0: 1, 8.0: 5
+  capacitor      seed 1: neuron leak (time constant in ticks: neurons)  0.05: 2, 1.0: 4, 2.0: 7, 4.0: 4, 8.0: 2
+  capacitor      seed 2: neuron leak (time constant in ticks: neurons)  0.05: 6, 1.0: 4, 2.0: 5, 4.0: 2, 8.0: 2
+  capacitor arms seed 0: neuron leak (time constant in ticks: neurons)  0.05: 5, 1.0: 2, 2.0: 9, 4.0: 1, 8.0: 2
+  capacitor arms seed 1: neuron leak (time constant in ticks: neurons)  0.05: 3, 1.0: 6, 2.0: 1, 4.0: 6, 8.0: 3
+  capacitor arms seed 2: neuron leak (time constant in ticks: neurons)  0.05: 6, 1.0: 4, 2.0: 5, 4.0: 1, 8.0: 3
+  liquid         seed 0: neuron leak (time constant in ticks: neurons)  0.05: 5, 1.0: 6, 2.0: 3, 4.0: 5, 8.0: 0
+  liquid         seed 1: neuron leak (time constant in ticks: neurons)  0.05: 3, 1.0: 6, 2.0: 2, 4.0: 7, 8.0: 1
+  liquid         seed 2: neuron leak (time constant in ticks: neurons)  0.05: 5, 1.0: 1, 2.0: 5, 4.0: 6, 8.0: 2
+  liquid arms    seed 0: neuron leak (time constant in ticks: neurons)  0.05: 4, 1.0: 7, 2.0: 2, 4.0: 5, 8.0: 1
+  liquid arms    seed 1: neuron leak (time constant in ticks: neurons)  0.05: 6, 1.0: 1, 2.0: 5, 4.0: 2, 8.0: 5
+  liquid arms    seed 2: neuron leak (time constant in ticks: neurons)  0.05: 5, 1.0: 3, 2.0: 7, 4.0: 2, 8.0: 2
+  liquid bodies: the sense-arm decays evolution chose, as time constants in ticks, and the same brain with the decays put back to their birth values
+    liquid       seed 0: at birth 8 / 64 -> evolved 1.51 / 35.55 ticks; sense links per arm (instant first): 54 / 49 / 50;  distance 400.0 m, completed 100.0%, offset 0.098 m  ->  with birth decays: 400.0 m, 100.0%, 0.167 m
+    liquid       seed 1: at birth 8 / 64 -> evolved 8.25 / 11.93 ticks; sense links per arm (instant first): 45 / 50 / 42;  distance 400.0 m, completed 100.0%, offset 0.080 m  ->  with birth decays: 340.7 m, 84.5%, 0.228 m
+    liquid       seed 2: at birth 8 / 64 -> evolved 10.43 / 47.83 ticks; sense links per arm (instant first): 45 / 40 / 41;  distance 400.0 m, completed 100.0%, offset 0.110 m  ->  with birth decays: 400.0 m, 100.0%, 0.117 m
+    liquid arms  seed 0: at birth 2 / 8 / 32 -> evolved 10.88 / 38.84 / 23.75 ticks; sense links per arm (instant first): 49 / 42 / 44 / 46;  distance 400.0 m, completed 100.0%, offset 0.087 m  ->  with birth decays: 400.0 m, 100.0%, 0.299 m
+    liquid arms  seed 1: at birth 2 / 8 / 32 -> evolved 1.21 / 2.75 / 46.04 ticks; sense links per arm (instant first): 47 / 51 / 50 / 47;  distance 400.0 m, completed 100.0%, offset 0.088 m  ->  with birth decays: 398.1 m, 99.5%, 0.140 m
+    liquid arms  seed 2: at birth 2 / 8 / 32 -> evolved 7.37 / 5.45 / 15.36 ticks; sense links per arm (instant first): 52 / 54 / 50 / 56;  distance 400.0 m, completed 100.0%, offset 0.061 m  ->  with birth decays: 400.0 m, 100.0%, 0.079 m
+-> results.json

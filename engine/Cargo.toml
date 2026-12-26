@@ -1,0 +1,26 @@
+[package]
+name = "aether-lab-engine"
+version = "0.1.0"
+edition = "2021"
+description = "Aether Lab's worm games, their 19-neuron brain and its evolution, for the browser (WebAssembly)"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# must equal the installed wasm-bindgen CLI (~/.cargo/bin/wasm-bindgen --version)
+wasm-bindgen = "=0.2.129"
+# pure-Rust exp / log / cos: the same bits natively and in WebAssembly, so a seed gives the same run in both
+libm = "0.2"
+
+[dev-dependencies]
+# float_roundtrip: read every recorded number to the exact 64-bit value Python wrote
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

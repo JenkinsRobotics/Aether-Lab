@@ -1,0 +1,7792 @@
+{
+ "copy check": {
+  "no leak": {
+   "largest_charge_difference": 2.6645352591003757e-15,
+   "outputs_that_differ": 0
+  },
+  "capacitor": {
+   "largest_charge_difference": 0.0,
+   "outputs_that_differ": 0
+  },
+  "capacitor arms": {
+   "largest_charge_difference": 2.1316282072803006e-14,
+   "outputs_that_differ": 0
+  },
+  "liquid": {
+   "largest_charge_difference": 1.4210854715202004e-14,
+   "outputs_that_differ": 0
+  },
+  "liquid arms": {
+   "largest_charge_difference": 5.329070518200751e-15,
+   "outputs_that_differ": 0
+  }
+ },
+ "hand rule sweep": {
+  "0.5": {
+   "score": 0.841455568604845,
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.47563329418546507,
+   "steering_change": 0.005880755493219218
+  },
+  "1.0": {
+   "score": 0.936575880372035,
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.1902723588838947,
+   "steering_change": 0.006281163281964684
+  },
+  "2.0": {
+   "score": 0.9773186214520578,
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.06804413564382676,
+   "steering_change": 0.007752662812493237
+  },
+  "4.0": {
+   "score": 0.9926464870402464,
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.022060538879260606,
+   "steering_change": 0.01228332940690414
+  },
+  "8.0": {
+   "score": 0.5772617393048687,
+   "distance": 297.11,
+   "worst": 43.0,
+   "completed": 51.0,
+   "offset": 0.668492857305905,
+   "steering_change": 0.07994449480548596
+  },
+  "16.0": {
+   "score": 0.23968128300840147,
+   "distance": 138.605,
+   "worst": 27.0,
+   "completed": 11.0,
+   "offset": 0.9249122354166034,
+   "steering_change": 0.1072769399900075
+  }
+ },
+ "hand rule KP": 4.0,
+ "hand rule (KP 4.0)": {
+  "seed -": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.018128749185069216,
+   "steering_change": 0.011365478174625193
+  }
+ },
+ "no leak": {
+  "seed 0": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.06344194498502036,
+   "steering_change": 0.30073125,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 120
+  },
+  "seed 1": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.03994370216792172,
+   "steering_change": 0.193984375,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 117
+  },
+  "seed 2": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.04653423376945586,
+   "steering_change": 0.2161375,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 117
+  },
+  "mean of seeds": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.04997329364079931,
+   "steering_change": 0.23695104166666667
+  }
+ },
+ "capacitor": {
+  "seed 0": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.05867545579188295,
+   "steering_change": 0.341096875,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 120,
+   "leak_time_constants": {
+    "0.05": 5,
+    "1.0": 4,
+    "2.0": 3,
+    "4.0": 1,
+    "8.0": 6
+   }
+  },
+  "seed 1": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.059027520616912535,
+   "steering_change": 0.347828125,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 117,
+   "leak_time_constants": {
+    "0.05": 4,
+    "1.0": 7,
+    "2.0": 4,
+    "4.0": 2,
+    "8.0": 2
+   }
+  },
+  "seed 2": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.050163993418212594,
+   "steering_change": 0.14219375,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 122,
+   "leak_time_constants": {
+    "0.05": 7,
+    "1.0": 6,
+    "2.0": 4,
+    "4.0": 1,
+    "8.0": 1
+   }
+  },
+  "mean of seeds": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.055955656609002695,
+   "steering_change": 0.27703958333333334
+  }
+ },
+ "capacitor arms": {
+  "seed 0": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.16175112472665606,
+   "steering_change": 0.385615625,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 369,
+   "leak_time_constants": {
+    "0.05": 3,
+    "1.0": 5,
+    "2.0": 6,
+    "4.0": 3,
+    "8.0": 2
+   }
+  },
+  "seed 1": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.13378174280511815,
+   "steering_change": 0.3562375,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 372,
+   "leak_time_constants": {
+    "0.05": 10,
+    "1.0": 3,
+    "2.0": 3,
+    "4.0": 2,
+    "8.0": 1
+   }
+  },
+  "seed 2": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.13839389627816837,
+   "steering_change": 0.48514375,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 371,
+   "leak_time_constants": {
+    "0.05": 7,
+    "1.0": 5,
+    "2.0": 2,
+    "4.0": 4,
+    "8.0": 1
+   }
+  },
+  "mean of seeds": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.14464225460331417,
+   "steering_change": 0.40899895833333333
+  }
+ },
+ "liquid": {
+  "seed 0": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.13975941555681543,
+   "steering_change": 0.5015375,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 378,
+   "leak_time_constants": {
+    "0.05": 7,
+    "1.0": 6,
+    "2.0": 3,
+    "4.0": 1,
+    "8.0": 2
+   },
+   "arm_time_constants": [
+    14.277598829056025,
+    18.60001427320237
+   ],
+   "sense_links_per_arm": [
+    55,
+    41,
+    41
+   ],
+   "decays_at_birth_values": {
+    "distance": 400.0,
+    "worst": 400.0,
+    "completed": 100.0,
+    "offset": 0.17150041668979993,
+    "steering_change": 0.53290625
+   }
+  },
+  "seed 1": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.07589918634820063,
+   "steering_change": 0.53301875,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 376,
+   "leak_time_constants": {
+    "0.05": 6,
+    "1.0": 3,
+    "2.0": 6,
+    "4.0": 2,
+    "8.0": 2
+   },
+   "arm_time_constants": [
+    3.1665273825726743,
+    61.38320132246437
+   ],
+   "sense_links_per_arm": [
+    49,
+    50,
+    46
+   ],
+   "decays_at_birth_values": {
+    "distance": 400.0,
+    "worst": 400.0,
+    "completed": 100.0,
+    "offset": 0.16101942527339932,
+    "steering_change": 0.528390625
+   }
+  },
+  "seed 2": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.17116978807506547,
+   "steering_change": 0.60755625,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 376,
+   "leak_time_constants": {
+    "0.05": 2,
+    "1.0": 8,
+    "2.0": 6,
+    "4.0": 2,
+    "8.0": 1
+   },
+   "arm_time_constants": [
+    16.29730907044587,
+    9.15270660736986
+   ],
+   "sense_links_per_arm": [
+    49,
+    50,
+    49
+   ],
+   "decays_at_birth_values": {
+    "distance": 207.765,
+    "worst": 10.0,
+    "completed": 50.0,
+    "offset": 0.4182741859575454,
+    "steering_change": 0.5701032416432027
+   }
+  },
+  "mean of seeds": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.12894279666002717,
+   "steering_change": 0.5473708333333334
+  }
+ },
+ "liquid arms": {
+  "seed 0": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.103172444088984,
+   "steering_change": 0.686971875,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 482,
+   "leak_time_constants": {
+    "0.05": 7,
+    "1.0": 5,
+    "2.0": 2,
+    "4.0": 4,
+    "8.0": 1
+   },
+   "arm_time_constants": [
+    9.239048417329103,
+    15.249082177308727,
+    6.791615831134391
+   ],
+   "sense_links_per_arm": [
+    48,
+    43,
+    39,
+    51
+   ],
+   "decays_at_birth_values": {
+    "distance": 400.0,
+    "worst": 400.0,
+    "completed": 100.0,
+    "offset": 0.2299380233659038,
+    "steering_change": 0.571825
+   }
+  },
+  "seed 1": {
+   "distance": 400.0,
+   "worst": 400.0,
+   "completed": 100.0,
+   "offset": 0.14981053465854982,
+   "steering_change": 0.590865625,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 495,
+   "leak_time_constants": {
+    "0.05": 5,
+    "1.0": 5,
+    "2.0": 4,
+    "4.0": 1,
+    "8.0": 4
+   },
+   "arm_time_constants": [
+    1.4179623028786306,
+    21.543417152583338,
+    49.11038364634879
+   ],
+   "sense_links_per_arm": [
+    49,
+    49,
+    49,
+    46
+   ],
+   "decays_at_birth_values": {
+    "distance": 400.0,
+    "worst": 400.0,
+    "completed": 100.0,
+    "offset": 0.17801980971095122,
+    "steering_change": 0.581990625
+   }
+  },
+  "seed 2": {
+   "distance": 398.075,
+   "worst": 15.0,
+   "completed": 99.5,
+   "offset": 0.16459020795313342,
+   "steering_change": 0.4422219431011744,
+   "same": 200,
+   "same_and_offset_within_1mm": 200,
+   "links": 490,
+   "leak_time_constants": {
+    "0.05": 4,
+    "1.0": 4,
+    "2.0": 4,
+    "4.0": 6,
+    "8.0": 1
+   },
+   "arm_time_constants": [
+    23.560876054151837,
+    1.9276589245716036,
+    49.64839813294734
+   ],
+   "sense_links_per_arm": [
+    51,
+    52,
+    44,
+    46
+   ],
+   "decays_at_birth_values": {
+    "distance": 394.19,
+    "worst": 141.0,
+    "completed": 96.0,
+    "offset": 0.8320074753841449,
+    "steering_change": 0.336233795885233
+   }
+  },
+  "mean of seeds": {
+   "distance": 399.35833333333335,
+   "worst": 271.6666666666667,
+   "completed": 99.83333333333333,
+   "offset": 0.13919106223355573,
+   "steering_change": 0.5733531477003915
+  }
+ },
+ "noise": {
+  "hand rule (KP 4.0)": {
+   "seed -": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.018128749185069216,
+     "steering_change": 0.011365478174625193
+    },
+    "0.05": {
+     "distance": 399.525,
+     "worst": 305.0,
+     "completed": 99.5,
+     "offset": 0.28397699981283236,
+     "steering_change": 0.410109640811522
+    },
+    "0.1": {
+     "distance": 234.95,
+     "worst": 14.0,
+     "completed": 26.0,
+     "offset": 0.909184891811951,
+     "steering_change": 0.34166086644156346
+    }
+   }
+  },
+  "no leak": {
+   "seed 0": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.06344194498502036,
+     "steering_change": 0.30073125
+    },
+    "0.05": {
+     "distance": 398.2,
+     "worst": 40.0,
+     "completed": 99.5,
+     "offset": 0.27758313278239705,
+     "steering_change": 0.35418759417378204
+    },
+    "0.1": {
+     "distance": 368.515,
+     "worst": 14.0,
+     "completed": 85.0,
+     "offset": 0.5358632274491397,
+     "steering_change": 0.35805191104839695
+    }
+   },
+   "seed 1": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.03994370216792172,
+     "steering_change": 0.193984375
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.21347802102742033,
+     "steering_change": 0.36725
+    },
+    "0.1": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.5174499892153359,
+     "steering_change": 0.3728375
+    }
+   },
+   "seed 2": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.04653423376945586,
+     "steering_change": 0.2161375
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.24335006892684988,
+     "steering_change": 0.274384375
+    },
+    "0.1": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.45690295716433293,
+     "steering_change": 0.30618125
+    }
+   },
+   "mean of seeds": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.04997329364079931,
+     "steering_change": 0.23695104166666667
+    },
+    "0.05": {
+     "distance": 399.40000000000003,
+     "worst": 280.0,
+     "completed": 99.83333333333333,
+     "offset": 0.24480374091222243,
+     "steering_change": 0.3319406563912607
+    },
+    "0.1": {
+     "distance": 389.50499999999994,
+     "worst": 271.3333333333333,
+     "completed": 95.0,
+     "offset": 0.5034053912762695,
+     "steering_change": 0.3456902203494656
+    }
+   }
+  },
+  "capacitor": {
+   "seed 0": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.05867545579188295,
+     "steering_change": 0.341096875
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.28751870027234105,
+     "steering_change": 0.54409375
+    },
+    "0.1": {
+     "distance": 391.08,
+     "worst": 17.0,
+     "completed": 94.5,
+     "offset": 0.4826747113712302,
+     "steering_change": 0.5621420169786233
+    }
+   },
+   "seed 1": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.059027520616912535,
+     "steering_change": 0.347828125
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.224527052739828,
+     "steering_change": 0.4934125
+    },
+    "0.1": {
+     "distance": 399.04,
+     "worst": 208.0,
+     "completed": 99.5,
+     "offset": 0.41086881930364716,
+     "steering_change": 0.49539206595829993
+    }
+   },
+   "seed 2": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.050163993418212594,
+     "steering_change": 0.14219375
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.208396504837698,
+     "steering_change": 0.420796875
+    },
+    "0.1": {
+     "distance": 396.58,
+     "worst": 22.0,
+     "completed": 99.0,
+     "offset": 0.3822250016829365,
+     "steering_change": 0.4663340309647486
+    }
+   },
+   "mean of seeds": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.055955656609002695,
+     "steering_change": 0.27703958333333334
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.240147419283289,
+     "steering_change": 0.4861010416666667
+    },
+    "0.1": {
+     "distance": 395.56666666666666,
+     "worst": 82.33333333333333,
+     "completed": 97.66666666666667,
+     "offset": 0.42525617745260463,
+     "steering_change": 0.507956037967224
+    }
+   }
+  },
+  "capacitor arms": {
+   "seed 0": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.16175112472665606,
+     "steering_change": 0.385615625
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.28745748637927654,
+     "steering_change": 0.413684375
+    },
+    "0.1": {
+     "distance": 389.215,
+     "worst": 65.0,
+     "completed": 94.5,
+     "offset": 0.47413280737670155,
+     "steering_change": 0.38767776164844625
+    }
+   },
+   "seed 1": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.13378174280511815,
+     "steering_change": 0.3562375
+    },
+    "0.05": {
+     "distance": 398.085,
+     "worst": 17.0,
+     "completed": 99.5,
+     "offset": 0.22760744692676557,
+     "steering_change": 0.3996790886368489
+    },
+    "0.1": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.37383436222329186,
+     "steering_change": 0.434690625
+    }
+   },
+   "seed 2": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.13839389627816837,
+     "steering_change": 0.48514375
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.21932242557359605,
+     "steering_change": 0.47976875
+    },
+    "0.1": {
+     "distance": 394.79,
+     "worst": 135.0,
+     "completed": 96.5,
+     "offset": 0.39466871722564345,
+     "steering_change": 0.4552166974847387
+    }
+   },
+   "mean of seeds": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.14464225460331417,
+     "steering_change": 0.40899895833333333
+    },
+    "0.05": {
+     "distance": 399.3616666666667,
+     "worst": 272.3333333333333,
+     "completed": 99.83333333333333,
+     "offset": 0.24479578629321272,
+     "steering_change": 0.431044071212283
+    },
+    "0.1": {
+     "distance": 394.66833333333335,
+     "worst": 200.0,
+     "completed": 97.0,
+     "offset": 0.4142119622752123,
+     "steering_change": 0.42586169471106167
+    }
+   }
+  },
+  "liquid": {
+   "seed 0": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.13975941555681543,
+     "steering_change": 0.5015375
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.267840530654345,
+     "steering_change": 0.502696875
+    },
+    "0.1": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.42278308194611675,
+     "steering_change": 0.521975
+    }
+   },
+   "seed 1": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.07589918634820063,
+     "steering_change": 0.53301875
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.20808664256886067,
+     "steering_change": 0.511040625
+    },
+    "0.1": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.37002700078575473,
+     "steering_change": 0.506596875
+    }
+   },
+   "seed 2": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.17116978807506547,
+     "steering_change": 0.60755625
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.25706747684646997,
+     "steering_change": 0.58441875
+    },
+    "0.1": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.3897876000536334,
+     "steering_change": 0.544571875
+    }
+   },
+   "mean of seeds": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.12894279666002717,
+     "steering_change": 0.5473708333333334
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.24433155002322518,
+     "steering_change": 0.53271875
+    },
+    "0.1": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.3941992275951683,
+     "steering_change": 0.5243812499999999
+    }
+   }
+  },
+  "liquid arms": {
+   "seed 0": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.103172444088984,
+     "steering_change": 0.686971875
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.2384074491712133,
+     "steering_change": 0.548496875
+    },
+    "0.1": {
+     "distance": 389.545,
+     "worst": 25.0,
+     "completed": 95.5,
+     "offset": 0.4791486857496349,
+     "steering_change": 0.44217612856024335
+    }
+   },
+   "seed 1": {
+    "0.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.14981053465854982,
+     "steering_change": 0.590865625
+    },
+    "0.05": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.25386533954375784,
+     "steering_change": 0.588459375
+    },
+    "0.1": {
+     "distance": 391.995,
+     "worst": 15.0,
+     "completed": 97.0,
+     "offset": 0.44054610601405486,
+     "steering_change": 0.5752305514100945
+    }
+   },
+   "seed 2": {
+    "0.0": {
+     "distance": 398.075,
+     "worst": 15.0,
+     "completed": 99.5,
+     "offset": 0.16459020795313342,
+     "steering_change": 0.4422219431011744
+    },
+    "0.05": {
+     "distance": 398.075,
+     "worst": 15.0,
+     "completed": 99.5,
+     "offset": 0.2797981612824174,
+     "steering_change": 0.42659674684418764
+    },
+    "0.1": {
+     "distance": 390.515,
+     "worst": 70.0,
+     "completed": 95.0,
+     "offset": 0.4620831854404648,
+     "steering_change": 0.42386335992215407
+    }
+   },
+   "mean of seeds": {
+    "0.0": {
+     "distance": 399.35833333333335,
+     "worst": 271.6666666666667,
+     "completed": 99.83333333333333,
+     "offset": 0.13919106223355573,
+     "steering_change": 0.5733531477003915
+    },
+    "0.05": {
+     "distance": 399.35833333333335,
+     "worst": 271.6666666666667,
+     "completed": 99.83333333333333,
+     "offset": 0.2573569833324629,
+     "steering_change": 0.5211843322813959
+    },
+    "0.1": {
+     "distance": 390.685,
+     "worst": 36.666666666666664,
+     "completed": 95.83333333333333,
+     "offset": 0.4605926590680515,
+     "steering_change": 0.4804233466308306
+    }
+   }
+  }
+ },
+ "speed": {
+  "hand rule (KP 4.0)": {
+   "seed -": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.016488371093029697,
+     "steering_change": 0.004560345790269751
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.015333567495438192,
+     "steering_change": 0.007308389490794738
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.018128749185069216,
+     "steering_change": 0.011365478174625193
+    },
+    "15.0": {
+     "distance": 262.32,
+     "worst": 15.0,
+     "completed": 61.0,
+     "offset": 0.08908744876776303,
+     "steering_change": 0.03136647572704176
+    },
+    "20.0": {
+     "distance": 184.79,
+     "worst": 14.0,
+     "completed": 41.0,
+     "offset": 0.12489255051008376,
+     "steering_change": 0.05615592827254609
+    }
+   }
+  },
+  "no leak": {
+   "seed 0": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.057965900121131765,
+     "steering_change": 0.2665203125
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.05540540811462896,
+     "steering_change": 0.27439258911819886
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.06344194498502036,
+     "steering_change": 0.30073125
+    },
+    "15.0": {
+     "distance": 400.5,
+     "worst": 400.5,
+     "completed": 100.0,
+     "offset": 0.15869085441768846,
+     "steering_change": 0.3498267790262172
+    },
+    "20.0": {
+     "distance": 301.99,
+     "worst": 18.0,
+     "completed": 57.49999999999999,
+     "offset": 0.46795087329079527,
+     "steering_change": 0.354291532832213
+    }
+   },
+   "seed 1": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.04213458959947854,
+     "steering_change": 0.18196875
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.037452093566638964,
+     "steering_change": 0.1801735459662289
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.03994370216792172,
+     "steering_change": 0.193984375
+    },
+    "15.0": {
+     "distance": 400.5,
+     "worst": 400.5,
+     "completed": 100.0,
+     "offset": 0.11543946760937894,
+     "steering_change": 0.27088483146067416
+    },
+    "20.0": {
+     "distance": 396.98,
+     "worst": 56.0,
+     "completed": 99.0,
+     "offset": 0.4963761440355121,
+     "steering_change": 0.28924001209128924
+    }
+   },
+   "seed 2": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.05621651307057873,
+     "steering_change": 0.1875296875
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.047563892566487,
+     "steering_change": 0.1997842401500938
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.04653423376945586,
+     "steering_change": 0.2161375
+    },
+    "15.0": {
+     "distance": 400.5,
+     "worst": 400.5,
+     "completed": 100.0,
+     "offset": 0.07266907269313645,
+     "steering_change": 0.2586189138576779
+    },
+    "20.0": {
+     "distance": 396.37,
+     "worst": 18.0,
+     "completed": 98.5,
+     "offset": 0.27502027509219285,
+     "steering_change": 0.27840149355400257
+    }
+   },
+   "mean of seeds": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.05210566759706301,
+     "steering_change": 0.21200625000000003
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.04680713141591831,
+     "steering_change": 0.21811679174484053
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.04997329364079931,
+     "steering_change": 0.23695104166666667
+    },
+    "15.0": {
+     "distance": 400.5,
+     "worst": 400.5,
+     "completed": 100.0,
+     "offset": 0.11559979824006794,
+     "steering_change": 0.29311017478152307
+    },
+    "20.0": {
+     "distance": 365.1133333333334,
+     "worst": 30.666666666666668,
+     "completed": 85.0,
+     "offset": 0.4131157641395001,
+     "steering_change": 0.30731101282583495
+    }
+   }
+  },
+  "capacitor": {
+   "seed 0": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.06984659583289053,
+     "steering_change": 0.3030359375
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.05454104123157483,
+     "steering_change": 0.31937148217636024
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.05867545579188295,
+     "steering_change": 0.341096875
+    },
+    "15.0": {
+     "distance": 388.695,
+     "worst": 15.0,
+     "completed": 96.0,
+     "offset": 0.15042119361255646,
+     "steering_change": 0.40814456064523597
+    },
+    "20.0": {
+     "distance": 109.89,
+     "worst": 14.0,
+     "completed": 1.5,
+     "offset": 0.6741054299027793,
+     "steering_change": 0.3764673764673765
+    }
+   },
+   "seed 1": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.05019962560360214,
+     "steering_change": 0.33468125
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.04916972501975932,
+     "steering_change": 0.33293386491557225
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.059027520616912535,
+     "steering_change": 0.347828125
+    },
+    "15.0": {
+     "distance": 400.5,
+     "worst": 400.5,
+     "completed": 100.0,
+     "offset": 0.2157221385614976,
+     "steering_change": 0.3991479400749064
+    },
+    "20.0": {
+     "distance": 213.59,
+     "worst": 12.0,
+     "completed": 19.0,
+     "offset": 0.654594397964719,
+     "steering_change": 0.3613933236574746
+    }
+   },
+   "seed 2": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.06291240119172906,
+     "steering_change": 0.1259640625
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.051708597763122276,
+     "steering_change": 0.13125234521575985
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.050163993418212594,
+     "steering_change": 0.14219375
+    },
+    "15.0": {
+     "distance": 398.6925,
+     "worst": 39.0,
+     "completed": 99.5,
+     "offset": 0.14799591712317164,
+     "steering_change": 0.29716040557572565
+    },
+    "20.0": {
+     "distance": 273.83,
+     "worst": 12.0,
+     "completed": 50.5,
+     "offset": 0.5413187307750678,
+     "steering_change": 0.35811452360953877
+    }
+   },
+   "mean of seeds": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.06098620754274057,
+     "steering_change": 0.2545604166666667
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.05180645467148547,
+     "steering_change": 0.26118589743589743
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.055955656609002695,
+     "steering_change": 0.27703958333333334
+    },
+    "15.0": {
+     "distance": 395.96250000000003,
+     "worst": 151.5,
+     "completed": 98.5,
+     "offset": 0.17137974976574188,
+     "steering_change": 0.3681509687652893
+    },
+    "20.0": {
+     "distance": 199.10333333333332,
+     "worst": 12.666666666666666,
+     "completed": 23.666666666666668,
+     "offset": 0.623339519547522,
+     "steering_change": 0.36532507457812996
+    }
+   }
+  },
+  "capacitor arms": {
+   "seed 0": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.1335857244969712,
+     "steering_change": 0.333909375
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.1332122624430855,
+     "steering_change": 0.35897748592870543
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.16175112472665606,
+     "steering_change": 0.385615625
+    },
+    "15.0": {
+     "distance": 100.9125,
+     "worst": 13.5,
+     "completed": 1.5,
+     "offset": 0.6905426230448507,
+     "steering_change": 0.30340022296544034
+    },
+    "20.0": {
+     "distance": 37.14,
+     "worst": 12.0,
+     "completed": 0.0,
+     "offset": 0.8601324429847405,
+     "steering_change": 0.3056004308023694
+    }
+   },
+   "seed 1": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.10235414785371094,
+     "steering_change": 0.33080625
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.11731974709538771,
+     "steering_change": 0.3431425891181989
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.13378174280511815,
+     "steering_change": 0.3562375
+    },
+    "15.0": {
+     "distance": 337.8525,
+     "worst": 15.0,
+     "completed": 79.5,
+     "offset": 0.2670969500919904,
+     "steering_change": 0.3636479676782028
+    },
+    "20.0": {
+     "distance": 59.73,
+     "worst": 14.0,
+     "completed": 0.0,
+     "offset": 0.8081958093492213,
+     "steering_change": 0.3650175791059769
+    }
+   },
+   "seed 2": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.0840736652054399,
+     "steering_change": 0.5022765625
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.10896470382745749,
+     "steering_change": 0.4953470919324578
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.13839389627816837,
+     "steering_change": 0.48514375
+    },
+    "15.0": {
+     "distance": 259.4475,
+     "worst": 13.5,
+     "completed": 54.50000000000001,
+     "offset": 0.3307655642373572,
+     "steering_change": 0.4333318879542104
+    },
+    "20.0": {
+     "distance": 53.54,
+     "worst": 12.0,
+     "completed": 0.0,
+     "offset": 0.8081954707853275,
+     "steering_change": 0.3790156892043332
+    }
+   },
+   "mean of seeds": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.10667117918537401,
+     "steering_change": 0.3889973958333333
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.11983223778864356,
+     "steering_change": 0.3991557223264541
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.14464225460331417,
+     "steering_change": 0.40899895833333333
+    },
+    "15.0": {
+     "distance": 232.73749999999998,
+     "worst": 14.0,
+     "completed": 45.166666666666664,
+     "offset": 0.42946837912473274,
+     "steering_change": 0.3667933595326178
+    },
+    "20.0": {
+     "distance": 50.13666666666666,
+     "worst": 12.666666666666666,
+     "completed": 0.0,
+     "offset": 0.8255079077064297,
+     "steering_change": 0.3498778997042265
+    }
+   }
+  },
+  "liquid": {
+   "seed 0": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.08869981128101635,
+     "steering_change": 0.5028953125
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.10428550483533632,
+     "steering_change": 0.5003259849906191
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.13975941555681543,
+     "steering_change": 0.5015375
+    },
+    "15.0": {
+     "distance": 393.1575,
+     "worst": 19.5,
+     "completed": 98.0,
+     "offset": 0.2947713405686316,
+     "steering_change": 0.4900326205146792
+    },
+    "20.0": {
+     "distance": 244.75,
+     "worst": 20.0,
+     "completed": 33.5,
+     "offset": 0.6941126271858004,
+     "steering_change": 0.4567007150153218
+    }
+   },
+   "seed 1": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.04948399487507864,
+     "steering_change": 0.5207953125
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.058595336919214536,
+     "steering_change": 0.5293785178236398
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.07589918634820063,
+     "steering_change": 0.53301875
+    },
+    "15.0": {
+     "distance": 396.3075,
+     "worst": 84.0,
+     "completed": 98.0,
+     "offset": 0.254392665584717,
+     "steering_change": 0.45799190022898884
+    },
+    "20.0": {
+     "distance": 126.48,
+     "worst": 20.0,
+     "completed": 1.0,
+     "offset": 0.785788695103276,
+     "steering_change": 0.36474146110056926
+    }
+   },
+   "seed 2": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.12763717346928188,
+     "steering_change": 0.6211421875
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.14413209359358373,
+     "steering_change": 0.6189305816135084
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.17116978807506547,
+     "steering_change": 0.60755625
+    },
+    "15.0": {
+     "distance": 302.88,
+     "worst": 18.0,
+     "completed": 58.5,
+     "offset": 0.4664688746626118,
+     "steering_change": 0.4941375297147385
+    },
+    "20.0": {
+     "distance": 57.37,
+     "worst": 14.0,
+     "completed": 0.0,
+     "offset": 0.8975011672516868,
+     "steering_change": 0.4122363604671431
+    }
+   },
+   "mean of seeds": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.08860699320845895,
+     "steering_change": 0.5482776041666667
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.10233764511604486,
+     "steering_change": 0.5495450281425891
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.12894279666002717,
+     "steering_change": 0.5473708333333334
+    },
+    "15.0": {
+     "distance": 364.115,
+     "worst": 40.5,
+     "completed": 84.83333333333333,
+     "offset": 0.33854429360532007,
+     "steering_change": 0.4807206834861355
+    },
+    "20.0": {
+     "distance": 142.86666666666667,
+     "worst": 18.0,
+     "completed": 11.5,
+     "offset": 0.7924674965135877,
+     "steering_change": 0.4112261788610114
+    }
+   }
+  },
+  "liquid arms": {
+   "seed 0": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.09977137885237641,
+     "steering_change": 0.7516921875
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.09467254747047046,
+     "steering_change": 0.7221693245778612
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.103172444088984,
+     "steering_change": 0.686971875
+    },
+    "15.0": {
+     "distance": 84.7275,
+     "worst": 16.5,
+     "completed": 0.5,
+     "offset": 0.6849901674204474,
+     "steering_change": 0.39262636098079134
+    },
+    "20.0": {
+     "distance": 31.26,
+     "worst": 14.0,
+     "completed": 0.0,
+     "offset": 0.9446593246228236,
+     "steering_change": 0.39571337172104926
+    }
+   },
+   "seed 1": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.08512917585794903,
+     "steering_change": 0.632084375
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.11167024724668202,
+     "steering_change": 0.614000938086304
+    },
+    "10.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.14981053465854982,
+     "steering_change": 0.590865625
+    },
+    "15.0": {
+     "distance": 342.3675,
+     "worst": 13.5,
+     "completed": 76.0,
+     "offset": 0.4452350534047026,
+     "steering_change": 0.49217945628600845
+    },
+    "20.0": {
+     "distance": 33.91,
+     "worst": 12.0,
+     "completed": 0.0,
+     "offset": 1.1147745772100763,
+     "steering_change": 0.3470215275729873
+    }
+   },
+   "seed 2": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.13761214146802517,
+     "steering_change": 0.47215
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.13518121491329407,
+     "steering_change": 0.4609873358348968
+    },
+    "10.0": {
+     "distance": 398.075,
+     "worst": 15.0,
+     "completed": 99.5,
+     "offset": 0.16459020795313342,
+     "steering_change": 0.4422219431011744
+    },
+    "15.0": {
+     "distance": 108.2175,
+     "worst": 12.0,
+     "completed": 4.0,
+     "offset": 0.7248746392039753,
+     "steering_change": 0.33957654723127034
+    },
+    "20.0": {
+     "distance": 35.93,
+     "worst": 10.0,
+     "completed": 0.0,
+     "offset": 0.9955812159531232,
+     "steering_change": 0.364389089897022
+    }
+   },
+   "mean of seeds": {
+    "5.0": {
+     "distance": 400.0,
+     "worst": 400.0,
+     "completed": 100.0,
+     "offset": 0.1075042320594502,
+     "steering_change": 0.6186421875
+    },
+    "7.5": {
+     "distance": 399.75,
+     "worst": 399.75,
+     "completed": 100.0,
+     "offset": 0.11384133654348218,
+     "steering_change": 0.5990525328330206
+    },
+    "10.0": {
+     "distance": 399.35833333333335,
+     "worst": 271.6666666666667,
+     "completed": 99.83333333333333,
+     "offset": 0.13919106223355573,
+     "steering_change": 0.5733531477003915
+    },
+    "15.0": {
+     "distance": 178.4375,
+     "worst": 14.0,
+     "completed": 26.833333333333332,
+     "offset": 0.6183666200097084,
+     "steering_change": 0.4081274548326901
+    },
+    "20.0": {
+     "distance": 33.699999999999996,
+     "worst": 12.0,
+     "completed": 0.0,
+     "offset": 1.018338372595341,
+     "steering_change": 0.3690413297303528
+    }
+   }
+  }
+ },
+ "history": {
+  "no leak, seed 0": [
+   [
+    0.6988813723888627,
+    400.0
+   ],
+   [
+    0.6770300600502052,
+    400.0
+   ],
+   [
+    0.6813366361781925,
+    383.625
+   ],
+   [
+    0.6907402733047635,
+    400.0
+   ],
+   [
+    0.7033040774142364,
+    400.0
+   ],
+   [
+    0.7940225307044,
+    374.125
+   ],
+   [
+    0.705985707713386,
+    400.0
+   ],
+   [
+    0.6894163468328663,
+    400.0
+   ],
+   [
+    0.7841555203489614,
+    363.125
+   ],
+   [
+    0.8185210806179575,
+    381.125
+   ],
+   [
+    0.8835476916316546,
+    400.0
+   ],
+   [
+    0.9112773892767126,
+    400.0
+   ],
+   [
+    0.8940431440775365,
+    400.0
+   ],
+   [
+    0.9104290904018698,
+    391.125
+   ],
+   [
+    0.9001625028313504,
+    400.0
+   ],
+   [
+    0.94923309444671,
+    400.0
+   ],
+   [
+    0.9624587625972487,
+    400.0
+   ],
+   [
+    0.9601015921729976,
+    400.0
+   ],
+   [
+    0.9594634955852182,
+    400.0
+   ],
+   [
+    0.9620876153017455,
+    400.0
+   ],
+   [
+    0.9615364890704338,
+    400.0
+   ],
+   [
+    0.9703303028247422,
+    400.0
+   ],
+   [
+    0.9721097578738644,
+    400.0
+   ],
+   [
+    0.9663804923965564,
+    400.0
+   ],
+   [
+    0.9695539099816677,
+    400.0
+   ],
+   [
+    0.9705031613106432,
+    400.0
+   ],
+   [
+    0.9702995886455157,
+    400.0
+   ],
+   [
+    0.9662920276236616,
+    400.0
+   ],
+   [
+    0.9711961213518601,
+    400.0
+   ],
+   [
+    0.9697568813396552,
+    400.0
+   ],
+   [
+    0.9698889153916511,
+    400.0
+   ],
+   [
+    0.9671165740136272,
+    400.0
+   ],
+   [
+    0.9707896443854576,
+    400.0
+   ],
+   [
+    0.973141167481519,
+    400.0
+   ],
+   [
+    0.9761455873072536,
+    400.0
+   ],
+   [
+    0.9757084764646501,
+    400.0
+   ],
+   [
+    0.9751376880433693,
+    400.0
+   ],
+   [
+    0.9751326072437698,
+    400.0
+   ],
+   [
+    0.9732420299388943,
+    400.0
+   ],
+   [
+    0.9705270346860133,
+    400.0
+   ],
+   [
+    0.9752979654916902,
+    400.0
+   ],
+   [
+    0.9705868199197184,
+    400.0
+   ],
+   [
+    0.9730366798127608,
+    400.0
+   ],
+   [
+    0.9731614117410993,
+    400.0
+   ],
+   [
+    0.9746654648636214,
+    400.0
+   ],
+   [
+    0.977235563676474,
+    400.0
+   ],
+   [
+    0.9720920664915284,
+    400.0
+   ],
+   [
+    0.971025202409271,
+    400.0
+   ],
+   [
+    0.9742502048367316,
+    400.0
+   ],
+   [
+    0.9756509947777172,
+    400.0
+   ],
+   [
+    0.9725970340260162,
+    400.0
+   ],
+   [
+    0.9702740904573625,
+    400.0
+   ],
+   [
+    0.9806635756638126,
+    400.0
+   ],
+   [
+    0.976631326208238,
+    400.0
+   ],
+   [
+    0.9742770914537567,
+    400.0
+   ],
+   [
+    0.9763418728164204,
+    400.0
+   ],
+   [
+    0.9773908801451046,
+    400.0
+   ],
+   [
+    0.9729015513408841,
+    400.0
+   ],
+   [
+    0.9772217231618825,
+    400.0
+   ],
+   [
+    0.9741832582276743,
+    400.0
+   ],
+   [
+    0.9762832122434184,
+    400.0
+   ],
+   [
+    0.9765859924060905,
+    400.0
+   ],
+   [
+    0.9783157008313361,
+    400.0
+   ],
+   [
+    0.979795520916232,
+    400.0
+   ],
+   [
+    0.9786069390518315,
+    400.0
+   ],
+   [
+    0.970615297723661,
+    400.0
+   ],
+   [
+    0.9788402755786305,
+    400.0
+   ],
+   [
+    0.9740256436615019,
+    400.0
+   ],
+   [
+    0.9731265015402076,
+    400.0
+   ],
+   [
+    0.9804286602341606,
+    400.0
+   ],
+   [
+    0.9767358284303732,
+    400.0
+   ],
+   [
+    0.976207542652445,
+    400.0
+   ],
+   [
+    0.9796345327985552,
+    400.0
+   ],
+   [
+    0.9751588086001755,
+    400.0
+   ],
+   [
+    0.9764597243070015,
+    400.0
+   ],
+   [
+    0.9787519421898857,
+    400.0
+   ],
+   [
+    0.976823948585224,
+    400.0
+   ],
+   [
+    0.9772733656744438,
+    400.0
+   ],
+   [
+    0.9769646615796884,
+    400.0
+   ],
+   [
+    0.9797081552221948,
+    400.0
+   ],
+   [
+    0.9795177797088006,
+    400.0
+   ],
+   [
+    0.9758823043709353,
+    400.0
+   ],
+   [
+    0.9806667226059932,
+    400.0
+   ],
+   [
+    0.9755684195606151,
+    400.0
+   ],
+   [
+    0.9763689736237093,
+    400.0
+   ],
+   [
+    0.9784402247471513,
+    400.0
+   ],
+   [
+    0.9738411234038392,
+    400.0
+   ],
+   [
+    0.9748065120553008,
+    400.0
+   ],
+   [
+    0.9786578934576837,
+    400.0
+   ],
+   [
+    0.9746525987818561,
+    400.0
+   ],
+   [
+    0.9774017622439408,
+    400.0
+   ],
+   [
+    0.9759594261342284,
+    400.0
+   ],
+   [
+    0.9767969863964717,
+    400.0
+   ],
+   [
+    0.9765236810113451,
+    400.0
+   ],
+   [
+    0.9773728149072602,
+    400.0
+   ],
+   [
+    0.9788473039927231,
+    400.0
+   ],
+   [
+    0.9752072474191293,
+    400.0
+   ],
+   [
+    0.9763506958791436,
+    400.0
+   ],
+   [
+    0.9809590693519834,
+    400.0
+   ],
+   [
+    0.9776402411180046,
+    400.0
+   ]
+  ],
+  "no leak, seed 1": [
+   [
+    0.09993253879681513,
+    258.875
+   ],
+   [
+    0.8610798824288511,
+    400.0
+   ],
+   [
+    0.5488315108769202,
+    257.375
+   ],
+   [
+    0.7560346002363011,
+    351.75
+   ],
+   [
+    0.8572753517816115,
+    400.0
+   ],
+   [
+    0.8393899375754063,
+    400.0
+   ],
+   [
+    0.8507611046709701,
+    400.0
+   ],
+   [
+    0.9274802385249714,
+    400.0
+   ],
+   [
+    0.9255348639159852,
+    400.0
+   ],
+   [
+    0.9662754287937554,
+    400.0
+   ],
+   [
+    0.9621621143545027,
+    400.0
+   ],
+   [
+    0.965146542719636,
+    400.0
+   ],
+   [
+    0.9670978261176961,
+    400.0
+   ],
+   [
+    0.9711536825907983,
+    400.0
+   ],
+   [
+    0.9750178886242467,
+    400.0
+   ],
+   [
+    0.9786176622602463,
+    400.0
+   ],
+   [
+    0.9711176738675047,
+    400.0
+   ],
+   [
+    0.9679486499988817,
+    400.0
+   ],
+   [
+    0.9699702838140764,
+    400.0
+   ],
+   [
+    0.9693502230210126,
+    400.0
+   ],
+   [
+    0.9802487804041246,
+    400.0
+   ],
+   [
+    0.9722303396190176,
+    400.0
+   ],
+   [
+    0.9712095846563542,
+    400.0
+   ],
+   [
+    0.9709520876421902,
+    400.0
+   ],
+   [
+    0.9746296218563049,
+    400.0
+   ],
+   [
+    0.9758328456952334,
+    400.0
+   ],
+   [
+    0.973283443376971,
+    400.0
+   ],
+   [
+    0.9810179308834214,
+    400.0
+   ],
+   [
+    0.9780089237838812,
+    400.0
+   ],
+   [
+    0.9804701893103706,
+    400.0
+   ],
+   [
+    0.9799741293967478,
+    400.0
+   ],
+   [
+    0.977854595354912,
+    400.0
+   ],
+   [
+    0.9811104136191372,
+    400.0
+   ],
+   [
+    0.9799806178378856,
+    400.0
+   ],
+   [
+    0.9758487457878746,
+    400.0
+   ],
+   [
+    0.9807877385939952,
+    400.0
+   ],
+   [
+    0.9805744515975888,
+    400.0
+   ],
+   [
+    0.9773547578522644,
+    400.0
+   ],
+   [
+    0.9814845762486206,
+    400.0
+   ],
+   [
+    0.9721251693585776,
+    400.0
+   ],
+   [
+    0.978148348679673,
+    400.0
+   ],
+   [
+    0.981465557516795,
+    400.0
+   ],
+   [
+    0.979391855179891,
+    400.0
+   ],
+   [
+    0.9799805649772853,
+    400.0
+   ],
+   [
+    0.9777374252323551,
+    400.0
+   ],
+   [
+    0.9791827789395455,
+    400.0
+   ],
+   [
+    0.9780617469097428,
+    400.0
+   ],
+   [
+    0.9739640848352351,
+    400.0
+   ],
+   [
+    0.9737228884698078,
+    400.0
+   ],
+   [
+    0.9784216966261458,
+    400.0
+   ],
+   [
+    0.9813143023943696,
+    400.0
+   ],
+   [
+    0.9780115969103784,
+    400.0
+   ],
+   [
+    0.9783072089207728,
+    400.0
+   ],
+   [
+    0.9774645899977839,
+    400.0
+   ],
+   [
+    0.9816619168939248,
+    400.0
+   ],
+   [
+    0.9757964466398577,
+    400.0
+   ],
+   [
+    0.9774388479792282,
+    400.0
+   ],
+   [
+    0.9761094746671947,
+    400.0
+   ],
+   [
+    0.976495551676711,
+    400.0
+   ],
+   [
+    0.9761714438657377,
+    400.0
+   ],
+   [
+    0.9827293899456672,
+    400.0
+   ],
+   [
+    0.983885773259179,
+    400.0
+   ],
+   [
+    0.9803632535885644,
+    400.0
+   ],
+   [
+    0.9826570553421287,
+    400.0
+   ],
+   [
+    0.9799665795136302,
+    400.0
+   ],
+   [
+    0.9822623566779606,
+    400.0
+   ],
+   [
+    0.9850181085408201,
+    400.0
+   ],
+   [
+    0.9832334089867263,
+    400.0
+   ],
+   [
+    0.9836065114049924,
+    400.0
+   ],
+   [
+    0.9845713362751161,
+    400.0
+   ],
+   [
+    0.9825676296742063,
+    400.0
+   ],
+   [
+    0.9835715021728407,
+    400.0
+   ],
+   [
+    0.9836422357553508,
+    400.0
+   ],
+   [
+    0.9877926497975662,
+    400.0
+   ],
+   [
+    0.9858084111612666,
+    400.0
+   ],
+   [
+    0.984088911563269,
+    400.0
+   ],
+   [
+    0.9868235946437138,
+    400.0
+   ],
+   [
+    0.9844646677706289,
+    400.0
+   ],
+   [
+    0.9861204041325808,
+    400.0
+   ],
+   [
+    0.9848147339129939,
+    400.0
+   ],
+   [
+    0.9876638286033815,
+    400.0
+   ],
+   [
+    0.9864640931963133,
+    400.0
+   ],
+   [
+    0.9854691640845161,
+    400.0
+   ],
+   [
+    0.9861120361469289,
+    400.0
+   ],
+   [
+    0.9864727628502987,
+    400.0
+   ],
+   [
+    0.9853027192370414,
+    400.0
+   ],
+   [
+    0.9856276884719399,
+    400.0
+   ],
+   [
+    0.9854833527548873,
+    400.0
+   ],
+   [
+    0.9852027626384618,
+    400.0
+   ],
+   [
+    0.9871793812907501,
+    400.0
+   ],
+   [
+    0.9867671876691527,
+    400.0
+   ],
+   [
+    0.9864395004549982,
+    400.0
+   ],
+   [
+    0.9870749515493725,
+    400.0
+   ],
+   [
+    0.9856781863848488,
+    400.0
+   ],
+   [
+    0.9869428901982451,
+    400.0
+   ],
+   [
+    0.985470227607416,
+    400.0
+   ],
+   [
+    0.9856584645745308,
+    400.0
+   ],
+   [
+    0.9863189428818712,
+    400.0
+   ],
+   [
+    0.984536990172989,
+    400.0
+   ],
+   [
+    0.9868208153143698,
+    400.0
+   ]
+  ],
+  "no leak, seed 2": [
+   [
+    0.6548544543321789,
+    400.0
+   ],
+   [
+    0.8264309822383897,
+    400.0
+   ],
+   [
+    0.8836708866072445,
+    400.0
+   ],
+   [
+    0.8907638831103327,
+    400.0
+   ],
+   [
+    0.959099158697603,
+    400.0
+   ],
+   [
+    0.9436413363440775,
+    400.0
+   ],
+   [
+    0.9411569248982582,
+    400.0
+   ],
+   [
+    0.9449708614872386,
+    400.0
+   ],
+   [
+    0.9489431621058589,
+    400.0
+   ],
+   [
+    0.9693695352463638,
+    400.0
+   ],
+   [
+    0.9640389250829036,
+    400.0
+   ],
+   [
+    0.9543938240497063,
+    400.0
+   ],
+   [
+    0.9650294767005062,
+    400.0
+   ],
+   [
+    0.9636220234559019,
+    400.0
+   ],
+   [
+    0.9633925332200431,
+    400.0
+   ],
+   [
+    0.9667124941541553,
+    400.0
+   ],
+   [
+    0.9633159866706305,
+    400.0
+   ],
+   [
+    0.9602680874835383,
+    400.0
+   ],
+   [
+    0.9638399618171354,
+    400.0
+   ],
+   [
+    0.9614246876964901,
+    400.0
+   ],
+   [
+    0.9678064258975971,
+    400.0
+   ],
+   [
+    0.9658493192443075,
+    400.0
+   ],
+   [
+    0.9667439457993408,
+    400.0
+   ],
+   [
+    0.9728084929440911,
+    400.0
+   ],
+   [
+    0.9674106274676606,
+    400.0
+   ],
+   [
+    0.9683877387912193,
+    400.0
+   ],
+   [
+    0.9663812023875258,
+    400.0
+   ],
+   [
+    0.9701074758608624,
+    400.0
+   ],
+   [
+    0.9655486066891557,
+    400.0
+   ],
+   [
+    0.9679097316914863,
+    400.0
+   ],
+   [
+    0.9632037413329351,
+    400.0
+   ],
+   [
+    0.9705053004507139,
+    400.0
+   ],
+   [
+    0.9635338032400496,
+    400.0
+   ],
+   [
+    0.9743905985805057,
+    400.0
+   ],
+   [
+    0.970859245125228,
+    400.0
+   ],
+   [
+    0.9689908726526987,
+    400.0
+   ],
+   [
+    0.9696028083194008,
+    400.0
+   ],
+   [
+    0.9671336535251137,
+    400.0
+   ],
+   [
+    0.9669850025152242,
+    400.0
+   ],
+   [
+    0.9668306623246298,
+    400.0
+   ],
+   [
+    0.9707443663255085,
+    400.0
+   ],
+   [
+    0.971871077573407,
+    400.0
+   ],
+   [
+    0.972197234217239,
+    400.0
+   ],
+   [
+    0.9738516607232626,
+    400.0
+   ],
+   [
+    0.9736361766981133,
+    400.0
+   ],
+   [
+    0.9673672179487067,
+    400.0
+   ],
+   [
+    0.9697015416100646,
+    400.0
+   ],
+   [
+    0.9705395900321733,
+    400.0
+   ],
+   [
+    0.9696141511957456,
+    400.0
+   ],
+   [
+    0.9701093716162166,
+    400.0
+   ],
+   [
+    0.9703464934638434,
+    400.0
+   ],
+   [
+    0.969387820363863,
+    400.0
+   ],
+   [
+    0.9669777277826057,
+    400.0
+   ],
+   [
+    0.9688684561433308,
+    400.0
+   ],
+   [
+    0.9709576895443663,
+    400.0
+   ],
+   [
+    0.9707222835641395,
+    400.0
+   ],
+   [
+    0.9706528303266669,
+    400.0
+   ],
+   [
+    0.9672671208886174,
+    400.0
+   ],
+   [
+    0.9719913432847943,
+    400.0
+   ],
+   [
+    0.9705728058577912,
+    400.0
+   ],
+   [
+    0.9684515697006171,
+    400.0
+   ],
+   [
+    0.9711128985811627,
+    400.0
+   ],
+   [
+    0.9688721038327617,
+    400.0
+   ],
+   [
+    0.9707756947728232,
+    400.0
+   ],
+   [
+    0.9714265901376673,
+    400.0
+   ],
+   [
+    0.9705669433563235,
+    400.0
+   ],
+   [
+    0.9725966985056165,
+    400.0
+   ],
+   [
+    0.9711937082898746,
+    400.0
+   ],
+   [
+    0.9730619789328805,
+    400.0
+   ],
+   [
+    0.9726870998922457,
+    400.0
+   ],
+   [
+    0.974586052859301,
+    400.0
+   ],
+   [
+    0.9768594243900577,
+    400.0
+   ],
+   [
+    0.9816921649702044,
+    400.0
+   ],
+   [
+    0.9791608370830884,
+    400.0
+   ],
+   [
+    0.9803346399181723,
+    400.0
+   ],
+   [
+    0.9809350016305146,
+    400.0
+   ],
+   [
+    0.9783241538090092,
+    400.0
+   ],
+   [
+    0.9770563361479262,
+    400.0
+   ],
+   [
+    0.9813357460783453,
+    400.0
+   ],
+   [
+    0.9780296255203292,
+    400.0
+   ],
+   [
+    0.9839374329342789,
+    400.0
+   ],
+   [
+    0.9853973496726184,
+    400.0
+   ],
+   [
+    0.9838185914648315,
+    400.0
+   ],
+   [
+    0.9833666710207933,
+    400.0
+   ],
+   [
+    0.9855420466966106,
+    400.0
+   ],
+   [
+    0.9859784475972562,
+    400.0
+   ],
+   [
+    0.9828081912797721,
+    400.0
+   ],
+   [
+    0.984073656751862,
+    400.0
+   ],
+   [
+    0.9841125975461336,
+    400.0
+   ],
+   [
+    0.9848600905804946,
+    400.0
+   ],
+   [
+    0.9846631524402764,
+    400.0
+   ],
+   [
+    0.9851563163510962,
+    400.0
+   ],
+   [
+    0.9844767487363907,
+    400.0
+   ],
+   [
+    0.9860069513393165,
+    400.0
+   ],
+   [
+    0.9859883726117511,
+    400.0
+   ],
+   [
+    0.9834233377732156,
+    400.0
+   ],
+   [
+    0.9835474759154269,
+    400.0
+   ],
+   [
+    0.9851545140626652,
+    400.0
+   ],
+   [
+    0.9859836233295137,
+    400.0
+   ],
+   [
+    0.9819365939443102,
+    400.0
+   ]
+  ],
+  "capacitor, seed 0": [
+   [
+    0.3003650955173425,
+    171.125
+   ],
+   [
+    0.5357949362113389,
+    288.875
+   ],
+   [
+    0.39372962722605964,
+    363.625
+   ],
+   [
+    0.4680910355611744,
+    248.25
+   ],
+   [
+    0.5347609445585971,
+    284.0
+   ],
+   [
+    0.727904548732489,
+    353.0
+   ],
+   [
+    0.5826204519365777,
+    327.25
+   ],
+   [
+    0.5958702429548604,
+    400.0
+   ],
+   [
+    0.6932410457351275,
+    389.875
+   ],
+   [
+    0.7934416411505728,
+    400.0
+   ],
+   [
+    0.8938846493857168,
+    400.0
+   ],
+   [
+    0.9071363294821532,
+    400.0
+   ],
+   [
+    0.8637113145984461,
+    400.0
+   ],
+   [
+    0.9057663915482934,
+    400.0
+   ],
+   [
+    0.9305885535673621,
+    400.0
+   ],
+   [
+    0.9345572376462848,
+    400.0
+   ],
+   [
+    0.9317014536424731,
+    400.0
+   ],
+   [
+    0.9374346069383753,
+    400.0
+   ],
+   [
+    0.9354908509323547,
+    400.0
+   ],
+   [
+    0.9415075547093571,
+    400.0
+   ],
+   [
+    0.9404598374838531,
+    400.0
+   ],
+   [
+    0.936363767800301,
+    400.0
+   ],
+   [
+    0.9444652764721527,
+    400.0
+   ],
+   [
+    0.9420924867235284,
+    400.0
+   ],
+   [
+    0.950838626929983,
+    400.0
+   ],
+   [
+    0.9509338188359492,
+    400.0
+   ],
+   [
+    0.9525503075458991,
+    400.0
+   ],
+   [
+    0.9448360017518569,
+    400.0
+   ],
+   [
+    0.9567112832688441,
+    400.0
+   ],
+   [
+    0.9542473074184636,
+    400.0
+   ],
+   [
+    0.9558753482090313,
+    400.0
+   ],
+   [
+    0.9585445846221994,
+    400.0
+   ],
+   [
+    0.9591402943653423,
+    400.0
+   ],
+   [
+    0.957536194801321,
+    400.0
+   ],
+   [
+    0.9552748312609565,
+    400.0
+   ],
+   [
+    0.9612771782017705,
+    400.0
+   ],
+   [
+    0.957735149643594,
+    400.0
+   ],
+   [
+    0.9592222450036145,
+    400.0
+   ],
+   [
+    0.9585703216493644,
+    400.0
+   ],
+   [
+    0.9570887535424037,
+    400.0
+   ],
+   [
+    0.9583069011332777,
+    400.0
+   ],
+   [
+    0.9606622660753854,
+    400.0
+   ],
+   [
+    0.9569044074813763,
+    400.0
+   ],
+   [
+    0.9579987124604201,
+    400.0
+   ],
+   [
+    0.9655862398654577,
+    400.0
+   ],
+   [
+    0.9691535739061584,
+    400.0
+   ],
+   [
+    0.9608379615112915,
+    400.0
+   ],
+   [
+    0.962174348504276,
+    400.0
+   ],
+   [
+    0.9677294606753287,
+    400.0
+   ],
+   [
+    0.9670428700712991,
+    400.0
+   ],
+   [
+    0.9673589704888719,
+    400.0
+   ],
+   [
+    0.9589139448565928,
+    400.0
+   ],
+   [
+    0.9759468618749217,
+    400.0
+   ],
+   [
+    0.9734204095898942,
+    400.0
+   ],
+   [
+    0.9736432987063997,
+    400.0
+   ],
+   [
+    0.9687283668052896,
+    400.0
+   ],
+   [
+    0.9680230494874565,
+    400.0
+   ],
+   [
+    0.9727770706717825,
+    400.0
+   ],
+   [
+    0.9795861214034027,
+    400.0
+   ],
+   [
+    0.9701834127963573,
+    400.0
+   ],
+   [
+    0.9776002260320967,
+    400.0
+   ],
+   [
+    0.9786839827396673,
+    400.0
+   ],
+   [
+    0.9793638634073142,
+    400.0
+   ],
+   [
+    0.9803700295118728,
+    400.0
+   ],
+   [
+    0.9799047664915653,
+    400.0
+   ],
+   [
+    0.973682143265962,
+    400.0
+   ],
+   [
+    0.9811141968214208,
+    400.0
+   ],
+   [
+    0.9775014744638838,
+    400.0
+   ],
+   [
+    0.9787715141248668,
+    400.0
+   ],
+   [
+    0.9821493750415403,
+    400.0
+   ],
+   [
+    0.9784335663177101,
+    400.0
+   ],
+   [
+    0.9803825152369519,
+    400.0
+   ],
+   [
+    0.9810917129301191,
+    400.0
+   ],
+   [
+    0.980105959468273,
+    400.0
+   ],
+   [
+    0.9803750928978883,
+    400.0
+   ],
+   [
+    0.9829317371000738,
+    400.0
+   ],
+   [
+    0.9811569916751595,
+    400.0
+   ],
+   [
+    0.9809671553642755,
+    400.0
+   ],
+   [
+    0.9816580391710358,
+    400.0
+   ],
+   [
+    0.982268156861677,
+    400.0
+   ],
+   [
+    0.9832831958195185,
+    400.0
+   ],
+   [
+    0.979880411914904,
+    400.0
+   ],
+   [
+    0.983335388790232,
+    400.0
+   ],
+   [
+    0.9799204772180019,
+    400.0
+   ],
+   [
+    0.9814428942235597,
+    400.0
+   ],
+   [
+    0.9803273791666317,
+    400.0
+   ],
+   [
+    0.9786338313325049,
+    400.0
+   ],
+   [
+    0.9790303606577236,
+    400.0
+   ],
+   [
+    0.984183877402335,
+    400.0
+   ],
+   [
+    0.9793095174764497,
+    400.0
+   ],
+   [
+    0.9814572662607915,
+    400.0
+   ],
+   [
+    0.9815866049396909,
+    400.0
+   ],
+   [
+    0.9811375895556779,
+    400.0
+   ],
+   [
+    0.9810396151371802,
+    400.0
+   ],
+   [
+    0.9805797579959799,
+    400.0
+   ],
+   [
+    0.9813374393073282,
+    400.0
+   ],
+   [
+    0.9789627802392932,
+    400.0
+   ],
+   [
+    0.9801875497056608,
+    400.0
+   ],
+   [
+    0.9823585711942183,
+    400.0
+   ],
+   [
+    0.9807266230534201,
+    400.0
+   ]
+  ],
+  "capacitor, seed 1": [
+   [
+    0.09064916611120585,
+    193.875
+   ],
+   [
+    0.3127889944948656,
+    220.625
+   ],
+   [
+    0.4194654036998874,
+    236.0
+   ],
+   [
+    0.3965426473727884,
+    230.375
+   ],
+   [
+    0.6357863475407188,
+    400.0
+   ],
+   [
+    0.6021304155813688,
+    334.25
+   ],
+   [
+    0.7694143169461111,
+    400.0
+   ],
+   [
+    0.8432772346373659,
+    400.0
+   ],
+   [
+    0.7945195771359761,
+    400.0
+   ],
+   [
+    0.8286508985752952,
+    400.0
+   ],
+   [
+    0.8305736511595699,
+    400.0
+   ],
+   [
+    0.8311766160620847,
+    400.0
+   ],
+   [
+    0.9043289954257397,
+    400.0
+   ],
+   [
+    0.9137485542844667,
+    400.0
+   ],
+   [
+    0.9241407662279386,
+    400.0
+   ],
+   [
+    0.9425970022182846,
+    400.0
+   ],
+   [
+    0.9260352891237927,
+    400.0
+   ],
+   [
+    0.9403018718444218,
+    400.0
+   ],
+   [
+    0.9509731627005966,
+    400.0
+   ],
+   [
+    0.9469062605042224,
+    400.0
+   ],
+   [
+    0.9505394046207184,
+    400.0
+   ],
+   [
+    0.9363609494076343,
+    400.0
+   ],
+   [
+    0.953604363488499,
+    400.0
+   ],
+   [
+    0.9504690022476677,
+    400.0
+   ],
+   [
+    0.9512602137413916,
+    400.0
+   ],
+   [
+    0.9544126454312917,
+    400.0
+   ],
+   [
+    0.9513270285542981,
+    400.0
+   ],
+   [
+    0.9512332489496876,
+    400.0
+   ],
+   [
+    0.9560105135446242,
+    400.0
+   ],
+   [
+    0.9535127319278629,
+    400.0
+   ],
+   [
+    0.9521562302316571,
+    400.0
+   ],
+   [
+    0.9481405144045714,
+    400.0
+   ],
+   [
+    0.9607189216283291,
+    400.0
+   ],
+   [
+    0.9600484960759821,
+    400.0
+   ],
+   [
+    0.9561238480197949,
+    400.0
+   ],
+   [
+    0.9524493935757468,
+    400.0
+   ],
+   [
+    0.9570264982375903,
+    400.0
+   ],
+   [
+    0.9535501988669144,
+    400.0
+   ],
+   [
+    0.9540184484953975,
+    400.0
+   ],
+   [
+    0.9501602699207191,
+    400.0
+   ],
+   [
+    0.9563209547990488,
+    400.0
+   ],
+   [
+    0.9598287160081475,
+    400.0
+   ],
+   [
+    0.9572881198372459,
+    400.0
+   ],
+   [
+    0.9605506406634334,
+    400.0
+   ],
+   [
+    0.9596370736500492,
+    400.0
+   ],
+   [
+    0.9617613534950129,
+    400.0
+   ],
+   [
+    0.9600765744289993,
+    400.0
+   ],
+   [
+    0.9591684299878256,
+    400.0
+   ],
+   [
+    0.9605278254304741,
+    400.0
+   ],
+   [
+    0.9637624324850137,
+    400.0
+   ],
+   [
+    0.9662335138676752,
+    400.0
+   ],
+   [
+    0.9649537365404014,
+    400.0
+   ],
+   [
+    0.9643559912941607,
+    400.0
+   ],
+   [
+    0.967145146858351,
+    400.0
+   ],
+   [
+    0.9711765898305889,
+    400.0
+   ],
+   [
+    0.9678837917993767,
+    400.0
+   ],
+   [
+    0.9657710376485054,
+    400.0
+   ],
+   [
+    0.9641907671639639,
+    400.0
+   ],
+   [
+    0.9677929799676168,
+    400.0
+   ],
+   [
+    0.9636694870356408,
+    400.0
+   ],
+   [
+    0.9678717619329847,
+    400.0
+   ],
+   [
+    0.9698939070792213,
+    400.0
+   ],
+   [
+    0.9648437739740953,
+    400.0
+   ],
+   [
+    0.9707622412720707,
+    400.0
+   ],
+   [
+    0.9695692816788417,
+    400.0
+   ],
+   [
+    0.9662281111230171,
+    400.0
+   ],
+   [
+    0.9724312592584293,
+    400.0
+   ],
+   [
+    0.9735922160377474,
+    400.0
+   ],
+   [
+    0.9736174096934777,
+    400.0
+   ],
+   [
+    0.9708836773453416,
+    400.0
+   ],
+   [
+    0.9687968909787154,
+    400.0
+   ],
+   [
+    0.9751212563539029,
+    400.0
+   ],
+   [
+    0.9733142896115601,
+    400.0
+   ],
+   [
+    0.9738636386274436,
+    400.0
+   ],
+   [
+    0.9717730095272106,
+    400.0
+   ],
+   [
+    0.969039785395849,
+    400.0
+   ],
+   [
+    0.9710674608379277,
+    400.0
+   ],
+   [
+    0.9741316623413389,
+    400.0
+   ],
+   [
+    0.974866706862452,
+    400.0
+   ],
+   [
+    0.9699469228625217,
+    400.0
+   ],
+   [
+    0.9757864004830387,
+    400.0
+   ],
+   [
+    0.9715670552662413,
+    400.0
+   ],
+   [
+    0.9715777419994948,
+    400.0
+   ],
+   [
+    0.9728796847923898,
+    400.0
+   ],
+   [
+    0.9753225815679104,
+    400.0
+   ],
+   [
+    0.9725515570322054,
+    400.0
+   ],
+   [
+    0.9760543064001724,
+    400.0
+   ],
+   [
+    0.9748571763939518,
+    400.0
+   ],
+   [
+    0.9719943045925433,
+    400.0
+   ],
+   [
+    0.9764519893435128,
+    400.0
+   ],
+   [
+    0.976647454625353,
+    400.0
+   ],
+   [
+    0.9816986206025914,
+    400.0
+   ],
+   [
+    0.9810438258651414,
+    400.0
+   ],
+   [
+    0.9780204144350236,
+    400.0
+   ],
+   [
+    0.9783721000991014,
+    400.0
+   ],
+   [
+    0.9789006696642416,
+    400.0
+   ],
+   [
+    0.9796618171770305,
+    400.0
+   ],
+   [
+    0.9799997233193642,
+    400.0
+   ],
+   [
+    0.9772912137738504,
+    400.0
+   ],
+   [
+    0.9802772856190513,
+    400.0
+   ]
+  ],
+  "capacitor, seed 2": [
+   [
+    0.18336959257897675,
+    138.625
+   ],
+   [
+    0.7136463151850392,
+    400.0
+   ],
+   [
+    0.6320786251617002,
+    361.625
+   ],
+   [
+    0.7261358804435235,
+    385.875
+   ],
+   [
+    0.7851787808025301,
+    400.0
+   ],
+   [
+    0.7724807059035516,
+    400.0
+   ],
+   [
+    0.7428969355280785,
+    400.0
+   ],
+   [
+    0.7645253306286264,
+    400.0
+   ],
+   [
+    0.8245909076375085,
+    400.0
+   ],
+   [
+    0.8516057302333424,
+    400.0
+   ],
+   [
+    0.8700979973020898,
+    400.0
+   ],
+   [
+    0.8924054193622996,
+    400.0
+   ],
+   [
+    0.8922029185123597,
+    400.0
+   ],
+   [
+    0.8867954198208022,
+    400.0
+   ],
+   [
+    0.9003342818997296,
+    400.0
+   ],
+   [
+    0.9154407660503339,
+    400.0
+   ],
+   [
+    0.9156748677854766,
+    400.0
+   ],
+   [
+    0.9342892553813087,
+    400.0
+   ],
+   [
+    0.9381982522132273,
+    400.0
+   ],
+   [
+    0.9486733800284981,
+    400.0
+   ],
+   [
+    0.9531749971902503,
+    400.0
+   ],
+   [
+    0.9587856717275162,
+    400.0
+   ],
+   [
+    0.9567466635837057,
+    400.0
+   ],
+   [
+    0.9597269782704836,
+    400.0
+   ],
+   [
+    0.9609053172087104,
+    400.0
+   ],
+   [
+    0.9600408771447877,
+    400.0
+   ],
+   [
+    0.956384552878109,
+    400.0
+   ],
+   [
+    0.9622437179863891,
+    400.0
+   ],
+   [
+    0.954730598677658,
+    400.0
+   ],
+   [
+    0.9544811754779855,
+    400.0
+   ],
+   [
+    0.9578421012696929,
+    400.0
+   ],
+   [
+    0.967057932903553,
+    400.0
+   ],
+   [
+    0.9647059716064217,
+    400.0
+   ],
+   [
+    0.9688747646101078,
+    400.0
+   ],
+   [
+    0.9697027381255124,
+    400.0
+   ],
+   [
+    0.963888413987242,
+    400.0
+   ],
+   [
+    0.9795619761635489,
+    400.0
+   ],
+   [
+    0.9743055156992861,
+    400.0
+   ],
+   [
+    0.9771370966454037,
+    400.0
+   ],
+   [
+    0.9724246324732962,
+    400.0
+   ],
+   [
+    0.9833232599179621,
+    400.0
+   ],
+   [
+    0.9808017005006968,
+    400.0
+   ],
+   [
+    0.9792792695402477,
+    400.0
+   ],
+   [
+    0.981021481972561,
+    400.0
+   ],
+   [
+    0.9787070555412406,
+    400.0
+   ],
+   [
+    0.9686658170816878,
+    400.0
+   ],
+   [
+    0.9711532143135667,
+    400.0
+   ],
+   [
+    0.9802809575035731,
+    400.0
+   ],
+   [
+    0.9799505214772712,
+    400.0
+   ],
+   [
+    0.979483145959544,
+    400.0
+   ],
+   [
+    0.979437369989653,
+    400.0
+   ],
+   [
+    0.978497934584835,
+    400.0
+   ],
+   [
+    0.9760736204363024,
+    400.0
+   ],
+   [
+    0.9765841094949843,
+    400.0
+   ],
+   [
+    0.9781348671418845,
+    400.0
+   ],
+   [
+    0.9800723089016904,
+    400.0
+   ],
+   [
+    0.9808595310392666,
+    400.0
+   ],
+   [
+    0.9751226624592181,
+    400.0
+   ],
+   [
+    0.9835822166251509,
+    400.0
+   ],
+   [
+    0.9782867170431604,
+    400.0
+   ],
+   [
+    0.976649510763532,
+    400.0
+   ],
+   [
+    0.9769663142519833,
+    400.0
+   ],
+   [
+    0.9786526840556761,
+    400.0
+   ],
+   [
+    0.9826196324024457,
+    400.0
+   ],
+   [
+    0.9845663933112974,
+    400.0
+   ],
+   [
+    0.9810259267438027,
+    400.0
+   ],
+   [
+    0.9828847055001796,
+    400.0
+   ],
+   [
+    0.9797630775092949,
+    400.0
+   ],
+   [
+    0.9818568800439942,
+    400.0
+   ],
+   [
+    0.9818836067991158,
+    400.0
+   ],
+   [
+    0.9784733272298556,
+    400.0
+   ],
+   [
+    0.983938433480888,
+    400.0
+   ],
+   [
+    0.9845518400491966,
+    400.0
+   ],
+   [
+    0.9836514533953199,
+    400.0
+   ],
+   [
+    0.984340080097012,
+    400.0
+   ],
+   [
+    0.9847787859358905,
+    400.0
+   ],
+   [
+    0.9842169142607966,
+    400.0
+   ],
+   [
+    0.9809638623332944,
+    400.0
+   ],
+   [
+    0.9834239414855275,
+    400.0
+   ],
+   [
+    0.9796918172858545,
+    400.0
+   ],
+   [
+    0.9841700733776392,
+    400.0
+   ],
+   [
+    0.9854361658808628,
+    400.0
+   ],
+   [
+    0.9853716516749015,
+    400.0
+   ],
+   [
+    0.9842403888380267,
+    400.0
+   ],
+   [
+    0.9865607782175267,
+    400.0
+   ],
+   [
+    0.9865904106467616,
+    400.0
+   ],
+   [
+    0.9809078911398399,
+    400.0
+   ],
+   [
+    0.9836605468220825,
+    400.0
+   ],
+   [
+    0.98356037840483,
+    400.0
+   ],
+   [
+    0.9855928248378295,
+    400.0
+   ],
+   [
+    0.9840211904575031,
+    400.0
+   ],
+   [
+    0.9849531504270469,
+    400.0
+   ],
+   [
+    0.9833603979524344,
+    400.0
+   ],
+   [
+    0.9834513964384745,
+    400.0
+   ],
+   [
+    0.9859053555137973,
+    400.0
+   ],
+   [
+    0.9819306112506374,
+    400.0
+   ],
+   [
+    0.9823354835931442,
+    400.0
+   ],
+   [
+    0.9837947512785269,
+    400.0
+   ],
+   [
+    0.9839661246552063,
+    400.0
+   ],
+   [
+    0.9822975922534621,
+    400.0
+   ]
+  ],
+  "capacitor arms, seed 1": [
+   [
+    0.04818005802455917,
+    30.25
+   ],
+   [
+    0.06925269561302759,
+    47.25
+   ],
+   [
+    0.07662957396711445,
+    47.625
+   ],
+   [
+    0.10263141442557436,
+    64.625
+   ],
+   [
+    0.09534764330283582,
+    57.875
+   ],
+   [
+    0.14911477676944515,
+    86.75
+   ],
+   [
+    0.17475527085561435,
+    109.125
+   ],
+   [
+    0.13385266218473002,
+    84.25
+   ],
+   [
+    0.2579876607376594,
+    144.875
+   ],
+   [
+    0.4296777591195792,
+    245.875
+   ],
+   [
+    0.4314398273883107,
+    246.5
+   ],
+   [
+    0.5047298801757608,
+    257.25
+   ],
+   [
+    0.7811314556397355,
+    400.0
+   ],
+   [
+    0.7927632262782635,
+    400.0
+   ],
+   [
+    0.8142137659804459,
+    400.0
+   ],
+   [
+    0.8178896854263273,
+    400.0
+   ],
+   [
+    0.847006998150413,
+    400.0
+   ],
+   [
+    0.8179070199144527,
+    400.0
+   ],
+   [
+    0.8507636560061224,
+    400.0
+   ],
+   [
+    0.8229303216051492,
+    400.0
+   ],
+   [
+    0.8596050231473691,
+    400.0
+   ],
+   [
+    0.8856486288897821,
+    400.0
+   ],
+   [
+    0.8873284130326203,
+    400.0
+   ],
+   [
+    0.8898146519523297,
+    400.0
+   ],
+   [
+    0.8954710853743825,
+    400.0
+   ],
+   [
+    0.9065272045496928,
+    400.0
+   ],
+   [
+    0.9086760589308495,
+    400.0
+   ],
+   [
+    0.9171741956388155,
+    400.0
+   ],
+   [
+    0.9121089857137593,
+    400.0
+   ],
+   [
+    0.9151228456372504,
+    400.0
+   ],
+   [
+    0.9152302438814922,
+    400.0
+   ],
+   [
+    0.9263208052188664,
+    400.0
+   ],
+   [
+    0.9349974607919782,
+    400.0
+   ],
+   [
+    0.9321755442556098,
+    400.0
+   ],
+   [
+    0.9314900533136174,
+    400.0
+   ],
+   [
+    0.9279476995614686,
+    400.0
+   ],
+   [
+    0.9292005744421143,
+    400.0
+   ],
+   [
+    0.9333201070395759,
+    400.0
+   ],
+   [
+    0.933529778684807,
+    400.0
+   ],
+   [
+    0.9259604498022296,
+    400.0
+   ],
+   [
+    0.9363816269186936,
+    400.0
+   ],
+   [
+    0.9349282888410237,
+    400.0
+   ],
+   [
+    0.9356910095487336,
+    400.0
+   ],
+   [
+    0.9346426112677355,
+    400.0
+   ],
+   [
+    0.9322843384561292,
+    400.0
+   ],
+   [
+    0.9384877417937366,
+    400.0
+   ],
+   [
+    0.926512108301513,
+    400.0
+   ],
+   [
+    0.9285686281553098,
+    400.0
+   ],
+   [
+    0.9306984899474222,
+    400.0
+   ],
+   [
+    0.9376811517096195,
+    400.0
+   ],
+   [
+    0.9394572219548025,
+    400.0
+   ],
+   [
+    0.9463556407224445,
+    400.0
+   ],
+   [
+    0.9442396227997273,
+    400.0
+   ],
+   [
+    0.939102741064941,
+    400.0
+   ],
+   [
+    0.9503755788494967,
+    400.0
+   ],
+   [
+    0.9412498096358002,
+    400.0
+   ],
+   [
+    0.9419483339517553,
+    400.0
+   ],
+   [
+    0.9345596368466288,
+    400.0
+   ],
+   [
+    0.9412999718500602,
+    400.0
+   ],
+   [
+    0.9427001781359795,
+    400.0
+   ],
+   [
+    0.948792787957201,
+    400.0
+   ],
+   [
+    0.941640670773026,
+    400.0
+   ],
+   [
+    0.9404930803527674,
+    400.0
+   ],
+   [
+    0.9516865009613492,
+    400.0
+   ],
+   [
+    0.9428426229793261,
+    400.0
+   ],
+   [
+    0.9449374736924432,
+    400.0
+   ],
+   [
+    0.945749869572512,
+    400.0
+   ],
+   [
+    0.9427371649656225,
+    400.0
+   ],
+   [
+    0.9457305041295683,
+    400.0
+   ],
+   [
+    0.9389051889419548,
+    400.0
+   ],
+   [
+    0.9347230421561497,
+    400.0
+   ],
+   [
+    0.949176859064078,
+    400.0
+   ],
+   [
+    0.941953316026622,
+    400.0
+   ],
+   [
+    0.9446650122881417,
+    400.0
+   ],
+   [
+    0.9432077032961314,
+    400.0
+   ],
+   [
+    0.9329938387355529,
+    400.0
+   ],
+   [
+    0.9406341422375557,
+    400.0
+   ],
+   [
+    0.9427058733847088,
+    400.0
+   ],
+   [
+    0.9477657202380297,
+    400.0
+   ],
+   [
+    0.9451860168165842,
+    400.0
+   ],
+   [
+    0.9538927126700765,
+    400.0
+   ],
+   [
+    0.9521572076680481,
+    400.0
+   ],
+   [
+    0.9496116854163317,
+    400.0
+   ],
+   [
+    0.9474861480790813,
+    400.0
+   ],
+   [
+    0.9552276866690679,
+    400.0
+   ],
+   [
+    0.9525106405488453,
+    400.0
+   ],
+   [
+    0.9577215422246391,
+    400.0
+   ],
+   [
+    0.9522438782849576,
+    400.0
+   ],
+   [
+    0.9492268182349335,
+    400.0
+   ],
+   [
+    0.9560176192683951,
+    400.0
+   ],
+   [
+    0.9577731509267758,
+    400.0
+   ],
+   [
+    0.9531263033663506,
+    400.0
+   ],
+   [
+    0.9569400803395548,
+    400.0
+   ],
+   [
+    0.955215568172786,
+    400.0
+   ],
+   [
+    0.9572111043930072,
+    400.0
+   ],
+   [
+    0.9507704382071401,
+    400.0
+   ],
+   [
+    0.954216402956843,
+    400.0
+   ],
+   [
+    0.9593989436328328,
+    400.0
+   ],
+   [
+    0.9557609483048561,
+    400.0
+   ],
+   [
+    0.9541159819113288,
+    400.0
+   ]
+  ],
+  "capacitor arms, seed 0": [
+   [
+    0.0542761370701937,
+    39.125
+   ],
+   [
+    0.12593970292319362,
+    70.5
+   ],
+   [
+    0.11523477574707293,
+    80.375
+   ],
+   [
+    0.478234410078038,
+    261.125
+   ],
+   [
+    0.4247612643437729,
+    243.0
+   ],
+   [
+    0.3843178129657004,
+    219.125
+   ],
+   [
+    0.46207075199223363,
+    242.0
+   ],
+   [
+    0.5239042200571964,
+    286.625
+   ],
+   [
+    0.7724871078045317,
+    400.0
+   ],
+   [
+    0.704196119389504,
+    355.5
+   ],
+   [
+    0.7384403231291676,
+    400.0
+   ],
+   [
+    0.6849422736913194,
+    353.5
+   ],
+   [
+    0.7823913309876486,
+    400.0
+   ],
+   [
+    0.7676018050433686,
+    400.0
+   ],
+   [
+    0.8754209578567891,
+    400.0
+   ],
+   [
+    0.8931899668420226,
+    400.0
+   ],
+   [
+    0.877217099893238,
+    400.0
+   ],
+   [
+    0.8785864171274497,
+    400.0
+   ],
+   [
+    0.8269236466909726,
+    400.0
+   ],
+   [
+    0.8672444655854983,
+    400.0
+   ],
+   [
+    0.8425063230989339,
+    400.0
+   ],
+   [
+    0.857479474293431,
+    400.0
+   ],
+   [
+    0.8720529135069145,
+    400.0
+   ],
+   [
+    0.8614700291878734,
+    400.0
+   ],
+   [
+    0.8737694668161327,
+    400.0
+   ],
+   [
+    0.8605328944251284,
+    400.0
+   ],
+   [
+    0.9011798614689721,
+    400.0
+   ],
+   [
+    0.8907245994375197,
+    400.0
+   ],
+   [
+    0.8987069320682098,
+    400.0
+   ],
+   [
+    0.8970314288159821,
+    400.0
+   ],
+   [
+    0.9119917761329601,
+    400.0
+   ],
+   [
+    0.9013297398067166,
+    400.0
+   ],
+   [
+    0.9111866901435033,
+    400.0
+   ],
+   [
+    0.9240669487183487,
+    400.0
+   ],
+   [
+    0.9285539016025381,
+    400.0
+   ],
+   [
+    0.9335768923144506,
+    400.0
+   ],
+   [
+    0.9286441016096691,
+    400.0
+   ],
+   [
+    0.9287927687891695,
+    400.0
+   ],
+   [
+    0.9219784247244931,
+    400.0
+   ],
+   [
+    0.9326583975876807,
+    400.0
+   ],
+   [
+    0.9315661643591939,
+    400.0
+   ],
+   [
+    0.9312955397278122,
+    400.0
+   ],
+   [
+    0.9281837144305899,
+    400.0
+   ],
+   [
+    0.9345935335372769,
+    400.0
+   ],
+   [
+    0.9368342010267935,
+    400.0
+   ],
+   [
+    0.9411396403418228,
+    400.0
+   ],
+   [
+    0.929532236141807,
+    400.0
+   ],
+   [
+    0.9351753144424209,
+    400.0
+   ],
+   [
+    0.9310810011980536,
+    400.0
+   ],
+   [
+    0.9343171491140067,
+    400.0
+   ],
+   [
+    0.9291997443413171,
+    400.0
+   ],
+   [
+    0.9277765263609092,
+    400.0
+   ],
+   [
+    0.9379151687099718,
+    400.0
+   ],
+   [
+    0.9355544576196084,
+    400.0
+   ],
+   [
+    0.931259667059731,
+    400.0
+   ],
+   [
+    0.9360780243083562,
+    400.0
+   ],
+   [
+    0.9356894721498105,
+    400.0
+   ],
+   [
+    0.9290379237543266,
+    400.0
+   ],
+   [
+    0.9334205258695115,
+    400.0
+   ],
+   [
+    0.9313224639876594,
+    400.0
+   ],
+   [
+    0.9322300447342545,
+    400.0
+   ],
+   [
+    0.9286049604275363,
+    400.0
+   ],
+   [
+    0.9418003585608608,
+    400.0
+   ],
+   [
+    0.936003831475541,
+    400.0
+   ],
+   [
+    0.9427890345037849,
+    400.0
+   ],
+   [
+    0.9304237881674549,
+    400.0
+   ],
+   [
+    0.9350819429913725,
+    400.0
+   ],
+   [
+    0.9334477648912854,
+    400.0
+   ],
+   [
+    0.9274103887167506,
+    400.0
+   ],
+   [
+    0.9401622698049166,
+    400.0
+   ],
+   [
+    0.9339123862208609,
+    400.0
+   ],
+   [
+    0.9392782382100312,
+    400.0
+   ],
+   [
+    0.9427900365232037,
+    400.0
+   ],
+   [
+    0.9367409965879514,
+    400.0
+   ],
+   [
+    0.9405751798188544,
+    400.0
+   ],
+   [
+    0.9434962215576169,
+    400.0
+   ],
+   [
+    0.9380834896526042,
+    400.0
+   ],
+   [
+    0.9378280473331153,
+    400.0
+   ],
+   [
+    0.9416089089516734,
+    400.0
+   ],
+   [
+    0.9450842361710633,
+    400.0
+   ],
+   [
+    0.9432353833333907,
+    400.0
+   ],
+   [
+    0.9386559637818889,
+    400.0
+   ],
+   [
+    0.9449896290805186,
+    400.0
+   ],
+   [
+    0.9436985580564365,
+    400.0
+   ],
+   [
+    0.9420081294012103,
+    400.0
+   ],
+   [
+    0.9472171717285738,
+    400.0
+   ],
+   [
+    0.9337187398679407,
+    400.0
+   ],
+   [
+    0.9423127691185337,
+    400.0
+   ],
+   [
+    0.9449653700825997,
+    400.0
+   ],
+   [
+    0.9400362795863483,
+    400.0
+   ],
+   [
+    0.9451131781014667,
+    400.0
+   ],
+   [
+    0.9467890472130924,
+    400.0
+   ],
+   [
+    0.9485959538078766,
+    400.0
+   ],
+   [
+    0.9440963204037699,
+    400.0
+   ],
+   [
+    0.9463635430743227,
+    400.0
+   ],
+   [
+    0.9483743804954782,
+    400.0
+   ],
+   [
+    0.9450777900680967,
+    400.0
+   ],
+   [
+    0.9423193119147385,
+    400.0
+   ],
+   [
+    0.9514207081406993,
+    400.0
+   ],
+   [
+    0.9459949228469304,
+    400.0
+   ]
+  ],
+  "capacitor arms, seed 2": [
+   [
+    0.06707052903837842,
+    40.5
+   ],
+   [
+    0.08029790307823984,
+    53.0
+   ],
+   [
+    0.20157072731988845,
+    132.125
+   ],
+   [
+    0.18137633369186212,
+    120.25
+   ],
+   [
+    0.1321467637311935,
+    89.75
+   ],
+   [
+    0.287014464251963,
+    179.25
+   ],
+   [
+    0.16169936915169086,
+    104.5
+   ],
+   [
+    0.33649694418305437,
+    206.0
+   ],
+   [
+    0.36440125156022496,
+    218.375
+   ],
+   [
+    0.32680549986594515,
+    193.0
+   ],
+   [
+    0.41339222681028254,
+    269.25
+   ],
+   [
+    0.378678569452671,
+    231.75
+   ],
+   [
+    0.7807789173857586,
+    400.0
+   ],
+   [
+    0.7716865811441473,
+    400.0
+   ],
+   [
+    0.7771935668159798,
+    400.0
+   ],
+   [
+    0.7875799359626412,
+    400.0
+   ],
+   [
+    0.711625769112681,
+    370.375
+   ],
+   [
+    0.8100112114795688,
+    400.0
+   ],
+   [
+    0.7821047999465032,
+    400.0
+   ],
+   [
+    0.7119411509554058,
+    355.0
+   ],
+   [
+    0.8068682603066509,
+    400.0
+   ],
+   [
+    0.7718497643180717,
+    400.0
+   ],
+   [
+    0.8446618061002829,
+    400.0
+   ],
+   [
+    0.8307056171483492,
+    400.0
+   ],
+   [
+    0.8553684123800898,
+    400.0
+   ],
+   [
+    0.8383602059273443,
+    400.0
+   ],
+   [
+    0.8432449987218094,
+    400.0
+   ],
+   [
+    0.846299274184986,
+    400.0
+   ],
+   [
+    0.8555337904359658,
+    400.0
+   ],
+   [
+    0.854953185854061,
+    400.0
+   ],
+   [
+    0.8617425200133816,
+    400.0
+   ],
+   [
+    0.8994060611271188,
+    400.0
+   ],
+   [
+    0.8557109124484411,
+    400.0
+   ],
+   [
+    0.8826933989343791,
+    400.0
+   ],
+   [
+    0.9111108102210643,
+    400.0
+   ],
+   [
+    0.896266202682177,
+    400.0
+   ],
+   [
+    0.9124791201867123,
+    400.0
+   ],
+   [
+    0.8901275193983479,
+    400.0
+   ],
+   [
+    0.8939726746695874,
+    400.0
+   ],
+   [
+    0.887427038216949,
+    400.0
+   ],
+   [
+    0.9084083918797973,
+    400.0
+   ],
+   [
+    0.8988628958547042,
+    400.0
+   ],
+   [
+    0.9030882996845804,
+    400.0
+   ],
+   [
+    0.9254595325617732,
+    400.0
+   ],
+   [
+    0.9101598021532787,
+    400.0
+   ],
+   [
+    0.8915423423937395,
+    400.0
+   ],
+   [
+    0.9118509190367243,
+    400.0
+   ],
+   [
+    0.9080414129212687,
+    400.0
+   ],
+   [
+    0.910728806922582,
+    400.0
+   ],
+   [
+    0.9172018810885123,
+    400.0
+   ],
+   [
+    0.922149529774359,
+    400.0
+   ],
+   [
+    0.9129610406564614,
+    400.0
+   ],
+   [
+    0.9149559387460542,
+    400.0
+   ],
+   [
+    0.9230380967737752,
+    400.0
+   ],
+   [
+    0.9285885134506552,
+    400.0
+   ],
+   [
+    0.9309622794934161,
+    400.0
+   ],
+   [
+    0.9248027233262662,
+    400.0
+   ],
+   [
+    0.9285993948043233,
+    400.0
+   ],
+   [
+    0.9365273599093697,
+    400.0
+   ],
+   [
+    0.9318837819894269,
+    400.0
+   ],
+   [
+    0.9311207050588909,
+    400.0
+   ],
+   [
+    0.9306696449086729,
+    400.0
+   ],
+   [
+    0.9292785917510449,
+    400.0
+   ],
+   [
+    0.9337196375298926,
+    400.0
+   ],
+   [
+    0.940212642651829,
+    400.0
+   ],
+   [
+    0.9344210449094473,
+    400.0
+   ],
+   [
+    0.9371467814719684,
+    400.0
+   ],
+   [
+    0.9326971076236132,
+    400.0
+   ],
+   [
+    0.9310461162221378,
+    400.0
+   ],
+   [
+    0.943323920054222,
+    400.0
+   ],
+   [
+    0.9264203612619397,
+    400.0
+   ],
+   [
+    0.9378520423145852,
+    400.0
+   ],
+   [
+    0.9416897536773159,
+    400.0
+   ],
+   [
+    0.9477386236838748,
+    400.0
+   ],
+   [
+    0.9483533712777842,
+    400.0
+   ],
+   [
+    0.9503637640229846,
+    400.0
+   ],
+   [
+    0.9450599805703712,
+    400.0
+   ],
+   [
+    0.9479509220718415,
+    400.0
+   ],
+   [
+    0.9393743489108297,
+    400.0
+   ],
+   [
+    0.9352185006938563,
+    400.0
+   ],
+   [
+    0.9528798438194643,
+    400.0
+   ],
+   [
+    0.9531957217932834,
+    400.0
+   ],
+   [
+    0.956398502215845,
+    400.0
+   ],
+   [
+    0.9549279816809931,
+    400.0
+   ],
+   [
+    0.9559028733975958,
+    400.0
+   ],
+   [
+    0.9624611479515619,
+    400.0
+   ],
+   [
+    0.9502680922753786,
+    400.0
+   ],
+   [
+    0.951791868175842,
+    400.0
+   ],
+   [
+    0.9518847094161262,
+    400.0
+   ],
+   [
+    0.9533805367176013,
+    400.0
+   ],
+   [
+    0.9494759315662811,
+    400.0
+   ],
+   [
+    0.9532857596939734,
+    400.0
+   ],
+   [
+    0.947483516030209,
+    400.0
+   ],
+   [
+    0.9505126367535972,
+    400.0
+   ],
+   [
+    0.9570141849822575,
+    400.0
+   ],
+   [
+    0.9550966736356169,
+    400.0
+   ],
+   [
+    0.9506400137607005,
+    400.0
+   ],
+   [
+    0.9502428758366054,
+    400.0
+   ],
+   [
+    0.9550449989888575,
+    400.0
+   ],
+   [
+    0.9513135694249684,
+    400.0
+   ]
+  ],
+  "liquid, seed 0": [
+   [
+    0.054830229982221666,
+    33.75
+   ],
+   [
+    0.06493438525762807,
+    43.125
+   ],
+   [
+    0.08053131652182183,
+    48.25
+   ],
+   [
+    0.09136285608128702,
+    63.125
+   ],
+   [
+    0.09410115844647671,
+    60.25
+   ],
+   [
+    0.2549719567633538,
+    187.625
+   ],
+   [
+    0.11494077156097873,
+    68.875
+   ],
+   [
+    0.17533694125553134,
+    106.0
+   ],
+   [
+    0.23875373173556283,
+    138.125
+   ],
+   [
+    0.6499524557724383,
+    365.625
+   ],
+   [
+    0.5899394979951156,
+    305.5
+   ],
+   [
+    0.7721535169029096,
+    400.0
+   ],
+   [
+    0.7509007838626027,
+    360.625
+   ],
+   [
+    0.804920558850934,
+    400.0
+   ],
+   [
+    0.812938741957404,
+    400.0
+   ],
+   [
+    0.8319820395707614,
+    400.0
+   ],
+   [
+    0.855610308105544,
+    400.0
+   ],
+   [
+    0.8764557559469186,
+    400.0
+   ],
+   [
+    0.8392417214042464,
+    400.0
+   ],
+   [
+    0.867028610664351,
+    400.0
+   ],
+   [
+    0.8555725843272668,
+    400.0
+   ],
+   [
+    0.9157024691214082,
+    400.0
+   ],
+   [
+    0.9186952688684736,
+    400.0
+   ],
+   [
+    0.9157968594584935,
+    400.0
+   ],
+   [
+    0.9158797101993961,
+    400.0
+   ],
+   [
+    0.9137055819957283,
+    400.0
+   ],
+   [
+    0.9220273594321381,
+    400.0
+   ],
+   [
+    0.9135723982458817,
+    400.0
+   ],
+   [
+    0.9191430147601938,
+    400.0
+   ],
+   [
+    0.9158183450378192,
+    400.0
+   ],
+   [
+    0.9297683299430188,
+    400.0
+   ],
+   [
+    0.9291367082049388,
+    400.0
+   ],
+   [
+    0.9316193531767821,
+    400.0
+   ],
+   [
+    0.9299109440467833,
+    400.0
+   ],
+   [
+    0.9349340852908066,
+    400.0
+   ],
+   [
+    0.9281276482127714,
+    400.0
+   ],
+   [
+    0.9301007851379077,
+    400.0
+   ],
+   [
+    0.9342058603160399,
+    400.0
+   ],
+   [
+    0.9226640809085725,
+    400.0
+   ],
+   [
+    0.9353998913306808,
+    400.0
+   ],
+   [
+    0.9345498349976472,
+    400.0
+   ],
+   [
+    0.9353633881364992,
+    400.0
+   ],
+   [
+    0.930364289384875,
+    400.0
+   ],
+   [
+    0.933198439572213,
+    400.0
+   ],
+   [
+    0.928362314898765,
+    400.0
+   ],
+   [
+    0.9334081138291999,
+    400.0
+   ],
+   [
+    0.9273185523742679,
+    400.0
+   ],
+   [
+    0.9312419187775858,
+    400.0
+   ],
+   [
+    0.9304988923222862,
+    400.0
+   ],
+   [
+    0.9331155538344575,
+    400.0
+   ],
+   [
+    0.9300582114585412,
+    400.0
+   ],
+   [
+    0.9253860257601736,
+    400.0
+   ],
+   [
+    0.9356958215240612,
+    400.0
+   ],
+   [
+    0.9335301536117817,
+    400.0
+   ],
+   [
+    0.932418682136555,
+    400.0
+   ],
+   [
+    0.9339410074655861,
+    400.0
+   ],
+   [
+    0.9349112569958629,
+    400.0
+   ],
+   [
+    0.9262740181309524,
+    400.0
+   ],
+   [
+    0.9312106113772927,
+    400.0
+   ],
+   [
+    0.931599467191173,
+    400.0
+   ],
+   [
+    0.9329889458553423,
+    400.0
+   ],
+   [
+    0.9319871623313364,
+    400.0
+   ],
+   [
+    0.9408369095988608,
+    400.0
+   ],
+   [
+    0.9510069410977134,
+    400.0
+   ],
+   [
+    0.9496404206517312,
+    400.0
+   ],
+   [
+    0.9366567364616967,
+    400.0
+   ],
+   [
+    0.945320872039729,
+    400.0
+   ],
+   [
+    0.9449954252424447,
+    400.0
+   ],
+   [
+    0.9342907924132641,
+    400.0
+   ],
+   [
+    0.9505034824996988,
+    400.0
+   ],
+   [
+    0.9483235871594795,
+    400.0
+   ],
+   [
+    0.9488342492566832,
+    400.0
+   ],
+   [
+    0.949565107465167,
+    400.0
+   ],
+   [
+    0.9438651586734081,
+    400.0
+   ],
+   [
+    0.9425150188839072,
+    400.0
+   ],
+   [
+    0.9543126915398856,
+    400.0
+   ],
+   [
+    0.9424782072948684,
+    400.0
+   ],
+   [
+    0.9485784723309894,
+    400.0
+   ],
+   [
+    0.9519471073429184,
+    400.0
+   ],
+   [
+    0.9548932917116336,
+    400.0
+   ],
+   [
+    0.9487652702946078,
+    400.0
+   ],
+   [
+    0.9542307639693294,
+    400.0
+   ],
+   [
+    0.9557769704969723,
+    400.0
+   ],
+   [
+    0.9563010577267121,
+    400.0
+   ],
+   [
+    0.9530393192898398,
+    400.0
+   ],
+   [
+    0.9556180425537099,
+    400.0
+   ],
+   [
+    0.9477931586859663,
+    400.0
+   ],
+   [
+    0.948127132115592,
+    400.0
+   ],
+   [
+    0.9566156340775706,
+    400.0
+   ],
+   [
+    0.9478883171537711,
+    400.0
+   ],
+   [
+    0.9522566943418969,
+    400.0
+   ],
+   [
+    0.9536829917024708,
+    400.0
+   ],
+   [
+    0.9553803920375291,
+    400.0
+   ],
+   [
+    0.9591987400115886,
+    400.0
+   ],
+   [
+    0.9582602232001571,
+    400.0
+   ],
+   [
+    0.9609592536077537,
+    400.0
+   ],
+   [
+    0.9545221167663684,
+    400.0
+   ],
+   [
+    0.9506513581355498,
+    400.0
+   ],
+   [
+    0.962306644112485,
+    400.0
+   ],
+   [
+    0.9551177323372642,
+    400.0
+   ]
+  ],
+  "liquid, seed 1": [
+   [
+    0.12012832248404787,
+    79.25
+   ],
+   [
+    0.0874947639720584,
+    55.5
+   ],
+   [
+    0.09533249052127392,
+    61.375
+   ],
+   [
+    0.13811898047382334,
+    82.75
+   ],
+   [
+    0.1346907498569337,
+    77.625
+   ],
+   [
+    0.10661164841207495,
+    63.875
+   ],
+   [
+    0.10438740439634894,
+    58.875
+   ],
+   [
+    0.09884979009844005,
+    72.5
+   ],
+   [
+    0.5626353862289277,
+    305.0
+   ],
+   [
+    0.6747109953050513,
+    369.0
+   ],
+   [
+    0.5784357648149304,
+    313.625
+   ],
+   [
+    0.7056061659309237,
+    365.375
+   ],
+   [
+    0.7921667303599316,
+    400.0
+   ],
+   [
+    0.8604051018807928,
+    400.0
+   ],
+   [
+    0.8654725404098209,
+    400.0
+   ],
+   [
+    0.868150622322033,
+    400.0
+   ],
+   [
+    0.8712063133622476,
+    400.0
+   ],
+   [
+    0.8768145364134674,
+    400.0
+   ],
+   [
+    0.8804725971028,
+    400.0
+   ],
+   [
+    0.8777624015422947,
+    400.0
+   ],
+   [
+    0.8872712951966935,
+    400.0
+   ],
+   [
+    0.8689777623616398,
+    400.0
+   ],
+   [
+    0.8717378082207234,
+    400.0
+   ],
+   [
+    0.8997396140402519,
+    400.0
+   ],
+   [
+    0.9014744449553891,
+    400.0
+   ],
+   [
+    0.9069293981640573,
+    400.0
+   ],
+   [
+    0.9011154736937986,
+    400.0
+   ],
+   [
+    0.9070895555184981,
+    400.0
+   ],
+   [
+    0.9022360278365298,
+    400.0
+   ],
+   [
+    0.9027558161276817,
+    400.0
+   ],
+   [
+    0.8983564475690303,
+    400.0
+   ],
+   [
+    0.8951178130698481,
+    400.0
+   ],
+   [
+    0.9147683429986552,
+    400.0
+   ],
+   [
+    0.9232515247135272,
+    400.0
+   ],
+   [
+    0.9055292706341913,
+    400.0
+   ],
+   [
+    0.8986939442492841,
+    400.0
+   ],
+   [
+    0.9107901743887714,
+    400.0
+   ],
+   [
+    0.9108642009454982,
+    400.0
+   ],
+   [
+    0.9179714259117534,
+    400.0
+   ],
+   [
+    0.917941772788617,
+    400.0
+   ],
+   [
+    0.931649463861369,
+    400.0
+   ],
+   [
+    0.9283622204786625,
+    400.0
+   ],
+   [
+    0.9349090935064183,
+    400.0
+   ],
+   [
+    0.9375997120439935,
+    400.0
+   ],
+   [
+    0.9426775358782322,
+    400.0
+   ],
+   [
+    0.9417113406238823,
+    400.0
+   ],
+   [
+    0.9239635039747018,
+    400.0
+   ],
+   [
+    0.9270075321163325,
+    400.0
+   ],
+   [
+    0.9173575271744463,
+    400.0
+   ],
+   [
+    0.9398044355225683,
+    400.0
+   ],
+   [
+    0.9363936943684792,
+    400.0
+   ],
+   [
+    0.9521906845536856,
+    400.0
+   ],
+   [
+    0.9538901495515745,
+    400.0
+   ],
+   [
+    0.9495239002160738,
+    400.0
+   ],
+   [
+    0.9566570481572333,
+    400.0
+   ],
+   [
+    0.9529535533558297,
+    400.0
+   ],
+   [
+    0.9468551086710159,
+    400.0
+   ],
+   [
+    0.9448378373169944,
+    400.0
+   ],
+   [
+    0.94802115312707,
+    400.0
+   ],
+   [
+    0.9529623909123827,
+    400.0
+   ],
+   [
+    0.9520874509872111,
+    400.0
+   ],
+   [
+    0.950470837048971,
+    400.0
+   ],
+   [
+    0.9509953378932343,
+    400.0
+   ],
+   [
+    0.9679621068994428,
+    400.0
+   ],
+   [
+    0.9662731477922906,
+    400.0
+   ],
+   [
+    0.9644784024969126,
+    400.0
+   ],
+   [
+    0.9689021742149752,
+    400.0
+   ],
+   [
+    0.9684158912267143,
+    400.0
+   ],
+   [
+    0.9697804292291763,
+    400.0
+   ],
+   [
+    0.9666265276180297,
+    400.0
+   ],
+   [
+    0.9645635594317764,
+    400.0
+   ],
+   [
+    0.9703262416299377,
+    400.0
+   ],
+   [
+    0.9689911215228642,
+    400.0
+   ],
+   [
+    0.9707428255097678,
+    400.0
+   ],
+   [
+    0.9701683426555153,
+    400.0
+   ],
+   [
+    0.9632781685403882,
+    400.0
+   ],
+   [
+    0.9676766080431283,
+    400.0
+   ],
+   [
+    0.9690898813013541,
+    400.0
+   ],
+   [
+    0.9719068067673767,
+    400.0
+   ],
+   [
+    0.9717941670643335,
+    400.0
+   ],
+   [
+    0.9725188612476034,
+    400.0
+   ],
+   [
+    0.9700088184949517,
+    400.0
+   ],
+   [
+    0.969066050046631,
+    400.0
+   ],
+   [
+    0.9699836191993001,
+    400.0
+   ],
+   [
+    0.9713331511155946,
+    400.0
+   ],
+   [
+    0.9707850988094484,
+    400.0
+   ],
+   [
+    0.9734333374775478,
+    400.0
+   ],
+   [
+    0.9715099276392601,
+    400.0
+   ],
+   [
+    0.9684404999951702,
+    400.0
+   ],
+   [
+    0.9735900136104254,
+    400.0
+   ],
+   [
+    0.9724770366717425,
+    400.0
+   ],
+   [
+    0.9706482031715714,
+    400.0
+   ],
+   [
+    0.9730952382591073,
+    400.0
+   ],
+   [
+    0.969645462199345,
+    400.0
+   ],
+   [
+    0.972901050480006,
+    400.0
+   ],
+   [
+    0.9706954532125127,
+    400.0
+   ],
+   [
+    0.9716215740960883,
+    400.0
+   ],
+   [
+    0.9732467429074845,
+    400.0
+   ],
+   [
+    0.9716401038173135,
+    400.0
+   ],
+   [
+    0.9748377477635678,
+    400.0
+   ]
+  ],
+  "liquid, seed 2": [
+   [
+    0.083077945139324,
+    54.625
+   ],
+   [
+    0.07266635416852316,
+    49.75
+   ],
+   [
+    0.09941369860386111,
+    61.125
+   ],
+   [
+    0.12038929337547521,
+    67.5
+   ],
+   [
+    0.09790409621807405,
+    56.25
+   ],
+   [
+    0.13785762952828615,
+    78.625
+   ],
+   [
+    0.11277615600054616,
+    70.125
+   ],
+   [
+    0.12428509040668839,
+    82.5
+   ],
+   [
+    0.1276361159562733,
+    75.875
+   ],
+   [
+    0.15249925906221307,
+    93.0
+   ],
+   [
+    0.8399806158217173,
+    400.0
+   ],
+   [
+    0.8469872086539962,
+    400.0
+   ],
+   [
+    0.7546513788461208,
+    351.5
+   ],
+   [
+    0.839230592483924,
+    400.0
+   ],
+   [
+    0.8275763229283996,
+    400.0
+   ],
+   [
+    0.8323539588563722,
+    400.0
+   ],
+   [
+    0.8421206533064307,
+    400.0
+   ],
+   [
+    0.8293347692430671,
+    400.0
+   ],
+   [
+    0.8693116450732887,
+    400.0
+   ],
+   [
+    0.8673219455885366,
+    400.0
+   ],
+   [
+    0.8649961534403542,
+    400.0
+   ],
+   [
+    0.8893216272357785,
+    400.0
+   ],
+   [
+    0.8749496619563257,
+    400.0
+   ],
+   [
+    0.8847480875522064,
+    400.0
+   ],
+   [
+    0.8887398896626318,
+    400.0
+   ],
+   [
+    0.8875641117275767,
+    400.0
+   ],
+   [
+    0.8699556815772549,
+    400.0
+   ],
+   [
+    0.8968742309541804,
+    400.0
+   ],
+   [
+    0.8906374754341678,
+    400.0
+   ],
+   [
+    0.8832928194245744,
+    400.0
+   ],
+   [
+    0.8775855640215194,
+    400.0
+   ],
+   [
+    0.9098550722929797,
+    400.0
+   ],
+   [
+    0.9026063492067226,
+    400.0
+   ],
+   [
+    0.9082861546857864,
+    400.0
+   ],
+   [
+    0.9194983818812011,
+    400.0
+   ],
+   [
+    0.909122214260467,
+    400.0
+   ],
+   [
+    0.9288932623470078,
+    400.0
+   ],
+   [
+    0.92454994649719,
+    400.0
+   ],
+   [
+    0.9241363829756724,
+    400.0
+   ],
+   [
+    0.9225083504186387,
+    400.0
+   ],
+   [
+    0.9310124753381913,
+    400.0
+   ],
+   [
+    0.9321136832113426,
+    400.0
+   ],
+   [
+    0.9272341539504158,
+    400.0
+   ],
+   [
+    0.9307230331025681,
+    400.0
+   ],
+   [
+    0.9327962575079831,
+    400.0
+   ],
+   [
+    0.9240228066161257,
+    400.0
+   ],
+   [
+    0.926390347514125,
+    400.0
+   ],
+   [
+    0.935276941529703,
+    400.0
+   ],
+   [
+    0.9403567249408218,
+    400.0
+   ],
+   [
+    0.9363716281783354,
+    400.0
+   ],
+   [
+    0.9394569176981853,
+    400.0
+   ],
+   [
+    0.9329704677953461,
+    400.0
+   ],
+   [
+    0.9349913333079971,
+    400.0
+   ],
+   [
+    0.9346558323936933,
+    400.0
+   ],
+   [
+    0.9440195354638595,
+    400.0
+   ],
+   [
+    0.9404183525232637,
+    400.0
+   ],
+   [
+    0.9364945727359978,
+    400.0
+   ],
+   [
+    0.9391786298135998,
+    400.0
+   ],
+   [
+    0.9454237938083148,
+    400.0
+   ],
+   [
+    0.9402231673551813,
+    400.0
+   ],
+   [
+    0.9352933905755101,
+    400.0
+   ],
+   [
+    0.9343598468190357,
+    400.0
+   ],
+   [
+    0.9340372293323815,
+    400.0
+   ],
+   [
+    0.942849093934552,
+    400.0
+   ],
+   [
+    0.94274714372702,
+    400.0
+   ],
+   [
+    0.9384089214684426,
+    400.0
+   ],
+   [
+    0.9410092137391751,
+    400.0
+   ],
+   [
+    0.9356172536224006,
+    400.0
+   ],
+   [
+    0.9376498977137189,
+    400.0
+   ],
+   [
+    0.9427492559545757,
+    400.0
+   ],
+   [
+    0.9295542257281201,
+    400.0
+   ],
+   [
+    0.9434975284983519,
+    400.0
+   ],
+   [
+    0.9449169406857387,
+    400.0
+   ],
+   [
+    0.9426707715634799,
+    400.0
+   ],
+   [
+    0.942121358065176,
+    400.0
+   ],
+   [
+    0.9474965344769393,
+    400.0
+   ],
+   [
+    0.9460574106330489,
+    400.0
+   ],
+   [
+    0.9396566065476404,
+    400.0
+   ],
+   [
+    0.9410341942714564,
+    400.0
+   ],
+   [
+    0.9419813251484552,
+    400.0
+   ],
+   [
+    0.9451227766474364,
+    400.0
+   ],
+   [
+    0.9463044562265225,
+    400.0
+   ],
+   [
+    0.9463802965007659,
+    400.0
+   ],
+   [
+    0.9439167528995168,
+    400.0
+   ],
+   [
+    0.950424686607976,
+    400.0
+   ],
+   [
+    0.9520626575292019,
+    400.0
+   ],
+   [
+    0.9419067163854099,
+    400.0
+   ],
+   [
+    0.9450346436110152,
+    400.0
+   ],
+   [
+    0.9439795521745122,
+    400.0
+   ],
+   [
+    0.9475197076026777,
+    400.0
+   ],
+   [
+    0.9437438354632082,
+    400.0
+   ],
+   [
+    0.9473308014962217,
+    400.0
+   ],
+   [
+    0.9409265182773222,
+    400.0
+   ],
+   [
+    0.9424071326423439,
+    400.0
+   ],
+   [
+    0.9497714738688717,
+    400.0
+   ],
+   [
+    0.9469227580668615,
+    400.0
+   ],
+   [
+    0.9430553808819377,
+    400.0
+   ],
+   [
+    0.944775611255993,
+    400.0
+   ],
+   [
+    0.9423136939174483,
+    400.0
+   ],
+   [
+    0.9418357031865672,
+    400.0
+   ]
+  ],
+  "liquid arms, seed 2": [
+   [
+    0.057259471180455226,
+    42.5
+   ],
+   [
+    0.08195554241776178,
+    51.0
+   ],
+   [
+    0.07750753169120136,
+    44.5
+   ],
+   [
+    0.08314260115399072,
+    46.125
+   ],
+   [
+    0.09121954549268795,
+    62.0
+   ],
+   [
+    0.0935375164045842,
+    62.125
+   ],
+   [
+    0.07026683039398461,
+    42.75
+   ],
+   [
+    0.17950226513870512,
+    108.75
+   ],
+   [
+    0.15121823688152386,
+    109.625
+   ],
+   [
+    0.19972154220111968,
+    135.375
+   ],
+   [
+    0.6926161275703034,
+    393.875
+   ],
+   [
+    0.4827784974198082,
+    275.125
+   ],
+   [
+    0.5163494584378279,
+    295.0
+   ],
+   [
+    0.5228720086838318,
+    300.375
+   ],
+   [
+    0.5663894251447416,
+    324.625
+   ],
+   [
+    0.6231090967829137,
+    347.25
+   ],
+   [
+    0.5731768033715183,
+    326.5
+   ],
+   [
+    0.470856386079819,
+    275.5
+   ],
+   [
+    0.486594367581792,
+    352.125
+   ],
+   [
+    0.5609427547910225,
+    318.5
+   ],
+   [
+    0.6714982090479233,
+    373.75
+   ],
+   [
+    0.6916482035954697,
+    382.125
+   ],
+   [
+    0.7242078798731248,
+    400.0
+   ],
+   [
+    0.6761519806877736,
+    367.75
+   ],
+   [
+    0.7335579375376602,
+    353.0
+   ],
+   [
+    0.834450145605241,
+    400.0
+   ],
+   [
+    0.8178410461336282,
+    400.0
+   ],
+   [
+    0.8381119894751922,
+    400.0
+   ],
+   [
+    0.8238283663833053,
+    400.0
+   ],
+   [
+    0.8453476975196993,
+    400.0
+   ],
+   [
+    0.8245206086897403,
+    400.0
+   ],
+   [
+    0.8204033534414856,
+    400.0
+   ],
+   [
+    0.811201372301212,
+    400.0
+   ],
+   [
+    0.8278176675573181,
+    400.0
+   ],
+   [
+    0.8513506508724524,
+    400.0
+   ],
+   [
+    0.8797869601178904,
+    400.0
+   ],
+   [
+    0.8797529667098911,
+    400.0
+   ],
+   [
+    0.8826819053470935,
+    400.0
+   ],
+   [
+    0.8936914485124712,
+    400.0
+   ],
+   [
+    0.8985621313124794,
+    400.0
+   ],
+   [
+    0.9226706655985336,
+    400.0
+   ],
+   [
+    0.9232832472116272,
+    400.0
+   ],
+   [
+    0.9110552194380449,
+    400.0
+   ],
+   [
+    0.9164510056968731,
+    400.0
+   ],
+   [
+    0.9173708817387265,
+    400.0
+   ],
+   [
+    0.906021319678774,
+    400.0
+   ],
+   [
+    0.9026811815488682,
+    400.0
+   ],
+   [
+    0.8995403552362743,
+    400.0
+   ],
+   [
+    0.9128081984224721,
+    400.0
+   ],
+   [
+    0.9099746011191394,
+    400.0
+   ],
+   [
+    0.9031531162110414,
+    400.0
+   ],
+   [
+    0.9015089905726745,
+    400.0
+   ],
+   [
+    0.9025285389891279,
+    400.0
+   ],
+   [
+    0.9000446033102685,
+    400.0
+   ],
+   [
+    0.9146024240477744,
+    400.0
+   ],
+   [
+    0.9303554027115188,
+    400.0
+   ],
+   [
+    0.9357289239380399,
+    400.0
+   ],
+   [
+    0.9228329433882752,
+    400.0
+   ],
+   [
+    0.930924306974317,
+    400.0
+   ],
+   [
+    0.9307647219854962,
+    400.0
+   ],
+   [
+    0.927062694663421,
+    400.0
+   ],
+   [
+    0.9291624595809673,
+    400.0
+   ],
+   [
+    0.9232341426962614,
+    400.0
+   ],
+   [
+    0.9255054373099205,
+    400.0
+   ],
+   [
+    0.9299464296654548,
+    400.0
+   ],
+   [
+    0.9328923241260878,
+    400.0
+   ],
+   [
+    0.9318110399071312,
+    400.0
+   ],
+   [
+    0.9328401527451753,
+    400.0
+   ],
+   [
+    0.9371697402312678,
+    400.0
+   ],
+   [
+    0.9447568234999741,
+    400.0
+   ],
+   [
+    0.9312499217028849,
+    400.0
+   ],
+   [
+    0.9424444553358612,
+    400.0
+   ],
+   [
+    0.943335352868453,
+    400.0
+   ],
+   [
+    0.9422269867213108,
+    400.0
+   ],
+   [
+    0.9400017365981347,
+    400.0
+   ],
+   [
+    0.9459460916954245,
+    400.0
+   ],
+   [
+    0.9455310791780138,
+    400.0
+   ],
+   [
+    0.9386709765552658,
+    400.0
+   ],
+   [
+    0.9440599013869283,
+    400.0
+   ],
+   [
+    0.9397741922223548,
+    400.0
+   ],
+   [
+    0.9414501253224594,
+    400.0
+   ],
+   [
+    0.945572217224784,
+    400.0
+   ],
+   [
+    0.9485432799186936,
+    400.0
+   ],
+   [
+    0.9470072343570021,
+    400.0
+   ],
+   [
+    0.9528515790826364,
+    400.0
+   ],
+   [
+    0.9567786851999496,
+    400.0
+   ],
+   [
+    0.9457517083935744,
+    400.0
+   ],
+   [
+    0.9457448064448737,
+    400.0
+   ],
+   [
+    0.9448446206887178,
+    400.0
+   ],
+   [
+    0.9465014002032145,
+    400.0
+   ],
+   [
+    0.9482089636237796,
+    400.0
+   ],
+   [
+    0.952084834791553,
+    400.0
+   ],
+   [
+    0.9447812469030368,
+    400.0
+   ],
+   [
+    0.9443737744746069,
+    400.0
+   ],
+   [
+    0.9466377461474071,
+    400.0
+   ],
+   [
+    0.944736021960436,
+    400.0
+   ],
+   [
+    0.9409642338900093,
+    400.0
+   ],
+   [
+    0.947313736466717,
+    400.0
+   ],
+   [
+    0.9466809385640034,
+    400.0
+   ],
+   [
+    0.9459753660226319,
+    400.0
+   ]
+  ],
+  "liquid arms, seed 0": [
+   [
+    0.16144712247096493,
+    97.5
+   ],
+   [
+    0.10587026553299421,
+    64.5
+   ],
+   [
+    0.11822406425172197,
+    73.875
+   ],
+   [
+    0.1709183375376417,
+    106.75
+   ],
+   [
+    0.28331299715902253,
+    173.875
+   ],
+   [
+    0.305954555647104,
+    178.375
+   ],
+   [
+    0.33707046260054135,
+    238.125
+   ],
+   [
+    0.43566961108347113,
+    250.375
+   ],
+   [
+    0.4508752525134009,
+    258.125
+   ],
+   [
+    0.6000190328556103,
+    332.875
+   ],
+   [
+    0.6292638139585348,
+    302.75
+   ],
+   [
+    0.8385066654473868,
+    400.0
+   ],
+   [
+    0.838013243262171,
+    400.0
+   ],
+   [
+    0.8359355000042515,
+    400.0
+   ],
+   [
+    0.8545281697608847,
+    400.0
+   ],
+   [
+    0.8789850152970127,
+    400.0
+   ],
+   [
+    0.893844889553001,
+    400.0
+   ],
+   [
+    0.8918928701781315,
+    400.0
+   ],
+   [
+    0.9038108817199693,
+    400.0
+   ],
+   [
+    0.9021413340702259,
+    400.0
+   ],
+   [
+    0.9007623497480624,
+    400.0
+   ],
+   [
+    0.9017902732894325,
+    400.0
+   ],
+   [
+    0.9033019626770544,
+    400.0
+   ],
+   [
+    0.8974520955904023,
+    400.0
+   ],
+   [
+    0.9007367956567497,
+    400.0
+   ],
+   [
+    0.9079560090204936,
+    400.0
+   ],
+   [
+    0.9185723326181691,
+    400.0
+   ],
+   [
+    0.9068221544345103,
+    400.0
+   ],
+   [
+    0.9334671519721757,
+    400.0
+   ],
+   [
+    0.9254198082585942,
+    400.0
+   ],
+   [
+    0.9298695446594357,
+    400.0
+   ],
+   [
+    0.9250872845632082,
+    400.0
+   ],
+   [
+    0.9310938965595434,
+    400.0
+   ],
+   [
+    0.9295921596982407,
+    400.0
+   ],
+   [
+    0.934492242399518,
+    400.0
+   ],
+   [
+    0.9338355719795145,
+    400.0
+   ],
+   [
+    0.9298527183727827,
+    400.0
+   ],
+   [
+    0.9366772242308619,
+    400.0
+   ],
+   [
+    0.9320902071285488,
+    400.0
+   ],
+   [
+    0.935801935563869,
+    400.0
+   ],
+   [
+    0.9353234639718392,
+    400.0
+   ],
+   [
+    0.9402353868576043,
+    400.0
+   ],
+   [
+    0.9368869294236132,
+    400.0
+   ],
+   [
+    0.941626556350005,
+    400.0
+   ],
+   [
+    0.9412665884209122,
+    400.0
+   ],
+   [
+    0.9444042228070956,
+    400.0
+   ],
+   [
+    0.9342787602262785,
+    400.0
+   ],
+   [
+    0.9335978046005239,
+    400.0
+   ],
+   [
+    0.938020911378308,
+    400.0
+   ],
+   [
+    0.9429503034406477,
+    400.0
+   ],
+   [
+    0.9360428019777257,
+    400.0
+   ],
+   [
+    0.930140910052826,
+    400.0
+   ],
+   [
+    0.9456771297120226,
+    400.0
+   ],
+   [
+    0.940371784780591,
+    400.0
+   ],
+   [
+    0.9379501779407029,
+    400.0
+   ],
+   [
+    0.9441855071643505,
+    400.0
+   ],
+   [
+    0.9442902620111624,
+    400.0
+   ],
+   [
+    0.9416919099998335,
+    400.0
+   ],
+   [
+    0.9444971588592663,
+    400.0
+   ],
+   [
+    0.9435992276788769,
+    400.0
+   ],
+   [
+    0.9494211879055152,
+    400.0
+   ],
+   [
+    0.9448736940748119,
+    400.0
+   ],
+   [
+    0.9499961097367234,
+    400.0
+   ],
+   [
+    0.9549524620064797,
+    400.0
+   ],
+   [
+    0.9556637040850207,
+    400.0
+   ],
+   [
+    0.9574717936572461,
+    400.0
+   ],
+   [
+    0.9639722718464023,
+    400.0
+   ],
+   [
+    0.9580873698797706,
+    400.0
+   ],
+   [
+    0.9625663984634869,
+    400.0
+   ],
+   [
+    0.9625193314620774,
+    400.0
+   ],
+   [
+    0.9573714811647315,
+    400.0
+   ],
+   [
+    0.962427743338442,
+    400.0
+   ],
+   [
+    0.9621989649665682,
+    400.0
+   ],
+   [
+    0.9597945772835024,
+    400.0
+   ],
+   [
+    0.9615257049715281,
+    400.0
+   ],
+   [
+    0.9622655851631547,
+    400.0
+   ],
+   [
+    0.9619811928432976,
+    400.0
+   ],
+   [
+    0.9605481136706757,
+    400.0
+   ],
+   [
+    0.9622840254563829,
+    400.0
+   ],
+   [
+    0.9627152930068048,
+    400.0
+   ],
+   [
+    0.9627439169001347,
+    400.0
+   ],
+   [
+    0.9597853172348586,
+    400.0
+   ],
+   [
+    0.9634200422716563,
+    400.0
+   ],
+   [
+    0.9587899857584281,
+    400.0
+   ],
+   [
+    0.9599346442297455,
+    400.0
+   ],
+   [
+    0.9621753749000973,
+    400.0
+   ],
+   [
+    0.9613174213685184,
+    400.0
+   ],
+   [
+    0.9608298929205717,
+    400.0
+   ],
+   [
+    0.9655544078534462,
+    400.0
+   ],
+   [
+    0.9611107061692812,
+    400.0
+   ],
+   [
+    0.9664982405466189,
+    400.0
+   ],
+   [
+    0.9662744835478122,
+    400.0
+   ],
+   [
+    0.9649347856900679,
+    400.0
+   ],
+   [
+    0.9657018854207773,
+    400.0
+   ],
+   [
+    0.9653483464463841,
+    400.0
+   ],
+   [
+    0.9697128587204626,
+    400.0
+   ],
+   [
+    0.9668328656193839,
+    400.0
+   ],
+   [
+    0.9657247122847992,
+    400.0
+   ],
+   [
+    0.9697060036598151,
+    400.0
+   ],
+   [
+    0.9677562812220347,
+    400.0
+   ]
+  ],
+  "liquid arms, seed 1": [
+   [
+    0.08421576379860712,
+    49.875
+   ],
+   [
+    0.11200997378874802,
+    69.375
+   ],
+   [
+    0.09641769984500881,
+    63.375
+   ],
+   [
+    0.11481295048609073,
+    80.875
+   ],
+   [
+    0.6355286469120468,
+    348.5
+   ],
+   [
+    0.4975992414754674,
+    290.125
+   ],
+   [
+    0.5820719982771181,
+    323.0
+   ],
+   [
+    0.5376924290637203,
+    285.875
+   ],
+   [
+    0.526606104850033,
+    314.75
+   ],
+   [
+    0.6661973511772278,
+    348.125
+   ],
+   [
+    0.7541251290527374,
+    380.375
+   ],
+   [
+    0.7426632030218872,
+    391.625
+   ],
+   [
+    0.7514136060364851,
+    400.0
+   ],
+   [
+    0.7916472551995264,
+    400.0
+   ],
+   [
+    0.8089601536732016,
+    400.0
+   ],
+   [
+    0.8574234655686417,
+    400.0
+   ],
+   [
+    0.8243465872356669,
+    400.0
+   ],
+   [
+    0.851106567103443,
+    400.0
+   ],
+   [
+    0.8676670888270083,
+    400.0
+   ],
+   [
+    0.8858847870019144,
+    400.0
+   ],
+   [
+    0.8989483911291906,
+    400.0
+   ],
+   [
+    0.9013717024930239,
+    400.0
+   ],
+   [
+    0.908598553729704,
+    400.0
+   ],
+   [
+    0.9092081900756593,
+    400.0
+   ],
+   [
+    0.9038788413830943,
+    400.0
+   ],
+   [
+    0.9091500536252617,
+    400.0
+   ],
+   [
+    0.9154902719483673,
+    400.0
+   ],
+   [
+    0.9234595126246177,
+    400.0
+   ],
+   [
+    0.9194842381056741,
+    400.0
+   ],
+   [
+    0.916106503384554,
+    400.0
+   ],
+   [
+    0.9089517619629811,
+    400.0
+   ],
+   [
+    0.9237908770812646,
+    400.0
+   ],
+   [
+    0.9331031377467842,
+    400.0
+   ],
+   [
+    0.940081589170019,
+    400.0
+   ],
+   [
+    0.9330289093768482,
+    400.0
+   ],
+   [
+    0.9297586809424888,
+    400.0
+   ],
+   [
+    0.9291912618366373,
+    400.0
+   ],
+   [
+    0.9371281161432372,
+    400.0
+   ],
+   [
+    0.94142363867505,
+    400.0
+   ],
+   [
+    0.9308318020825902,
+    400.0
+   ],
+   [
+    0.9414663701142635,
+    400.0
+   ],
+   [
+    0.9398386215906335,
+    400.0
+   ],
+   [
+    0.9471680369925383,
+    400.0
+   ],
+   [
+    0.9411190177145816,
+    400.0
+   ],
+   [
+    0.9423697210498964,
+    400.0
+   ],
+   [
+    0.941731984636354,
+    400.0
+   ],
+   [
+    0.9416384201964485,
+    400.0
+   ],
+   [
+    0.9383194937894853,
+    400.0
+   ],
+   [
+    0.9325033304507571,
+    400.0
+   ],
+   [
+    0.9471568499041652,
+    400.0
+   ],
+   [
+    0.9441122009472707,
+    400.0
+   ],
+   [
+    0.9429052213698914,
+    400.0
+   ],
+   [
+    0.943713239572617,
+    400.0
+   ],
+   [
+    0.941219268604176,
+    400.0
+   ],
+   [
+    0.9523646853200438,
+    400.0
+   ],
+   [
+    0.9504764710177475,
+    400.0
+   ],
+   [
+    0.9480022645631258,
+    400.0
+   ],
+   [
+    0.9444163238001491,
+    400.0
+   ],
+   [
+    0.9463420414718504,
+    400.0
+   ],
+   [
+    0.948394225374077,
+    400.0
+   ],
+   [
+    0.9536700854539925,
+    400.0
+   ],
+   [
+    0.951010074782437,
+    400.0
+   ],
+   [
+    0.9470049221494627,
+    400.0
+   ],
+   [
+    0.9534672464938603,
+    400.0
+   ],
+   [
+    0.9520853084813927,
+    400.0
+   ],
+   [
+    0.9497979416356108,
+    400.0
+   ],
+   [
+    0.9502698203661407,
+    400.0
+   ],
+   [
+    0.9519525961732254,
+    400.0
+   ],
+   [
+    0.9550865347099697,
+    400.0
+   ],
+   [
+    0.9523026620000787,
+    400.0
+   ],
+   [
+    0.9476505840940739,
+    400.0
+   ],
+   [
+    0.9570153980674193,
+    400.0
+   ],
+   [
+    0.9501025366117264,
+    400.0
+   ],
+   [
+    0.9533310593589985,
+    400.0
+   ],
+   [
+    0.9510509169918034,
+    400.0
+   ],
+   [
+    0.9434997921071805,
+    400.0
+   ],
+   [
+    0.9474340875621178,
+    400.0
+   ],
+   [
+    0.9508161383434733,
+    400.0
+   ],
+   [
+    0.9519493017936231,
+    400.0
+   ],
+   [
+    0.9535955196808703,
+    400.0
+   ],
+   [
+    0.9548221585439872,
+    400.0
+   ],
+   [
+    0.9548332148617686,
+    400.0
+   ],
+   [
+    0.9533654438862486,
+    400.0
+   ],
+   [
+    0.9511974589110619,
+    400.0
+   ],
+   [
+    0.9550740823752532,
+    400.0
+   ],
+   [
+    0.9500747492374164,
+    400.0
+   ],
+   [
+    0.9571003828066063,
+    400.0
+   ],
+   [
+    0.9488502364533083,
+    400.0
+   ],
+   [
+    0.9507167204726712,
+    400.0
+   ],
+   [
+    0.9531441658326232,
+    400.0
+   ],
+   [
+    0.9546884589192388,
+    400.0
+   ],
+   [
+    0.9520141551319492,
+    400.0
+   ],
+   [
+    0.9512300599619544,
+    400.0
+   ],
+   [
+    0.9537989765915057,
+    400.0
+   ],
+   [
+    0.9555905746268449,
+    400.0
+   ],
+   [
+    0.9483127251590443,
+    400.0
+   ],
+   [
+    0.9559269173342766,
+    400.0
+   ],
+   [
+    0.9523396601754435,
+    400.0
+   ],
+   [
+    0.9490396129589962,
+    400.0
+   ],
+   [
+    0.9488549966264566,
+    400.0
+   ]
+  ]
+ },
+ "settings": {
+  "P": 128,
+  "ELITE": 16,
+  "roads_per_generation": 8,
+  "generations": 100,
+  "test_roads": 200
+ }
+}

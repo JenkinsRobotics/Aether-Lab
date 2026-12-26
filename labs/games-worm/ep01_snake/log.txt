@@ -1,0 +1,29 @@
+evolved worm wiring, capacitor, seed 0: best snake's mean food in training, generation 1 / 100 / 200: 2.6 / 35.2 / 38.6   (1115 s)
+evolved worm wiring, capacitor, seed 2: best snake's mean food in training, generation 1 / 100 / 200: 3.8 / 47.2 / 44.0   (1124 s)
+evolved worm wiring, instant, seed 1: best snake's mean food in training, generation 1 / 100 / 200: 12.4 / 46.9 / 45.1   (1145 s)
+evolved worm wiring, capacitor, seed 1: best snake's mean food in training, generation 1 / 100 / 200: 4.4 / 45.2 / 41.8   (1154 s)
+evolved worm wiring, instant, seed 0: best snake's mean food in training, generation 1 / 100 / 200: 3.4 / 44.4 / 46.9   (1169 s)
+evolved dense, capacitor, seed 0: best snake's mean food in training, generation 1 / 100 / 200: 2.1 / 36.8 / 40.2   (2285 s)
+evolved dense, capacitor, seed 1: best snake's mean food in training, generation 1 / 100 / 200: 2.2 / 37.0 / 42.4   (2305 s)
+evolved worm wiring, instant, seed 2: best snake's mean food in training, generation 1 / 100 / 200: 3.2 / 48.0 / 45.0   (2311 s)
+evolved dense, capacitor, seed 2: best snake's mean food in training, generation 1 / 100 / 200: 1.9 / 41.8 / 37.4   (2348 s)
+food eaten per game, 200 games the evolution never saw, real Universal neurons (board.py)
+  brain                        evo seed    mean  median  best  worst    moves  links   batched copy agrees
+  hand rule                           -    65.7      61   179     13     2983      -
+  worm wiring, capacitor              0    46.5      47    70     14     2490    136   200 of 200 games
+  worm wiring, capacitor              1    63.8      64   115     13     2792    134   200 of 200 games
+  worm wiring, capacitor              2    75.7      75   150      7     3451    132   200 of 200 games
+  worm wiring, instant                0    79.2      81   132     24     3490    135   200 of 200 games
+  worm wiring, instant                1    90.3      85   180     16     4098    132   200 of 200 games
+  worm wiring, instant                2    81.1      81   147     14     3636    128   200 of 200 games
+  dense, capacitor                    0    38.4      40    91      2     1660    333   200 of 200 games
+  dense, capacitor                    1    54.6      55    99      2     2736    343   200 of 200 games
+  dense, capacitor                    2    62.7      64   124      4     3566    341   200 of 200 games
+noise added to every sense (senses are 0 or 1); the best evolution seed of each brain; mean food per game
+  brain                         noise 0.0  noise 0.1  noise 0.2  noise 0.4
+  hand rule                          65.7       65.7       53.2        7.5
+  worm wiring, capacitor             75.7       35.6       12.3        3.1
+  worm wiring, instant               90.3       39.6       19.4        4.2
+  dense, capacitor                   62.7       11.1        5.5        2.4
+leak chosen by evolution, worm wiring, capacitor (time constant in ticks: neurons): 0.05: 9, 1.0: 7, 2.0: 1, 4.0: 1, 8.0: 1
+-> results.json

@@ -1,0 +1,2118 @@
+{
+ "episode 10": {
+  "T1 learn": {
+   "same": 6000,
+   "total": 6000,
+   "differ": 0,
+   "gap": 7.145395386487507e-13
+  },
+  "T2 away and back": {
+   "same": 14000,
+   "total": 14000,
+   "differ": 0,
+   "gap": 7.620570841027074e-13
+  },
+  "T3 worths dealt again": {
+   "same": 12000,
+   "total": 12000,
+   "differ": 0,
+   "gap": 8.824052599720744e-13
+  },
+  "T4 goal flips": {
+   "same": 8000,
+   "total": 8000,
+   "differ": 0,
+   "gap": 7.074341112911497e-13
+  },
+  "T5 corridor": {
+   "same": 1200,
+   "total": 1200,
+   "differ": 0,
+   "gap": 8.235634396669411e-13
+  }
+ },
+ "tictactoe": [
+  {
+   "arm": "cells",
+   "trainer": "random",
+   "seed": 0,
+   "same": 4775,
+   "total": 4775,
+   "first": null,
+   "test_same": 1841,
+   "test_total": 1841,
+   "gap": 5.666578317686799e-13,
+   "program": {
+    "random": {
+     "win": 60.0,
+     "draw": 6.5,
+     "loss": 33.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 13.0,
+     "loss": 87.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 60.0,
+     "draw": 6.5,
+     "loss": 33.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 13.0,
+     "loss": 87.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells",
+   "trainer": "random",
+   "seed": 1,
+   "same": 4684,
+   "total": 4684,
+   "first": null,
+   "test_same": 1784,
+   "test_total": 1784,
+   "gap": 6.430966870141219e-13,
+   "program": {
+    "random": {
+     "win": 66.5,
+     "draw": 3.5,
+     "loss": 30.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.0,
+     "loss": 100.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 66.5,
+     "draw": 3.5,
+     "loss": 30.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.0,
+     "loss": 100.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells",
+   "trainer": "random",
+   "seed": 2,
+   "same": 4851,
+   "total": 4851,
+   "first": null,
+   "test_same": 1883,
+   "test_total": 1883,
+   "gap": 4.736211423050918e-13,
+   "program": {
+    "random": {
+     "win": 52.0,
+     "draw": 15.5,
+     "loss": 32.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 19.0,
+     "loss": 81.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 52.0,
+     "draw": 15.5,
+     "loss": 32.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 19.0,
+     "loss": 81.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells",
+   "trainer": "perfect",
+   "seed": 0,
+   "same": 4378,
+   "total": 4378,
+   "first": null,
+   "test_same": 1769,
+   "test_total": 1769,
+   "gap": 2.005340338229189e-13,
+   "program": {
+    "random": {
+     "win": 42.0,
+     "draw": 13.0,
+     "loss": 45.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.5,
+     "loss": 99.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 42.0,
+     "draw": 13.0,
+     "loss": 45.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.5,
+     "loss": 99.5
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells",
+   "trainer": "perfect",
+   "seed": 1,
+   "same": 4474,
+   "total": 4474,
+   "first": null,
+   "test_same": 1830,
+   "test_total": 1830,
+   "gap": 2.4752422334017865e-13,
+   "program": {
+    "random": {
+     "win": 49.5,
+     "draw": 17.0,
+     "loss": 33.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 5.0,
+     "loss": 95.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 49.5,
+     "draw": 17.0,
+     "loss": 33.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 5.0,
+     "loss": 95.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells",
+   "trainer": "perfect",
+   "seed": 2,
+   "same": 4325,
+   "total": 4325,
+   "first": null,
+   "test_same": 1648,
+   "test_total": 1648,
+   "gap": 2.0505819264826641e-13,
+   "program": {
+    "random": {
+     "win": 54.5,
+     "draw": 8.5,
+     "loss": 37.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.0,
+     "loss": 100.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 54.5,
+     "draw": 8.5,
+     "loss": 37.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.0,
+     "loss": 100.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "lines",
+   "trainer": "random",
+   "seed": 0,
+   "same": 4499,
+   "total": 4499,
+   "first": null,
+   "test_same": 1841,
+   "test_total": 1841,
+   "gap": 2.6306734568493084e-13,
+   "program": {
+    "random": {
+     "win": 74.5,
+     "draw": 13.5,
+     "loss": 12.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 23.0,
+     "loss": 77.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 74.5,
+     "draw": 13.5,
+     "loss": 12.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 23.0,
+     "loss": 77.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "lines",
+   "trainer": "random",
+   "seed": 1,
+   "same": 4482,
+   "total": 4482,
+   "first": null,
+   "test_same": 1915,
+   "test_total": 1915,
+   "gap": 2.852162950262027e-13,
+   "program": {
+    "random": {
+     "win": 84.5,
+     "draw": 6.5,
+     "loss": 9.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 63.0,
+     "loss": 37.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 84.5,
+     "draw": 6.5,
+     "loss": 9.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 63.0,
+     "loss": 37.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "lines",
+   "trainer": "random",
+   "seed": 2,
+   "same": 4500,
+   "total": 4500,
+   "first": null,
+   "test_same": 1836,
+   "test_total": 1836,
+   "gap": 3.0703217746008704e-13,
+   "program": {
+    "random": {
+     "win": 84.0,
+     "draw": 6.0,
+     "loss": 10.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 34.0,
+     "loss": 66.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 84.0,
+     "draw": 6.0,
+     "loss": 10.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 34.0,
+     "loss": 66.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "lines",
+   "trainer": "perfect",
+   "seed": 0,
+   "same": 4869,
+   "total": 4869,
+   "first": null,
+   "test_same": 2039,
+   "test_total": 2039,
+   "gap": 3.6734504327284867e-13,
+   "program": {
+    "random": {
+     "win": 49.5,
+     "draw": 45.0,
+     "loss": 5.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 67.0,
+     "loss": 33.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 49.5,
+     "draw": 45.0,
+     "loss": 5.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 67.0,
+     "loss": 33.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "lines",
+   "trainer": "perfect",
+   "seed": 1,
+   "same": 5015,
+   "total": 5015,
+   "first": null,
+   "test_same": 2126,
+   "test_total": 2126,
+   "gap": 4.124756092238613e-13,
+   "program": {
+    "random": {
+     "win": 48.5,
+     "draw": 49.5,
+     "loss": 2.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 96.0,
+     "loss": 4.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 48.5,
+     "draw": 49.5,
+     "loss": 2.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 96.0,
+     "loss": 4.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "lines",
+   "trainer": "perfect",
+   "seed": 2,
+   "same": 5042,
+   "total": 5042,
+   "first": null,
+   "test_same": 2130,
+   "test_total": 2130,
+   "gap": 3.3920088959860095e-13,
+   "program": {
+    "random": {
+     "win": 51.0,
+     "draw": 45.0,
+     "loss": 4.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 95.0,
+     "loss": 5.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 51.0,
+     "draw": 45.0,
+     "loss": 4.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 95.0,
+     "loss": 5.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "board",
+   "trainer": "random",
+   "seed": 0,
+   "same": 4708,
+   "total": 4708,
+   "first": null,
+   "test_same": 1808,
+   "test_total": 1808,
+   "gap": 9.661715871800425e-13,
+   "program": {
+    "random": {
+     "win": 74.0,
+     "draw": 9.0,
+     "loss": 17.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 25.0,
+     "loss": 75.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 74.0,
+     "draw": 9.0,
+     "loss": 17.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 25.0,
+     "loss": 75.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "board",
+   "trainer": "random",
+   "seed": 1,
+   "same": 4652,
+   "total": 4652,
+   "first": null,
+   "test_same": 1860,
+   "test_total": 1860,
+   "gap": 8.740785872873857e-13,
+   "program": {
+    "random": {
+     "win": 68.0,
+     "draw": 15.0,
+     "loss": 17.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 27.0,
+     "loss": 73.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 68.0,
+     "draw": 15.0,
+     "loss": 17.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 27.0,
+     "loss": 73.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "board",
+   "trainer": "random",
+   "seed": 2,
+   "same": 1802,
+   "total": 4738,
+   "first": 1140,
+   "test_same": 379,
+   "test_total": 1818,
+   "gap": 1.272500000000451,
+   "program": {
+    "random": {
+     "win": 68.5,
+     "draw": 9.5,
+     "loss": 22.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 22.0,
+     "loss": 78.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 82.5,
+     "draw": 7.0,
+     "loss": 10.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 11.0,
+     "loss": 89.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "board",
+   "trainer": "perfect",
+   "seed": 0,
+   "same": 4724,
+   "total": 4724,
+   "first": null,
+   "test_same": 1986,
+   "test_total": 1986,
+   "gap": 7.002731727823175e-13,
+   "program": {
+    "random": {
+     "win": 60.5,
+     "draw": 16.5,
+     "loss": 23.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 64.5,
+     "loss": 35.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 60.5,
+     "draw": 16.5,
+     "loss": 23.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 64.5,
+     "loss": 35.5
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "board",
+   "trainer": "perfect",
+   "seed": 1,
+   "same": 1695,
+   "total": 4647,
+   "first": 1157,
+   "test_same": 313,
+   "test_total": 1987,
+   "gap": 0.875,
+   "program": {
+    "random": {
+     "win": 61.5,
+     "draw": 16.5,
+     "loss": 22.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 33.0,
+     "loss": 67.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 60.5,
+     "draw": 18.0,
+     "loss": 21.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 57.0,
+     "loss": 43.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "board",
+   "trainer": "perfect",
+   "seed": 2,
+   "same": 2648,
+   "total": 4697,
+   "first": 2260,
+   "test_same": 347,
+   "test_total": 1968,
+   "gap": 0.7500000000001368,
+   "program": {
+    "random": {
+     "win": 51.0,
+     "draw": 15.5,
+     "loss": 33.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 54.5,
+     "loss": 45.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 50.0,
+     "draw": 19.5,
+     "loss": 30.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 59.0,
+     "loss": 41.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines",
+   "trainer": "random",
+   "seed": 0,
+   "same": 4490,
+   "total": 4490,
+   "first": null,
+   "test_same": 1819,
+   "test_total": 1819,
+   "gap": 2.702282841937631e-13,
+   "program": {
+    "random": {
+     "win": 85.5,
+     "draw": 5.0,
+     "loss": 9.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 60.0,
+     "loss": 40.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 85.5,
+     "draw": 5.0,
+     "loss": 9.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 60.0,
+     "loss": 40.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines",
+   "trainer": "random",
+   "seed": 1,
+   "same": 4553,
+   "total": 4553,
+   "first": null,
+   "test_same": 1797,
+   "test_total": 1797,
+   "gap": 2.310374114244951e-13,
+   "program": {
+    "random": {
+     "win": 82.0,
+     "draw": 6.5,
+     "loss": 11.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 52.0,
+     "loss": 48.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 82.0,
+     "draw": 6.5,
+     "loss": 11.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 52.0,
+     "loss": 48.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines",
+   "trainer": "random",
+   "seed": 2,
+   "same": 4550,
+   "total": 4550,
+   "first": null,
+   "test_same": 1852,
+   "test_total": 1852,
+   "gap": 2.2737367544323206e-13,
+   "program": {
+    "random": {
+     "win": 88.0,
+     "draw": 8.0,
+     "loss": 4.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 59.0,
+     "loss": 41.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 88.0,
+     "draw": 8.0,
+     "loss": 4.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 59.0,
+     "loss": 41.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines",
+   "trainer": "perfect",
+   "seed": 0,
+   "same": 4818,
+   "total": 4818,
+   "first": null,
+   "test_same": 1969,
+   "test_total": 1969,
+   "gap": 2.046696145896476e-13,
+   "program": {
+    "random": {
+     "win": 36.0,
+     "draw": 51.5,
+     "loss": 12.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 49.0,
+     "loss": 51.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 36.0,
+     "draw": 51.5,
+     "loss": 12.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 49.0,
+     "loss": 51.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines",
+   "trainer": "perfect",
+   "seed": 1,
+   "same": 4803,
+   "total": 4803,
+   "first": null,
+   "test_same": 2067,
+   "test_total": 2067,
+   "gap": 1.969813201441184e-13,
+   "program": {
+    "random": {
+     "win": 38.5,
+     "draw": 51.5,
+     "loss": 10.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 71.0,
+     "loss": 29.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 38.5,
+     "draw": 51.5,
+     "loss": 10.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 71.0,
+     "loss": 29.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines",
+   "trainer": "perfect",
+   "seed": 2,
+   "same": 4848,
+   "total": 4848,
+   "first": null,
+   "test_same": 2044,
+   "test_total": 2044,
+   "gap": 2.049471703458039e-13,
+   "program": {
+    "random": {
+     "win": 50.5,
+     "draw": 42.5,
+     "loss": 7.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 78.5,
+     "loss": 21.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 50.5,
+     "draw": 42.5,
+     "loss": 7.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 78.5,
+     "loss": 21.5
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines + board",
+   "trainer": "random",
+   "seed": 0,
+   "same": 4526,
+   "total": 4526,
+   "first": null,
+   "test_same": 1826,
+   "test_total": 1826,
+   "gap": 2.0589085991673528e-13,
+   "program": {
+    "random": {
+     "win": 82.0,
+     "draw": 11.5,
+     "loss": 6.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 52.5,
+     "loss": 47.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 82.0,
+     "draw": 11.5,
+     "loss": 6.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 52.5,
+     "loss": 47.5
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines + board",
+   "trainer": "random",
+   "seed": 1,
+   "same": 4498,
+   "total": 4498,
+   "first": null,
+   "test_same": 1926,
+   "test_total": 1926,
+   "gap": 2.6353919047039653e-13,
+   "program": {
+    "random": {
+     "win": 90.5,
+     "draw": 8.0,
+     "loss": 1.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 85.5,
+     "loss": 14.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 90.5,
+     "draw": 8.0,
+     "loss": 1.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 85.5,
+     "loss": 14.5
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines + board",
+   "trainer": "random",
+   "seed": 2,
+   "same": 4567,
+   "total": 4567,
+   "first": null,
+   "test_same": 1622,
+   "test_total": 1622,
+   "gap": 2.2296053892034706e-13,
+   "program": {
+    "random": {
+     "win": 76.0,
+     "draw": 12.5,
+     "loss": 11.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 8.5,
+     "loss": 91.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 76.0,
+     "draw": 12.5,
+     "loss": 11.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 8.5,
+     "loss": 91.5
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines + board",
+   "trainer": "perfect",
+   "seed": 0,
+   "same": 4941,
+   "total": 4941,
+   "first": null,
+   "test_same": 2092,
+   "test_total": 2092,
+   "gap": 2.1782575743145571e-13,
+   "program": {
+    "random": {
+     "win": 56.0,
+     "draw": 41.0,
+     "loss": 3.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 85.0,
+     "loss": 15.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 56.0,
+     "draw": 41.0,
+     "loss": 3.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 85.0,
+     "loss": 15.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines + board",
+   "trainer": "perfect",
+   "seed": 1,
+   "same": 4848,
+   "total": 4848,
+   "first": null,
+   "test_same": 2033,
+   "test_total": 2033,
+   "gap": 2.4905858625468014e-13,
+   "program": {
+    "random": {
+     "win": 39.0,
+     "draw": 47.5,
+     "loss": 13.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 62.5,
+     "loss": 37.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 39.0,
+     "draw": 47.5,
+     "loss": 13.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 62.5,
+     "loss": 37.5
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells + lines + board",
+   "trainer": "perfect",
+   "seed": 2,
+   "same": 4890,
+   "total": 4890,
+   "first": null,
+   "test_same": 2072,
+   "test_total": 2072,
+   "gap": 2.0872192862952943e-13,
+   "program": {
+    "random": {
+     "win": 51.0,
+     "draw": 41.0,
+     "loss": 8.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 83.0,
+     "loss": 17.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 51.0,
+     "draw": 41.0,
+     "loss": 8.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 83.0,
+     "loss": 17.0
+    }
+   },
+   "pairs": [
+    0,
+    0
+   ]
+  },
+  {
+   "arm": "cells, grows its own pairs",
+   "trainer": "random",
+   "seed": 0,
+   "same": 4620,
+   "total": 4620,
+   "first": null,
+   "test_same": 1694,
+   "test_total": 1694,
+   "gap": 2.782912789101033e-13,
+   "program": {
+    "random": {
+     "win": 68.0,
+     "draw": 0.5,
+     "loss": 31.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.0,
+     "loss": 100.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 68.0,
+     "draw": 0.5,
+     "loss": 31.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.0,
+     "loss": 100.0
+    }
+   },
+   "pairs": [
+    324,
+    324
+   ]
+  },
+  {
+   "arm": "cells, grows its own pairs",
+   "trainer": "random",
+   "seed": 1,
+   "same": 4586,
+   "total": 4586,
+   "first": null,
+   "test_same": 1715,
+   "test_total": 1715,
+   "gap": 1.8418599978531347e-13,
+   "program": {
+    "random": {
+     "win": 75.5,
+     "draw": 1.5,
+     "loss": 23.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 10.0,
+     "loss": 90.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 75.5,
+     "draw": 1.5,
+     "loss": 23.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 10.0,
+     "loss": 90.0
+    }
+   },
+   "pairs": [
+    324,
+    324
+   ]
+  },
+  {
+   "arm": "cells, grows its own pairs",
+   "trainer": "random",
+   "seed": 2,
+   "same": 4622,
+   "total": 4622,
+   "first": null,
+   "test_same": 1677,
+   "test_total": 1677,
+   "gap": 1.8307230731373636e-13,
+   "program": {
+    "random": {
+     "win": 62.5,
+     "draw": 1.0,
+     "loss": 36.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.0,
+     "loss": 100.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 62.5,
+     "draw": 1.0,
+     "loss": 36.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.0,
+     "loss": 100.0
+    }
+   },
+   "pairs": [
+    324,
+    324
+   ]
+  },
+  {
+   "arm": "cells, grows its own pairs",
+   "trainer": "perfect",
+   "seed": 0,
+   "same": 4382,
+   "total": 4382,
+   "first": null,
+   "test_same": 1970,
+   "test_total": 1970,
+   "gap": 3.0299374120801303e-13,
+   "program": {
+    "random": {
+     "win": 35.0,
+     "draw": 30.0,
+     "loss": 35.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 53.0,
+     "loss": 47.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 35.0,
+     "draw": 30.0,
+     "loss": 35.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 53.0,
+     "loss": 47.0
+    }
+   },
+   "pairs": [
+    18,
+    18
+   ]
+  },
+  {
+   "arm": "cells, grows its own pairs",
+   "trainer": "perfect",
+   "seed": 1,
+   "same": 4487,
+   "total": 4487,
+   "first": null,
+   "test_same": 1866,
+   "test_total": 1866,
+   "gap": 3.7711500588955005e-13,
+   "program": {
+    "random": {
+     "win": 37.5,
+     "draw": 21.5,
+     "loss": 41.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 28.0,
+     "loss": 72.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 37.5,
+     "draw": 21.5,
+     "loss": 41.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 28.0,
+     "loss": 72.0
+    }
+   },
+   "pairs": [
+    12,
+    12
+   ]
+  },
+  {
+   "arm": "cells, grows its own pairs",
+   "trainer": "perfect",
+   "seed": 2,
+   "same": 4426,
+   "total": 4426,
+   "first": null,
+   "test_same": 1905,
+   "test_total": 1905,
+   "gap": 2.7805535651737046e-13,
+   "program": {
+    "random": {
+     "win": 47.5,
+     "draw": 11.0,
+     "loss": 41.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 31.5,
+     "loss": 68.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 47.5,
+     "draw": 11.0,
+     "loss": 41.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 31.5,
+     "loss": 68.5
+    }
+   },
+   "pairs": [
+    17,
+    17
+   ]
+  },
+  {
+   "arm": "cells, grows to triples",
+   "trainer": "random",
+   "seed": 0,
+   "same": 4601,
+   "total": 4601,
+   "first": null,
+   "test_same": 1697,
+   "test_total": 1697,
+   "gap": 2.4702462297909733e-13,
+   "program": {
+    "random": {
+     "win": 85.5,
+     "draw": 1.5,
+     "loss": 13.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.5,
+     "loss": 99.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 85.5,
+     "draw": 1.5,
+     "loss": 13.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 0.5,
+     "loss": 99.5
+    }
+   },
+   "pairs": [
+    2572,
+    2572
+   ]
+  },
+  {
+   "arm": "cells, grows to triples",
+   "trainer": "random",
+   "seed": 1,
+   "same": 4554,
+   "total": 4554,
+   "first": null,
+   "test_same": 1763,
+   "test_total": 1763,
+   "gap": 1.6121132206947664e-13,
+   "program": {
+    "random": {
+     "win": 78.5,
+     "draw": 3.0,
+     "loss": 18.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 18.5,
+     "loss": 81.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 78.5,
+     "draw": 3.0,
+     "loss": 18.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 18.5,
+     "loss": 81.5
+    }
+   },
+   "pairs": [
+    2558,
+    2558
+   ]
+  },
+  {
+   "arm": "cells, grows to triples",
+   "trainer": "random",
+   "seed": 2,
+   "same": 4563,
+   "total": 4563,
+   "first": null,
+   "test_same": 1711,
+   "test_total": 1711,
+   "gap": 1.7189027978758986e-13,
+   "program": {
+    "random": {
+     "win": 74.0,
+     "draw": 4.5,
+     "loss": 21.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 3.0,
+     "loss": 97.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 74.0,
+     "draw": 4.5,
+     "loss": 21.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 3.0,
+     "loss": 97.0
+    }
+   },
+   "pairs": [
+    2580,
+    2580
+   ]
+  },
+  {
+   "arm": "cells, grows to triples",
+   "trainer": "perfect",
+   "seed": 0,
+   "same": 4418,
+   "total": 4418,
+   "first": null,
+   "test_same": 1928,
+   "test_total": 1928,
+   "gap": 2.2551405187698492e-13,
+   "program": {
+    "random": {
+     "win": 41.5,
+     "draw": 23.0,
+     "loss": 35.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 43.5,
+     "loss": 56.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 41.5,
+     "draw": 23.0,
+     "loss": 35.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 43.5,
+     "loss": 56.5
+    }
+   },
+   "pairs": [
+    30,
+    30
+   ]
+  },
+  {
+   "arm": "cells, grows to triples",
+   "trainer": "perfect",
+   "seed": 1,
+   "same": 4487,
+   "total": 4487,
+   "first": null,
+   "test_same": 1866,
+   "test_total": 1866,
+   "gap": 3.7711500588955005e-13,
+   "program": {
+    "random": {
+     "win": 37.5,
+     "draw": 21.5,
+     "loss": 41.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 28.0,
+     "loss": 72.0
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 37.5,
+     "draw": 21.5,
+     "loss": 41.0
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 28.0,
+     "loss": 72.0
+    }
+   },
+   "pairs": [
+    12,
+    12
+   ]
+  },
+  {
+   "arm": "cells, grows to triples",
+   "trainer": "perfect",
+   "seed": 2,
+   "same": 4431,
+   "total": 4431,
+   "first": null,
+   "test_same": 1972,
+   "test_total": 1972,
+   "gap": 2.9054536554440347e-13,
+   "program": {
+    "random": {
+     "win": 31.0,
+     "draw": 41.5,
+     "loss": 27.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 42.5,
+     "loss": 57.5
+    }
+   },
+   "wired": {
+    "random": {
+     "win": 31.0,
+     "draw": 41.5,
+     "loss": 27.5
+    },
+    "perfect": {
+     "win": 0.0,
+     "draw": 42.5,
+     "loss": 57.5
+    }
+   },
+   "pairs": [
+    29,
+    29
+   ]
+  }
+ ],
+ "drive": [
+  {
+   "arm": "level 1 only",
+   "seed": 0,
+   "same": 2708,
+   "total": 2708,
+   "first": null,
+   "gap": 2.965183654168868e-12,
+   "program": [
+    25.0,
+    73.0,
+    23.0,
+    21.0,
+    14.0,
+    43.0,
+    29.0,
+    359.0,
+    41.0,
+    74.0,
+    13.0,
+    56.0,
+    14.0,
+    66.0,
+    12.0,
+    209.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ],
+   "wired": [
+    25.0,
+    73.0,
+    23.0,
+    21.0,
+    14.0,
+    43.0,
+    29.0,
+    359.0,
+    41.0,
+    74.0,
+    13.0,
+    56.0,
+    14.0,
+    66.0,
+    12.0,
+    209.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ]
+  },
+  {
+   "arm": "level 1 only",
+   "seed": 1,
+   "same": 4261,
+   "total": 4261,
+   "first": null,
+   "gap": 1.6724399642953358e-12,
+   "program": [
+    23.0,
+    22.0,
+    18.0,
+    9.0,
+    21.0,
+    10.0,
+    71.0,
+    70.0,
+    20.0,
+    400.0,
+    400.0,
+    351.0,
+    400.0,
+    15.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ],
+   "wired": [
+    23.0,
+    22.0,
+    18.0,
+    9.0,
+    21.0,
+    10.0,
+    71.0,
+    70.0,
+    20.0,
+    400.0,
+    400.0,
+    351.0,
+    400.0,
+    15.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ]
+  },
+  {
+   "arm": "level 1 only",
+   "seed": 2,
+   "same": 6119,
+   "total": 6119,
+   "first": null,
+   "gap": 1.1519674103510624e-12,
+   "program": [
+    29.0,
+    16.0,
+    29.0,
+    13.0,
+    7.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ],
+   "wired": [
+    29.0,
+    16.0,
+    29.0,
+    13.0,
+    7.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ]
+  },
+  {
+   "arm": "all pairs",
+   "seed": 0,
+   "same": 4937,
+   "total": 4937,
+   "first": null,
+   "gap": 1.4344081478157023e-12,
+   "program": [
+    29.0,
+    159.0,
+    11.0,
+    15.0,
+    23.0,
+    14.0,
+    400.0,
+    16.0,
+    229.0,
+    12.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ],
+   "wired": [
+    29.0,
+    159.0,
+    11.0,
+    15.0,
+    23.0,
+    14.0,
+    400.0,
+    16.0,
+    229.0,
+    12.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ]
+  },
+  {
+   "arm": "all pairs",
+   "seed": 1,
+   "same": 6495,
+   "total": 6495,
+   "first": null,
+   "gap": 6.197264923457624e-13,
+   "program": [
+    23.0,
+    32.0,
+    10.0,
+    6.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ],
+   "wired": [
+    23.0,
+    32.0,
+    10.0,
+    6.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ]
+  },
+  {
+   "arm": "all pairs",
+   "seed": 2,
+   "same": 5006,
+   "total": 5006,
+   "first": null,
+   "gap": 1.2594369991347776e-12,
+   "program": [
+    33.0,
+    14.0,
+    44.0,
+    10.0,
+    10.0,
+    11.0,
+    7.0,
+    49.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ],
+   "wired": [
+    33.0,
+    14.0,
+    44.0,
+    10.0,
+    10.0,
+    11.0,
+    7.0,
+    49.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0,
+    400.0
+   ]
+  }
+ ],
+ "cost": {
+  "2": {
+   "comparator": [
+    10,
+    26
+   ],
+   "value, took, now (per option row)": [
+    22,
+    108
+   ],
+   "sum, memory, surprise, goal": [
+    10,
+    26
+   ],
+   "trace (per cue row)": [
+    1,
+    10
+   ]
+  },
+  "5": {
+   "comparator": [
+    49,
+    172
+   ],
+   "value, took, now (per option row)": [
+    22,
+    108
+   ],
+   "sum, memory, surprise, goal": [
+    10,
+    38
+   ],
+   "trace (per cue row)": [
+    1,
+    10
+   ]
+  },
+  "9": {
+   "comparator": [
+    101,
+    372
+   ],
+   "value, took, now (per option row)": [
+    22,
+    108
+   ],
+   "sum, memory, surprise, goal": [
+    10,
+    54
+   ],
+   "trace (per cue row)": [
+    1,
+    10
+   ]
+  }
+ },
+ "comparators": {
+  "2": {
+   "linear": [
+    10,
+    26,
+    4
+   ],
+   "pairwise": [
+    14,
+    30,
+    5
+   ]
+  },
+  "5": {
+   "linear": [
+    49,
+    172,
+    8
+   ],
+   "pairwise": [
+    125,
+    300,
+    5
+   ]
+  },
+  "9": {
+   "linear": [
+    101,
+    372,
+    10
+   ],
+   "pairwise": [
+    441,
+    1080,
+    5
+   ]
+  },
+  "16": {
+   "linear": [
+    192,
+    718,
+    10
+   ],
+   "pairwise": [
+    1456,
+    3600,
+    5
+   ]
+  },
+  "32": {
+   "linear": [
+    400,
+    1550,
+    12
+   ],
+   "pairwise": [
+    5984,
+    14880,
+    5
+   ]
+  },
+  "64": {
+   "linear": [
+    816,
+    3278,
+    14
+   ],
+   "pairwise": [
+    24256,
+    60480,
+    5
+   ]
+  }
+ }
+}

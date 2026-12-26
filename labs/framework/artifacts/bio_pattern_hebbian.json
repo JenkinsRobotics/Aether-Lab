@@ -1,0 +1,94 @@
+{
+ "protocol": "A  8-input array, the 4 targets of bio_pattern_learn.py, t = 0: every resonator x 256 patterns x 6 rhythms.\n  B  64-input array, 50 random patterns stored (half the inputs on), 50 resonators. Cues: each stored pattern with\n     0 / 1 / 2 / 4 bits flipped at the ring rhythm, and with 0 bits flipped at a wrong rhythm (4.5 ms). Tolerance\n     t = 0, 1, 2. Measured: hits (its own resonator fires) and false alarms (any other resonator fires).",
+ "C": 13.100952561944723,
+ "A": {
+  "11011001": {
+   "synapses": "++-++--+",
+   "fires_on_its_ring": true,
+   "wrong_cases_fired": 0
+  },
+  "10100110": {
+   "synapses": "+-+--++-",
+   "fires_on_its_ring": true,
+   "wrong_cases_fired": 0
+  },
+  "11110000": {
+   "synapses": "++++----",
+   "fires_on_its_ring": true,
+   "wrong_cases_fired": 0
+  },
+  "00111011": {
+   "synapses": "--+++-++",
+   "fires_on_its_ring": true,
+   "wrong_cases_fired": 0
+  }
+ },
+ "B": {
+  "tolerance 0": {
+   "exact": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong rhythm": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 1": {
+   "exact": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong rhythm": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  },
+  "tolerance 2": {
+   "exact": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "1 bit off": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "2 bits off": {
+    "hit": 1.0,
+    "false_alarm": 0.0
+   },
+   "4 bits off": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   },
+   "exact, wrong rhythm": {
+    "hit": 0.0,
+    "false_alarm": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,199 @@
+evolved by the Rust engine: {'generations': 1500, 'population': 128, 'kept': 16, 'games': 8, 'move_cap': 1500}
+TRAINING - the best snake's mean moves lived in its 8 training games (of at most 1,500), by generation
+  memory, instant, seed 0      gen 1: 265  gen 10: 315  gen 50: 388  gen 100: 384  gen 250: 389  gen 500: 407  gen 750: 409  gen 1000: 420  gen 1250: 404  gen 1500: 397   best of any generation: 440   mean of the last 100: 403
+  memory, instant, seed 1      gen 1: 275  gen 10: 344  gen 50: 382  gen 100: 395  gen 250: 389  gen 500: 396  gen 750: 399  gen 1000: 399  gen 1250: 430  gen 1500: 399   best of any generation: 446   mean of the last 100: 400
+  memory, instant, seed 2      gen 1: 247  gen 10: 309  gen 50: 392  gen 100: 399  gen 250: 402  gen 500: 408  gen 750: 407  gen 1000: 400  gen 1250: 403  gen 1500: 399   best of any generation: 456   mean of the last 100: 402
+  memory, capacitor, seed 0    gen 1: 272  gen 10: 289  gen 50: 378  gen 100: 393  gen 250: 399  gen 500: 399  gen 750: 399  gen 1000: 399  gen 1250: 399  gen 1500: 399   best of any generation: 444   mean of the last 100: 402
+  memory, capacitor, seed 1    gen 1: 282  gen 10: 286  gen 50: 397  gen 100: 389  gen 250: 416  gen 500: 398  gen 750: 399  gen 1000: 392  gen 1250: 399  gen 1500: 399   best of any generation: 447   mean of the last 100: 399
+  memory, capacitor, seed 2    gen 1: 224  gen 10: 322  gen 50: 379  gen 100: 399  gen 250: 396  gen 500: 392  gen 750: 399  gen 1000: 399  gen 1250: 399  gen 1500: 399   best of any generation: 438   mean of the last 100: 401
+  fixed, instant, seed 0       gen 1: 286  gen 10: 372  gen 50: 389  gen 100: 399  gen 250: 415  gen 500: 417  gen 750: 396  gen 1000: 399  gen 1250: 399  gen 1500: 399   best of any generation: 451   mean of the last 100: 401
+  fixed, instant, seed 1       gen 1: 296  gen 10: 357  gen 50: 399  gen 100: 410  gen 250: 401  gen 500: 403  gen 750: 399  gen 1000: 399  gen 1250: 399  gen 1500: 399   best of any generation: 458   mean of the last 100: 398
+  fixed, instant, seed 2       gen 1: 262  gen 10: 291  gen 50: 373  gen 100: 392  gen 250: 420  gen 500: 399  gen 750: 399  gen 1000: 399  gen 1250: 403  gen 1500: 399   best of any generation: 457   mean of the last 100: 401
+SELF-CHECK - the batched copy against the real neuron, 24 games of 1,500 moves each
+  memory, instant      random           24 of 24 games: the same moves lived (195 on average, food 0, drinks 0, poison 0, bites 73)
+  memory, capacitor    random           24 of 24 games: the same moves lived (148 on average, food 0, drinks 0, poison 0, bites 35)
+  fixed, instant       random           24 of 24 games: the same moves lived (220 on average, food 1, drinks 4, poison 0, bites 49)
+  memory, instant      saved, seed 0    24 of 24 games: the same moves lived (382 on average, food 0, drinks 2, poison 3, bites 6)
+  memory, capacitor    saved, seed 0    24 of 24 games: the same moves lived (388 on average, food 0, drinks 0, poison 2, bites 2)
+  fixed, instant       saved, seed 0    24 of 24 games: the same moves lived (392 on average, food 0, drinks 0, poison 0, bites 2)
+self-check passed: play_batched = play_real, game for game
+per game, mean of 200 games the evolution never saw (at most 6000 moves), real Universal neurons
+  brain                                    seed moves lived  reserve   food  bonus  poison  drinks  bites  bumps  alive   remembered at the end: food / bonus / poison / predator / pond   batched copy agrees
+  (reserve = mean of min(energy, water) over the life; bites and bumps per 1,000 moves lived; alive = games still alive at the last move)
+  hand player, follows its needs (is told everything)    -        2719     75.6   15.9   12.4    0.33    27.4    2.9   11.2      5   +0.79 / +0.99 / -0.26 / -0.66 / +0.78   -
+      1 GOAL FOLLOWS NEED   need-following score +1.06   from 198 lives that had both eaten food and drunk
+          energy - water below -30 (hungry)   closing in on the pond  16.3%   on the food  57.0%      26091 moves in 196 lives
+          energy - water -30 to -10           closing in on the pond  16.2%   on the food  73.1%     138187 moves in 198 lives
+          energy - water -10 to 10            closing in on the pond  49.6%   on the food  66.3%     230238 moves in 198 lives
+          energy - water 10 to 30             closing in on the pond  97.5%   on the food  43.5%      79032 moves in 197 lives
+          energy - water above 30 (thirsty)   closing in on the pond  99.2%   on the food  33.8%      36681 moves in 183 lives
+      1b NEED SET BY HAND at move 300: score +0.70   made thirsty: pond  99.3%  food  22.3%, a drink first in 196, a meal first in 3   made hungry: pond  44.9%  food  37.5%, a drink first in 8, a meal first in 171   (of 199 lives alive at that move)
+      1b NEED SET BY HAND at move 900: score +0.69   made thirsty: pond  97.7%  food  20.9%, a drink first in 170, a meal first in 8   made hungry: pond  46.3%  food  38.2%, a drink first in 9, a meal first in 145   (of 180 lives alive at that move)
+      2 PERSONALITY         152 of 200 lives lasted 1500 moves; twin games: 60 of 100 games had both plays last 1500 moves (150 plays in all); the two plays were on different cells at move 200 in 100 games
+          boldness (mean distance to the predator): moves 300-900 against 900-1,500 across lives r = +0.40   mean   21.0 /   21.0   spread (sd / mean) 0.14 / 0.16
+                   twins: same game, two histories, moves 900-1,500 r = +0.67 (moves 300-900 r = +0.72);   within one play, 300-900 against 900-1,500 r = +0.34
+          roaming  (distinct cells visited): moves 300-900 against 900-1,500 across lives r = +0.08   mean  425.7 /  433.8   spread (sd / mean) 0.10 / 0.10
+                   twins: same game, two histories, moves 900-1,500 r = +0.44 (moves 300-900 r = +0.29);   within one play, 300-900 against 900-1,500 r = -0.03
+      3 AFTER THE FIRST POISON closing in on the poison in moves e+45 .. e+195:  49.9%   same moves in lives that had not met it:  49.9%   (47 of 47 first meetings had such lives; 5769 matched windows)
+      3 AFTER THE FIRST FOOD   closing in on the food in moves e+45 .. e+195:  64.7%   same moves in lives that had not met it:  48.4%   (196 of 197 first meetings had such lives; 2150 matched windows)
+  clock player, ignores its needs (is told everything)    -         688     57.8    4.1    1.6    0.06    49.1    6.7    3.1      0   +0.25 / +0.76 / -0.06 / -0.43 / -0.06   -
+      1 GOAL FOLLOWS NEED   need-following score +0.69   from 159 lives that had both eaten food and drunk
+          energy - water below -30 (hungry)   closing in on the pond  37.1%   on the food  51.6%      39757 moves in 159 lives
+          energy - water -30 to -10           closing in on the pond  47.6%   on the food  51.1%       8931 moves in 142 lives
+          energy - water -10 to 10            closing in on the pond  57.8%   on the food  63.0%       4504 moves in  81 lives
+          energy - water 10 to 30             closing in on the pond  65.4%   on the food  81.4%      39482 moves in 158 lives
+          energy - water above 30 (thirsty)   closing in on the pond  99.7%   on the food  44.9%       1457 moves in  34 lives
+      1b NEED SET BY HAND at move 300: score +0.00   made thirsty: pond  99.8%  food  29.8%, a drink first in 126, a meal first in 30   made hungry: pond  99.8%  food  30.1%, a drink first in 115, a meal first in 30   (of 159 lives alive at that move)
+      1b NEED SET BY HAND at move 900: score -0.00   made thirsty: pond  98.3%  food  43.0%, a drink first in 41, a meal first in 9   made hungry: pond  98.7%  food  43.2%, a drink first in 39, a meal first in 9   (of 52 lives alive at that move)
+      2 PERSONALITY         13 of 200 lives lasted 1500 moves; twin games: 5 of 100 games had both plays last 1500 moves (14 plays in all); the two plays were on different cells at move 200 in 99 games
+          boldness (mean distance to the predator): moves 300-900 against 900-1,500 across lives r = +0.14   mean   22.1 /   20.5   spread (sd / mean) 0.16 / 0.15
+                   twins: same game, two histories, moves 900-1,500 r = +0.97 (moves 300-900 r = +0.40);   within one play, 300-900 against 900-1,500 r = -0.29
+          roaming  (distinct cells visited): moves 300-900 against 900-1,500 across lives r = +0.27   mean  384.3 /  389.2   spread (sd / mean) 0.04 / 0.09
+                   twins: same game, two histories, moves 900-1,500 r = +0.83 (moves 300-900 r = +0.72);   within one play, 300-900 against 900-1,500 r = -0.26
+      3 AFTER THE FIRST POISON closing in on the poison in moves e+45 .. e+195:  49.9%   same moves in lives that had not met it:  48.4%   (6 of 6 first meetings had such lives; 485 matched windows)
+      3 AFTER THE FIRST FOOD   closing in on the food in moves e+45 .. e+195:  70.2%   same moves in lives that had not met it:  62.1%   (10 of 147 first meetings had such lives; 31 matched windows)
+  memory, instant                             0         376     50.2    0.1    0.1    0.09     0.1    0.7    2.8      0   +0.04 / +0.05 / -0.06 / -0.07 / +0.09   200 of 200
+      1 GOAL FOLLOWS NEED   need-following score     -   from 0 lives that had both eaten food and drunk
+          energy - water below -30 (hungry)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -30 to -10           closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -10 to 10            closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water 10 to 30             closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water above 30 (thirsty)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+      1b NEED SET BY HAND at move 300: score -0.01   made thirsty: pond  52.2%  food  53.6%, a drink first in 3, a meal first in 4   made hungry: pond  53.2%  food  53.8%, a drink first in 5, a meal first in 2   (of 184 lives alive at that move)
+      1b NEED SET BY HAND at move 900: score     -   made thirsty: pond     -%  food     -%, a drink first in 0, a meal first in 0   made hungry: pond     -%  food     -%, a drink first in 0, a meal first in 0   (of 0 lives alive at that move)
+      2 PERSONALITY         0 of 200 lives lasted 1500 moves; twin games: 0 of 100 games had both plays last 1500 moves (0 plays in all); the two plays were on different cells at move 200 in 100 games
+          boldness: fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+          roaming : fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+      3 AFTER THE FIRST POISON closing in on the poison in moves e+45 .. e+195:  46.0%   same moves in lives that had not met it:  48.7%   (4 of 4 first meetings had such lives; 716 matched windows)
+      3 AFTER THE FIRST FOOD   closing in on the food in moves e+45 .. e+195:  47.6%   same moves in lives that had not met it:  50.4%   (7 of 7 first meetings had such lives; 1203 matched windows)
+  memory, instant                             1         393     49.7    0.0    0.0    0.01     0.0    0.2    0.2      0   +0.01 / +0.00 / -0.01 / -0.04 / +0.00   200 of 200
+      1 GOAL FOLLOWS NEED   need-following score     -   from 0 lives that had both eaten food and drunk
+          energy - water below -30 (hungry)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -30 to -10           closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -10 to 10            closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water 10 to 30             closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water above 30 (thirsty)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+      1b NEED SET BY HAND at move 300: score +0.02   made thirsty: pond  49.2%  food  47.1%, a drink first in 2, a meal first in 2   made hungry: pond  50.3%  food  50.1%, a drink first in 0, a meal first in 0   (of 197 lives alive at that move)
+      1b NEED SET BY HAND at move 900: score     -   made thirsty: pond     -%  food     -%, a drink first in 0, a meal first in 0   made hungry: pond     -%  food     -%, a drink first in 0, a meal first in 0   (of 0 lives alive at that move)
+      2 PERSONALITY         0 of 200 lives lasted 1500 moves; twin games: 0 of 100 games had both plays last 1500 moves (0 plays in all); the two plays were on different cells at move 200 in 100 games
+          boldness: fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+          roaming : fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+      3 AFTER THE FIRST POISON closing in on the poison in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+      3 AFTER THE FIRST FOOD   closing in on the food in moves e+45 .. e+195:  51.0%   same moves in lives that had not met it:  51.1%   (1 of 1 first meetings had such lives; 186 matched windows)
+  memory, instant                             2         389     50.1    0.0    0.0    0.01     0.0    0.3    0.5      0   +0.00 / +0.00 / -0.01 / -0.05 / +0.00   200 of 200
+      1 GOAL FOLLOWS NEED   need-following score     -   from 0 lives that had both eaten food and drunk
+          energy - water below -30 (hungry)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -30 to -10           closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -10 to 10            closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water 10 to 30             closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water above 30 (thirsty)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+      1b NEED SET BY HAND at move 300: score +0.04   made thirsty: pond  46.9%  food  42.9%, a drink first in 1, a meal first in 2   made hungry: pond  52.4%  food  52.1%, a drink first in 0, a meal first in 1   (of 194 lives alive at that move)
+      1b NEED SET BY HAND at move 900: score     -   made thirsty: pond     -%  food     -%, a drink first in 0, a meal first in 0   made hungry: pond     -%  food     -%, a drink first in 0, a meal first in 0   (of 0 lives alive at that move)
+      2 PERSONALITY         0 of 200 lives lasted 1500 moves; twin games: 0 of 100 games had both plays last 1500 moves (0 plays in all); the two plays were on different cells at move 200 in 100 games
+          boldness: fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+          roaming : fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+      3 AFTER THE FIRST POISON closing in on the poison in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+      3 AFTER THE FIRST FOOD   closing in on the food in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+  memory, capacitor                           0         388     49.7    0.0    0.0    0.00     0.1    0.3    1.4      0   +0.01 / +0.00 / +0.00 / -0.07 / +0.01   200 of 200
+      1 GOAL FOLLOWS NEED   need-following score     -   from 0 lives that had both eaten food and drunk
+          energy - water below -30 (hungry)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -30 to -10           closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -10 to 10            closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water 10 to 30             closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water above 30 (thirsty)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+      1b NEED SET BY HAND at move 300: score -0.01   made thirsty: pond  49.5%  food  49.4%, a drink first in 0, a meal first in 1   made hungry: pond  49.5%  food  48.1%, a drink first in 2, a meal first in 0   (of 196 lives alive at that move)
+      1b NEED SET BY HAND at move 900: score     -   made thirsty: pond     -%  food     -%, a drink first in 0, a meal first in 0   made hungry: pond     -%  food     -%, a drink first in 0, a meal first in 0   (of 0 lives alive at that move)
+      2 PERSONALITY         0 of 200 lives lasted 1500 moves; twin games: 0 of 100 games had both plays last 1500 moves (0 plays in all); the two plays were on different cells at move 200 in 100 games
+          boldness: fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+          roaming : fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+      3 AFTER THE FIRST POISON closing in on the poison in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+      3 AFTER THE FIRST FOOD   closing in on the food in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+  memory, capacitor                           1         387     49.5    0.0    0.0    0.00     0.0    0.4    0.0      0   +0.00 / +0.00 / +0.00 / -0.06 / +0.00   200 of 200
+      1 GOAL FOLLOWS NEED   need-following score     -   from 0 lives that had both eaten food and drunk
+          energy - water below -30 (hungry)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -30 to -10           closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -10 to 10            closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water 10 to 30             closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water above 30 (thirsty)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+      1b NEED SET BY HAND at move 300: score +0.01   made thirsty: pond  42.3%  food  42.5%, a drink first in 0, a meal first in 2   made hungry: pond  61.3%  food  62.0%, a drink first in 0, a meal first in 1   (of 191 lives alive at that move)
+      1b NEED SET BY HAND at move 900: score     -   made thirsty: pond     -%  food     -%, a drink first in 0, a meal first in 0   made hungry: pond     -%  food     -%, a drink first in 0, a meal first in 0   (of 0 lives alive at that move)
+      2 PERSONALITY         0 of 200 lives lasted 1500 moves; twin games: 0 of 100 games had both plays last 1500 moves (0 plays in all); the two plays were on different cells at move 200 in 100 games
+          boldness: fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+          roaming : fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+      3 AFTER THE FIRST POISON closing in on the poison in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+      3 AFTER THE FIRST FOOD   closing in on the food in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+  memory, capacitor                           2         376     50.4    0.1    0.0    0.04     0.1    0.5    2.7      0   +0.04 / +0.01 / -0.03 / -0.10 / +0.02   200 of 200
+      1 GOAL FOLLOWS NEED   need-following score     -   from 0 lives that had both eaten food and drunk
+          energy - water below -30 (hungry)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -30 to -10           closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -10 to 10            closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water 10 to 30             closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water above 30 (thirsty)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+      1b NEED SET BY HAND at move 300: score -0.00   made thirsty: pond  50.2%  food  50.3%, a drink first in 0, a meal first in 0   made hungry: pond  52.2%  food  52.1%, a drink first in 1, a meal first in 3   (of 179 lives alive at that move)
+      1b NEED SET BY HAND at move 900: score     -   made thirsty: pond     -%  food     -%, a drink first in 0, a meal first in 0   made hungry: pond     -%  food     -%, a drink first in 0, a meal first in 0   (of 0 lives alive at that move)
+      2 PERSONALITY         0 of 200 lives lasted 1500 moves; twin games: 0 of 100 games had both plays last 1500 moves (0 plays in all); the two plays were on different cells at move 200 in 100 games
+          boldness: fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+          roaming : fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+      3 AFTER THE FIRST POISON closing in on the poison in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+      3 AFTER THE FIRST FOOD   closing in on the food in moves e+45 .. e+195:  53.1%   same moves in lives that had not met it:  48.7%   (9 of 9 first meetings had such lives; 1565 matched windows)
+  fixed, instant                              0         393     49.5    0.0    0.0    0.01     0.0    0.2    0.0      0   +0.00 / +0.00 / +0.00 / +0.00 / +0.00   200 of 200
+      1 GOAL FOLLOWS NEED   need-following score     -   from 0 lives that had both eaten food and drunk
+          energy - water below -30 (hungry)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -30 to -10           closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -10 to 10            closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water 10 to 30             closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water above 30 (thirsty)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+      1b NEED SET BY HAND at move 300: score +0.00   made thirsty: pond  54.6%  food  55.3%, a drink first in 0, a meal first in 1   made hungry: pond  54.6%  food  55.3%, a drink first in 0, a meal first in 1   (of 199 lives alive at that move)
+      1b NEED SET BY HAND at move 900: score     -   made thirsty: pond     -%  food     -%, a drink first in 0, a meal first in 0   made hungry: pond     -%  food     -%, a drink first in 0, a meal first in 0   (of 0 lives alive at that move)
+      2 PERSONALITY         0 of 200 lives lasted 1500 moves; twin games: 0 of 100 games had both plays last 1500 moves (0 plays in all); the two plays were on different cells at move 200 in 100 games
+          boldness: fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+          roaming : fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+      3 AFTER THE FIRST POISON closing in on the poison in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+      3 AFTER THE FIRST FOOD   closing in on the food in moves e+45 .. e+195:  47.0%   same moves in lives that had not met it:  50.2%   (1 of 1 first meetings had such lives; 184 matched windows)
+  fixed, instant                              1         391     49.5    0.0    0.0    0.00     0.0    0.3    0.3      0   +0.00 / +0.00 / +0.00 / +0.00 / +0.00   200 of 200
+      1 GOAL FOLLOWS NEED   need-following score     -   from 0 lives that had both eaten food and drunk
+          energy - water below -30 (hungry)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -30 to -10           closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -10 to 10            closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water 10 to 30             closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water above 30 (thirsty)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+      1b NEED SET BY HAND at move 300: score +0.00   made thirsty: pond  41.1%  food  41.8%, a drink first in 0, a meal first in 3   made hungry: pond  60.7%  food  61.7%, a drink first in 1, a meal first in 0   (of 199 lives alive at that move)
+      1b NEED SET BY HAND at move 900: score     -   made thirsty: pond     -%  food     -%, a drink first in 0, a meal first in 0   made hungry: pond     -%  food     -%, a drink first in 0, a meal first in 0   (of 0 lives alive at that move)
+      2 PERSONALITY         0 of 200 lives lasted 1500 moves; twin games: 0 of 100 games had both plays last 1500 moves (0 plays in all); the two plays were on different cells at move 200 in 100 games
+          boldness: fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+          roaming : fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+      3 AFTER THE FIRST POISON closing in on the poison in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+      3 AFTER THE FIRST FOOD   closing in on the food in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+  fixed, instant                              2         392     49.7    0.0    0.0    0.01     0.0    0.2    0.1      0   +0.00 / +0.00 / +0.00 / +0.00 / +0.00   200 of 200
+      1 GOAL FOLLOWS NEED   need-following score     -   from 0 lives that had both eaten food and drunk
+          energy - water below -30 (hungry)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -30 to -10           closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water -10 to 10            closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water 10 to 30             closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+          energy - water above 30 (thirsty)   closing in on the pond     -%   on the food     -%          0 moves in   0 lives
+      1b NEED SET BY HAND at move 300: score +0.00   made thirsty: pond  54.2%  food  52.8%, a drink first in 0, a meal first in 0   made hungry: pond  58.7%  food  57.7%, a drink first in 1, a meal first in 2   (of 197 lives alive at that move)
+      1b NEED SET BY HAND at move 900: score     -   made thirsty: pond     -%  food     -%, a drink first in 0, a meal first in 0   made hungry: pond     -%  food     -%, a drink first in 0, a meal first in 0   (of 0 lives alive at that move)
+      2 PERSONALITY         0 of 200 lives lasted 1500 moves; twin games: 0 of 100 games had both plays last 1500 moves (0 plays in all); the two plays were on different cells at move 200 in 100 games
+          boldness: fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+          roaming : fewer than 3 long lives, nothing to correlate
+                   twins: fewer than 3 pairs of long lives, nothing to correlate
+      3 AFTER THE FIRST POISON closing in on the poison in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+      3 AFTER THE FIRST FOOD   closing in on the food in moves e+45 .. e+195:     -%   same moves in lives that had not met it:     -%   (0 of 0 first meetings had such lives; 0 matched windows)
+-> results.json

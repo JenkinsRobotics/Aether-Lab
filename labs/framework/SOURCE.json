@@ -1,0 +1,29 @@
+{
+ "copied": "2026-11-25",
+ "from": "Neural Networks Playground (Universal Networks/universal_networks and the files it imports)",
+ "sha256": {
+  "universal_networks/__init__.py": "1cc95f2f0906b72db6930dece4925b9eeebdc83104146fc8c70ac6d692c80245",
+  "universal_networks/brain.py": "31a616fd49aeed2def097fd8d9d2076f5dba7b8d0932fbb41acffd083c7788fb",
+  "universal_networks/columns.py": "3ac8661361c6e407fd227268f283c9e38a8aa5fbc9a3a2b522aa293cb909e83d",
+  "universal_networks/core.py": "d00e15cd8a5af5853bb6b580c083891172b1f558558bbe8d1e90dbb9ea4214a3",
+  "universal_networks/executive.py": "92e5562c8af00aa892b6315f16d7ca30b100a06dbfbb54c59b15031043b8a2b9",
+  "universal_networks/memory.py": "60a92f51827a87eed75a37c0ec60585cc948c6f645a24aaacf5fff22908f5d8c",
+  "universal_networks/mlx_runtime.py": "4034c5a21b80034a28084d8df62ab97b9a122c4547a8423db2da7aa1afcfba23",
+  "universal_networks/omni_senses.py": "9b03af9b0a1d6a7aed00a8fb8d095b187809f42d0ade2bf34191c7ebfbda5a82",
+  "universal_networks/robotics.py": "8091bd12de27f024e2bc1e4862df5fef4ad4e1c58023934007f155bc19e7682c",
+  "universal_networks/space_time.py": "bf84403f9e0a66d50589929cfafe01d673d208d1d2df0bf49e9cac909428152b",
+  "universal_networks/stacks.py": "0b9d53acdca66ac86acfacb7b9b12c112d52441a068e1ab5653c6569db9acf5f",
+  "universal_networks/verify.py": "26a9e54170e4c48afeab82db5293e06a088619cdff91ff30e9ac40c64bb53333",
+  "modules.py": "52536df572213fc672937761bc803d647769ef39a6f1154ad0e5025123f1c938",
+  "bio_perceptron.py": "2f2364eb515a0d8ec5b041759236e2ed88bbe1fe35c467c5f3f69d335e7dfd92",
+  "single_cycle.py": "482b18e4d41856f823c8489f1f4dafe08173a0c48ed5184b03c4545017f351f5",
+  "ladder_v1_mlp.py": "f00cf288cf64eb1c56750bdfb7703d5967c26583c52efa88fb59cf30dff4c9c2",
+  "all_designs_mlp.py": "1e27548cf671079b204f9b601556a206cda45ad3b73482fbca98c2b97bc04622",
+  "pair_monitor.py": "92e2140393b1ab68a053a8dd9a79bbea5639ac5237345fee19e584444ffaabde",
+  "specialist_column.py": "810caa76acf89d13c58f1c7962bfc9048dc92a23f6aea4712895d900500be19f",
+  "embodied_organism_maze.py": "df4c3595d4ae67c7e0aa37c4218605dea13ddf404cc2e2f942d9cb3e7d4be63f",
+  "standard_brain_v3.py": "37bf221bda538566bba89e701f40b50e7b54049772458357dc7e8c77f5a6b263",
+  "standard_brain_v4.py": "be76d0cb21d9c427b2bd682fed71981e07b6f980f01055b1d4a5cb896149ccfa",
+  "artifacts/bio_pattern_hebbian.json": "a908e6e73373a9a01d75d1cba45fbebb406fa5c865ef31114782fbf2c12c18aa"
+ }
+}

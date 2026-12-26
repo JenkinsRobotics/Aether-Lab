@@ -1,0 +1,8 @@
+/* Bio-Perceptron lessons: the firing view on top, the voltage / spike strips under it. */
+.bio-stage { flex: 1; min-width: 0; align-self: stretch; display: flex; flex-direction: column; gap: 6px; }
+.bio-stage .lab-network-wrap { flex: 1; min-height: 110px; }
+.bio-scope { display: block; width: 100%; flex: none; }
+.bio-row { display: flex; gap: 8px; align-items: center; justify-content: center; flex-wrap: wrap; }
+.bio-table { width: 100%; border-collapse: collapse; font-size: var(--aether-font-size-caption); }
+.bio-table th, .bio-table td { padding: 2px 4px; text-align: center; border-bottom: 1px solid var(--aether-color-border); }
+.bio-table th { color: var(--aether-color-text-dim); font-weight: normal; }

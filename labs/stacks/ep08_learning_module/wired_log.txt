@@ -1,0 +1,77 @@
+A. PERCEPTRON EPISODE 10'S LIVES - the program module and the wired module, 20 lives per task
+  task                       choices the same    lives that ever differ   largest table difference
+  T1 learn                     6000 of    6000             0            7.15e-13
+  T2 away and back            14000 of   14000             0            7.62e-13
+  T3 worths dealt again       12000 of   12000             0            8.82e-13
+  T4 goal flips                8000 of    8000             0            7.07e-13
+  T5 corridor                  1200 of    1200             0            8.24e-13
+
+B. TIC-TAC-TOE - 1000 games of learning per life, then 200 test games against each opponent with learning off
+  levels                       taught by   choices the same (life)   choices the same (tests)   first difference   largest table difference   test losses v random / v perfect: program | wired
+  cells                        random   0      4775 of    4775         1841 of    1841              None          5.67e-13             33.5 /  87.0 |  33.5 /  87.0
+  cells                        random   1      4684 of    4684         1784 of    1784              None          6.43e-13             30.0 / 100.0 |  30.0 / 100.0
+  cells                        random   2      4851 of    4851         1883 of    1883              None          4.74e-13             32.5 /  81.0 |  32.5 /  81.0
+  cells                        perfect  0      4378 of    4378         1769 of    1769              None          2.01e-13             45.0 /  99.5 |  45.0 /  99.5
+  cells                        perfect  1      4474 of    4474         1830 of    1830              None          2.48e-13             33.5 /  95.0 |  33.5 /  95.0
+  cells                        perfect  2      4325 of    4325         1648 of    1648              None          2.05e-13             37.0 / 100.0 |  37.0 / 100.0
+  lines                        random   0      4499 of    4499         1841 of    1841              None          2.63e-13             12.0 /  77.0 |  12.0 /  77.0
+  lines                        random   1      4482 of    4482         1915 of    1915              None          2.85e-13              9.0 /  37.0 |   9.0 /  37.0
+  lines                        random   2      4500 of    4500         1836 of    1836              None          3.07e-13             10.0 /  66.0 |  10.0 /  66.0
+  lines                        perfect  0      4869 of    4869         2039 of    2039              None          3.67e-13              5.5 /  33.0 |   5.5 /  33.0
+  lines                        perfect  1      5015 of    5015         2126 of    2126              None          4.12e-13              2.0 /   4.0 |   2.0 /   4.0
+  lines                        perfect  2      5042 of    5042         2130 of    2130              None          3.39e-13              4.0 /   5.0 |   4.0 /   5.0
+  board                        random   0      4708 of    4708         1808 of    1808              None          9.66e-13             17.0 /  75.0 |  17.0 /  75.0
+  board                        random   1      4652 of    4652         1860 of    1860              None          8.74e-13             17.0 /  73.0 |  17.0 /  73.0
+  board                        random   2      1802 of    4738          379 of    1818              1140              1.27             22.0 /  78.0 |  10.5 /  89.0
+  board                        perfect  0      4724 of    4724         1986 of    1986              None             7e-13             23.0 /  35.5 |  23.0 /  35.5
+  board                        perfect  1      1695 of    4647          313 of    1987              1157             0.875             22.0 /  67.0 |  21.5 /  43.0
+  board                        perfect  2      2648 of    4697          347 of    1968              2260              0.75             33.5 /  45.5 |  30.5 /  41.0
+  cells + lines                random   0      4490 of    4490         1819 of    1819              None           2.7e-13              9.5 /  40.0 |   9.5 /  40.0
+  cells + lines                random   1      4553 of    4553         1797 of    1797              None          2.31e-13             11.5 /  48.0 |  11.5 /  48.0
+  cells + lines                random   2      4550 of    4550         1852 of    1852              None          2.27e-13              4.0 /  41.0 |   4.0 /  41.0
+  cells + lines                perfect  0      4818 of    4818         1969 of    1969              None          2.05e-13             12.5 /  51.0 |  12.5 /  51.0
+  cells + lines                perfect  1      4803 of    4803         2067 of    2067              None          1.97e-13             10.0 /  29.0 |  10.0 /  29.0
+  cells + lines                perfect  2      4848 of    4848         2044 of    2044              None          2.05e-13              7.0 /  21.5 |   7.0 /  21.5
+  cells + lines + board        random   0      4526 of    4526         1826 of    1826              None          2.06e-13              6.5 /  47.5 |   6.5 /  47.5
+  cells + lines + board        random   1      4498 of    4498         1926 of    1926              None          2.64e-13              1.5 /  14.5 |   1.5 /  14.5
+  cells + lines + board        random   2      4567 of    4567         1622 of    1622              None          2.23e-13             11.5 /  91.5 |  11.5 /  91.5
+  cells + lines + board        perfect  0      4941 of    4941         2092 of    2092              None          2.18e-13              3.0 /  15.0 |   3.0 /  15.0
+  cells + lines + board        perfect  1      4848 of    4848         2033 of    2033              None          2.49e-13             13.5 /  37.5 |  13.5 /  37.5
+  cells + lines + board        perfect  2      4890 of    4890         2072 of    2072              None          2.09e-13              8.0 /  17.0 |   8.0 /  17.0
+  cells, grows its own pairs   random   0      4620 of    4620         1694 of    1694              None          2.78e-13             31.5 / 100.0 |  31.5 / 100.0
+  cells, grows its own pairs   random   1      4586 of    4586         1715 of    1715              None          1.84e-13             23.0 /  90.0 |  23.0 /  90.0
+  cells, grows its own pairs   random   2      4622 of    4622         1677 of    1677              None          1.83e-13             36.5 / 100.0 |  36.5 / 100.0
+  cells, grows its own pairs   perfect  0      4382 of    4382         1970 of    1970              None          3.03e-13             35.0 /  47.0 |  35.0 /  47.0
+  cells, grows its own pairs   perfect  1      4487 of    4487         1866 of    1866              None          3.77e-13             41.0 /  72.0 |  41.0 /  72.0
+  cells, grows its own pairs   perfect  2      4426 of    4426         1905 of    1905              None          2.78e-13             41.5 /  68.5 |  41.5 /  68.5
+  cells, grows to triples      random   0      4601 of    4601         1697 of    1697              None          2.47e-13             13.0 /  99.5 |  13.0 /  99.5
+  cells, grows to triples      random   1      4554 of    4554         1763 of    1763              None          1.61e-13             18.5 /  81.5 |  18.5 /  81.5
+  cells, grows to triples      random   2      4563 of    4563         1711 of    1711              None          1.72e-13             21.5 /  97.0 |  21.5 /  97.0
+  cells, grows to triples      perfect  0      4418 of    4418         1928 of    1928              None          2.26e-13             35.5 /  56.5 |  35.5 /  56.5
+  cells, grows to triples      perfect  1      4487 of    4487         1866 of    1866              None          3.77e-13             41.0 /  72.0 |  41.0 /  72.0
+  cells, grows to triples      perfect  2      4431 of    4431         1972 of    1972              None          2.91e-13             27.5 /  57.5 |  27.5 /  57.5
+
+C. DRIVE - 20 roads of learning per life (curiosity on, as in drive_learner.py)
+  arm            life   choices the same     first difference   largest table difference   metres per road: program | wired
+  level 1 only      0      2708 of    2708             None               2.97e-12           133.6 |   133.6
+  level 1 only      1      4261 of    4261             None               1.67e-12           211.5 |   211.5
+  level 1 only      2      6119 of    6119             None               1.15e-12           304.7 |   304.7
+  all pairs         0      4937 of    4937             None               1.43e-12           245.4 |   245.4
+  all pairs         1      6495 of    6495             None                6.2e-13           323.6 |   323.6
+  all pairs         2      5006 of    5006             None               1.26e-12           248.9 |   248.9
+
+D. WHAT THE WIRING COSTS (counted from the boards; 18 cue slots per option)
+  options K   comparator neurons / wires   value + took + now, per option row: neurons / wires   trace: neurons / wires per cue
+          2           10 /    26                   22 /   108                                 1 / 10
+          5           49 /   172                   22 /   108                                 1 / 10
+          9          101 /   372                   22 /   108                                 1 / 10
+
+  the comparator alone, linear (now) against pairwise (before): neurons / wires, and boards one after another
+  K =  2   linear    10 /     26,  4 boards    pairwise     14 /      30,  5 boards
+  K =  5   linear    49 /    172,  8 boards    pairwise    125 /     300,  5 boards
+  K =  9   linear   101 /    372, 10 boards    pairwise    441 /    1080,  5 boards
+  K = 16   linear   192 /    718, 10 boards    pairwise   1456 /    3600,  5 boards
+  K = 32   linear   400 /   1550, 12 boards    pairwise   5984 /   14880,  5 boards
+  K = 64   linear   816 /   3278, 14 boards    pairwise  24256 /   60480,  5 boards
+
+-> wired_results.json

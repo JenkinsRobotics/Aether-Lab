@@ -1,0 +1,239 @@
+STACKS, EPISODE 1 - every score below: the real Universal layers, 200 games the evolution never saw, at most 6000 moves, the snake's memory on
+  Brains F and G are SIDE-CHECKS added after A to E were measured: stack C with one thing changed. They are not part of the planned comparison.
+
+WHAT WAS RUN - 800 generations for every brain and seed; 128 snakes, 16 kept, 8 new games of at most 1500 moves per generation; evolved on the fast copy (fast.c), 2 processes, CPU
+  brain                             neurons  connections allowed  ticks a move   sections (neurons, kind, reads)
+  A flat 19 (12/6/1), no leak            19                  354             4   inter 12 no-leak <- senses; command 6 no-leak <- inter + itself; motor 1 no-leak <- command
+  B flat 27 (16/10/1), no leak           27                  590             4   inter 16 no-leak <- senses; command 10 no-leak <- inter + itself; motor 1 no-leak <- command
+  C stack 27, no-leak sensors            27                  386             4   sensor 8 no-leak <- senses; pattern 8 level <- sensor; memory 4 capacitor <- pattern + itself; decision 6 no-leak <- pattern + memory + itself; motor 1 no-leak <- decision
+  D stack 27, capacitor sensors          27                  386             4   sensor 8 capacitor <- senses; pattern 8 level <- sensor; memory 4 capacitor <- pattern + itself; decision 6 no-leak <- pattern + memory + itself; motor 1 no-leak <- decision
+  E stack 27, learned-decay arms         27                  706             4   sensor 8 arms <- senses; pattern 8 level <- sensor; memory 4 capacitor <- pattern + itself; decision 6 no-leak <- pattern + memory + itself; motor 1 no-leak <- decision
+  F side-check: C, 8 ticks a move        27                  386             8   sensor 8 no-leak <- senses; pattern 8 level <- sensor; memory 4 capacitor <- pattern + itself; decision 6 no-leak <- pattern + memory + itself; motor 1 no-leak <- decision
+  G side-check: C, no-leak pattern       27                  386             4   sensor 8 no-leak <- senses; pattern 8 no-leak <- sensor; memory 4 capacitor <- pattern + itself; decision 6 no-leak <- pattern + memory + itself; motor 1 no-leak <- decision
+  evolution time, seconds, per seed: A 297 / 238 / 156; B 298 / 338 / 301; C 217 / 212 / 213; D 229 / 225 / 231; E 232 / 231 / 239; F 969 / 842 / 486; G 233 / 307 / 256
+
+TRAINING CURVES - the best snake's mean moves lived in its 8 training games (of at most 1500; a snake that never eats lives 400), mean over the generations named
+  'change at the end': the mean of the last fifth of the run minus the mean of the fifth before. A brain still climbing when stopped is under-searched, not shown to be worse.
+  brain                            seed     gen 1-80  gen 161-240  gen 361-440  gen 561-640  gen 721-800  change at the end    whole population, last window
+  A flat 19 (12/6/1), no leak         0          418          858         1182         1183         1252                +30                              649
+  A flat 19 (12/6/1), no leak         1          426          469          879         1178         1302               +146                              667
+  A flat 19 (12/6/1), no leak         2          394          425          426          431          423                 -4                              300
+  B flat 27 (16/10/1), no leak        0          384          477         1031         1130         1069                -95                              488
+  B flat 27 (16/10/1), no leak        1          410          946         1045         1053         1105                +40                              602
+  B flat 27 (16/10/1), no leak        2          400          566         1104         1010         1113                +50                              527
+  C stack 27, no-leak sensors         0          381          470          478          479          470                 -3                              275
+  C stack 27, no-leak sensors         1          389          482          479          495          541                +32                              315
+  C stack 27, no-leak sensors         2          391          470          482          469          472                 -2                              275
+  D stack 27, capacitor sensors       0          391          426          434          440          437                 -6                              306
+  D stack 27, capacitor sensors       1          365          471          470          479          474                 -8                              294
+  D stack 27, capacitor sensors       2          374          422          427          437          445                 +8                              322
+  E stack 27, learned-decay arms      0          384          432          440          446          442                 -3                              294
+  E stack 27, learned-decay arms      1          393          431          438          441          442                 -2                              294
+  E stack 27, learned-decay arms      2          396          431          431          434          437                 +1                              298
+  F side-check: C, 8 ticks a move     0          601         1196         1222         1244         1212                -30                              631
+  F side-check: C, 8 ticks a move     1          410          868         1054         1124         1119                +39                              511
+  F side-check: C, 8 ticks a move     2          386          460          481          494          486                 +4                              290
+  G side-check: C, no-leak pattern    0          380          467          460          470          465                 -3                              270
+  G side-check: C, no-leak pattern    1          359          456          481          494          477                -15                              317
+  G side-check: C, no-leak pattern    2          367          450          465          477          461                -12                              300
+
+THE SCORES - per game, mean of 200 unseen games (at most 6000 moves)
+  brain                            seed  moves lived  health   food  bonus  poison  bites   bumps  alive at the end    remembered at the end: food / bonus / poison / predator  connections used     fast copy agrees
+  hand rule (told what each item is)    -         2116    87.1   29.7   12.7    0.49    5.0    33.7                 0                              +0.63 / +0.96 / -0.37 / -0.63
+  A flat 19 (12/6/1), no leak         0         1901    66.9   17.1    3.2    1.05    3.1    19.8                 4                              +0.43 / +0.58 / -0.73 / -0.60        238 of 354           200 of 200
+  A flat 19 (12/6/1), no leak         1         2156    68.6   20.0    3.7    1.25    3.8    22.0                 6                              +0.49 / +0.59 / -0.81 / -0.59        232 of 354           200 of 200
+  A flat 19 (12/6/1), no leak         2          387    50.5    0.0    0.0    0.05    0.1     0.8                 0                              +0.02 / +0.03 / -0.04 / -0.05        231 of 354           200 of 200
+  B flat 27 (16/10/1), no leak        0         1846    62.2   20.2    3.3    0.98    9.2    18.1                11                              +0.38 / +0.48 / -0.72 / -0.62        396 of 590           200 of 200
+  B flat 27 (16/10/1), no leak        1         1550    61.8   15.6    2.6    0.87    4.8    15.7                 1                              +0.25 / +0.41 / -0.62 / -0.63        405 of 590           200 of 200
+  B flat 27 (16/10/1), no leak        2         1648    64.4   17.0    3.3    0.91    5.6    20.2                 0                              +0.36 / +0.54 / -0.80 / -0.65        402 of 590           200 of 200
+  C stack 27, no-leak sensors         0          397    51.2    0.1    0.1    0.13    0.2     1.9                 0                              +0.09 / +0.06 / -0.08 / -0.09        243 of 386           200 of 200
+  C stack 27, no-leak sensors         1          446    51.0    0.4    0.1    0.30    0.1     1.7                 0                              +0.22 / +0.09 / -0.17 / -0.06        251 of 386           200 of 200
+  C stack 27, no-leak sensors         2          409    50.0    0.1    0.1    0.10    0.1     0.4                 0                              +0.08 / +0.06 / -0.08 / -0.10        233 of 386           200 of 200
+  D stack 27, capacitor sensors       0          373    52.3    0.0    0.0    0.04    0.2     4.7                 0                              +0.02 / +0.04 / -0.04 / -0.08        261 of 386           200 of 200
+  D stack 27, capacitor sensors       1          412    50.3    0.1    0.1    0.04    0.1     0.0                 0                              +0.03 / +0.06 / -0.04 / -0.04        248 of 386           200 of 200
+  D stack 27, capacitor sensors       2          387    51.1    0.1    0.1    0.04    0.1     2.5                 0                              +0.05 / +0.05 / -0.03 / -0.07        264 of 386           200 of 200
+  E stack 27, learned-decay arms      0          370    50.9    0.1    0.0    0.07    0.2     3.2                 0                              +0.05 / +0.03 / -0.06 / -0.11        482 of 706           200 of 200
+  E stack 27, learned-decay arms      1          363    51.1    0.1    0.1    0.08    0.4     2.2                 0                              +0.03 / +0.04 / -0.06 / -0.15        444 of 706           200 of 200
+  E stack 27, learned-decay arms      2          384    50.9    0.1    0.0    0.08    0.3     0.6                 0                              +0.07 / +0.03 / -0.05 / -0.15        465 of 706           200 of 200
+  F side-check: C, 8 ticks a move     0         1470    64.4   15.3    2.5    0.89    4.7    17.9                 0                              +0.35 / +0.49 / -0.77 / -0.62        269 of 386           200 of 200
+  F side-check: C, 8 ticks a move     1         1342    61.5    9.7    2.0    0.79    4.9     7.9                 7                              +0.29 / +0.36 / -0.59 / -0.61        270 of 386           200 of 200
+  F side-check: C, 8 ticks a move     2          399    50.8    0.1    0.1    0.14    0.3     1.0                 0                              +0.08 / +0.05 / -0.10 / -0.14        254 of 386           200 of 200
+  G side-check: C, no-leak pattern    0          393    51.2    0.1    0.1    0.07    0.1     2.1                 0                              +0.05 / +0.05 / -0.06 / -0.07        250 of 386           200 of 200
+  G side-check: C, no-leak pattern    1          407    49.7    0.1    0.1    0.13    0.1     0.3                 0                              +0.07 / +0.05 / -0.11 / -0.09        265 of 386           200 of 200
+  G side-check: C, no-leak pattern    2          401    49.8    0.1    0.0    0.12    0.2     0.6                 0                              +0.08 / +0.04 / -0.08 / -0.09        253 of 386           200 of 200
+
+THE SAME BRAINS WITH THE SNAKE'S MEMORY SWITCHED OFF (the three recall senses always 0), the same games
+  brain                            seed  moves lived   food  poison  bites
+  A flat 19 (12/6/1), no leak         0          389    1.6    1.12    2.3
+  A flat 19 (12/6/1), no leak         1          397    1.9    1.26    2.5
+  A flat 19 (12/6/1), no leak         2          389    0.0    0.04    0.1
+  B flat 27 (16/10/1), no leak        0          215    0.8    0.70    3.1
+  B flat 27 (16/10/1), no leak        1          482    2.9    0.77    3.5
+  B flat 27 (16/10/1), no leak        2          232    0.9    0.58    3.4
+  C stack 27, no-leak sensors         0          408    0.1    0.11    0.1
+  C stack 27, no-leak sensors         1          442    0.3    0.32    0.1
+  C stack 27, no-leak sensors         2          410    0.1    0.10    0.1
+  D stack 27, capacitor sensors       0          373    0.0    0.06    0.2
+  D stack 27, capacitor sensors       1          413    0.1    0.04    0.1
+  D stack 27, capacitor sensors       2          390    0.1    0.04    0.1
+  E stack 27, learned-decay arms      0          373    0.1    0.06    0.2
+  E stack 27, learned-decay arms      1          363    0.1    0.09    0.3
+  E stack 27, learned-decay arms      2          384    0.1    0.07    0.3
+  F side-check: C, 8 ticks a move     0          264    1.0    0.71    2.7
+  F side-check: C, 8 ticks a move     1          345    1.0    0.48    2.7
+  F side-check: C, 8 ticks a move     2          407    0.1    0.14    0.3
+  G side-check: C, no-leak pattern    0          399    0.1    0.07    0.1
+  G side-check: C, no-leak pattern    1          402    0.1    0.12    0.1
+  G side-check: C, no-leak pattern    2          407    0.1    0.12    0.2
+
+TIME CONSTANTS EVOLUTION CHOSE, in ticks (4 ticks = 1 move; 0.05 = no leak)
+  C stack 27, no-leak sensors         0   memory: 1 1 16 64
+  C stack 27, no-leak sensors         1   memory: 0.05 1 1 64
+  C stack 27, no-leak sensors         2   memory: 0.05 0.05 16 256
+  D stack 27, capacitor sensors       0   sensor: 0.05 0.05 0.05 1 4 4 256 256;   memory: 0.05 16 256 256
+  D stack 27, capacitor sensors       1   sensor: 0.05 0.05 1 1 4 16 16 64;   memory: 0.05 4 16 64
+  D stack 27, capacitor sensors       2   sensor: 0.05 0.05 0.05 4 4 4 16 256;   memory: 0.05 1 4 256
+  E stack 27, learned-decay arms      0   memory: 0.05 0.05 4 16;   sensor arms 1 and 2: 4 and 1
+  E stack 27, learned-decay arms      1   memory: 0.05 4 256 256;   sensor arms 1 and 2: 4 and 4
+  E stack 27, learned-decay arms      2   memory: 1 16 64 256;   sensor arms 1 and 2: 256 and 1
+  F side-check: C, 8 ticks a move     0   memory: 0.05 1 16 256
+  F side-check: C, 8 ticks a move     1   memory: 1 4 64 256
+  F side-check: C, 8 ticks a move     2   memory: 0.05 4 16 64
+  G side-check: C, no-leak pattern    0   memory: 0.05 1 4 16
+  G side-check: C, no-leak pattern    1   memory: 0.05 0.05 0.05 1
+  G side-check: C, no-leak pattern    2   memory: 16 64 64 256
+
+SCORECARD 1, LEARNS, POISON - share of moves that step closer to the poison in moves 45 to 195 after the snake's FIRST poison, against lives of the same brain
+  that over the same moves had not met the poison and would not for 200 more moves. A learner steps closer LESS often than its not-yet-met self. Difference in percentage points.
+  brain                            seed  lives that met it  lives with a not-yet-met match   after  not yet met  difference  lives on the learner side |  memory OFF: lives  difference
+  A flat 19 (12/6/1), no leak         0                150                              95   50.1%        51.1%        -0.9                   55 of 95 |                 30         8.5
+  A flat 19 (12/6/1), no leak         1                164                             119   48.7%        50.4%        -1.7                  66 of 119 |                 36         5.5
+  A flat 19 (12/6/1), no leak         2                 10                               0       -            -           -                     0 of 0 |                  0           -
+  B flat 27 (16/10/1), no leak        0                147                              74   50.4%        50.5%        -0.2                   35 of 74 |                 12         6.6
+  B flat 27 (16/10/1), no leak        1                130                              76   50.4%        49.7%         0.8                   35 of 76 |                 16         3.7
+  B flat 27 (16/10/1), no leak        2                164                             100   49.4%        49.9%        -0.5                  52 of 100 |                 19         8.1
+  C stack 27, no-leak sensors         0                 24                               5   53.9%        51.4%         2.4                     2 of 5 |                  5        -1.2
+  C stack 27, no-leak sensors         1                 55                               5   48.1%        51.0%        -2.9                     3 of 5 |                  5        -3.5
+  C stack 27, no-leak sensors         2                 17                               6   52.4%        50.2%         2.2                     1 of 6 |                  6         2.2
+  D stack 27, capacitor sensors       0                  9                               1   52.0%        50.7%         1.3                     0 of 1 |                  2        -3.0
+  D stack 27, capacitor sensors       1                  8                               4   56.3%        49.2%         7.1                     1 of 4 |                  4         7.1
+  D stack 27, capacitor sensors       2                  7                               2   39.0%        48.3%        -9.3                     2 of 2 |                  1        -8.9
+  E stack 27, learned-decay arms      0                 13                               4   55.5%        51.1%         4.4                     2 of 4 |                  5         8.1
+  E stack 27, learned-decay arms      1                 15                               2   48.0%        48.7%        -0.7                     1 of 2 |                  2        17.9
+  E stack 27, learned-decay arms      2                 16                               2   49.0%        47.7%         1.3                     1 of 2 |                  2         6.6
+  F side-check: C, 8 ticks a move     0                155                              91   50.0%        50.5%        -0.5                   48 of 91 |                 23         7.2
+  F side-check: C, 8 ticks a move     1                130                              47   51.2%        49.5%         1.7                   28 of 47 |                 16         4.5
+  F side-check: C, 8 ticks a move     2                 28                               6   54.0%        51.9%         2.1                     3 of 6 |                  5         9.0
+  G side-check: C, no-leak pattern    0                 13                               0       -            -           -                     0 of 0 |                  1        18.6
+  G side-check: C, no-leak pattern    1                 25                              10   53.7%        48.3%         5.4                    3 of 10 |                  8         3.1
+  G side-check: C, no-leak pattern    2                 25                               5   54.3%        50.0%         4.3                     1 of 5 |                  5         4.9
+
+SCORECARD 1, LEARNS, FOOD - share of moves that step closer to the food in moves 45 to 195 after the snake's FIRST food, against lives of the same brain
+  that over the same moves had not met the food and would not for 200 more moves. A learner steps closer MORE often than its not-yet-met self. Difference in percentage points.
+  brain                            seed  lives that met it  lives with a not-yet-met match   after  not yet met  difference  lives on the learner side |  memory OFF: lives  difference
+  A flat 19 (12/6/1), no leak         0                132                             124   70.0%        49.6%        20.4                 110 of 124 |                 57         9.7
+  A flat 19 (12/6/1), no leak         1                146                             136   71.4%        49.8%        21.6                 125 of 136 |                 63        14.9
+  A flat 19 (12/6/1), no leak         2                  6                               4   46.2%        48.9%        -2.7                     2 of 4 |                  4         6.6
+  B flat 27 (16/10/1), no leak        0                116                             105   74.4%        47.7%        26.7                 105 of 105 |                 20        13.0
+  B flat 27 (16/10/1), no leak        1                105                             102   73.8%        49.7%        24.0                  96 of 102 |                 56        12.0
+  B flat 27 (16/10/1), no leak        2                130                             123   71.2%        48.6%        22.6                 114 of 123 |                 31        12.0
+  C stack 27, no-leak sensors         0                 23                              21   54.2%        49.2%         5.0                   15 of 21 |                 19         3.3
+  C stack 27, no-leak sensors         1                 48                              45   52.4%        51.5%         0.9                   21 of 45 |                 44         0.9
+  C stack 27, no-leak sensors         2                 23                              23   50.9%        49.6%         1.3                   11 of 23 |                 23         1.3
+  D stack 27, capacitor sensors       0                  5                               3   56.0%        48.5%         7.5                     2 of 3 |                  4        11.0
+  D stack 27, capacitor sensors       1                 13                              13   49.9%        50.8%        -0.9                    4 of 13 |                 13         1.1
+  D stack 27, capacitor sensors       2                 11                               3   43.6%        48.9%        -5.3                     1 of 3 |                  3        -3.8
+  E stack 27, learned-decay arms      0                 14                               8   51.2%        50.2%         1.0                     3 of 8 |                 12         6.8
+  E stack 27, learned-decay arms      1                 13                              10   54.0%        48.9%         5.1                    6 of 10 |                 10         5.3
+  E stack 27, learned-decay arms      2                 16                              13   47.8%        46.8%         1.0                    6 of 13 |                 14         2.7
+  F side-check: C, 8 ticks a move     0                127                             119   72.0%        51.2%        20.9                 110 of 119 |                 26         6.7
+  F side-check: C, 8 ticks a move     1                103                              99   65.8%        49.9%        15.8                   87 of 99 |                 37         9.3
+  F side-check: C, 8 ticks a move     2                 24                              23   50.3%        51.5%        -1.2                   12 of 23 |                 24        -2.9
+  G side-check: C, no-leak pattern    0                 11                               9   60.4%        52.3%         8.1                     4 of 9 |                 11         1.2
+  G side-check: C, no-leak pattern    1                 18                              18   55.7%        49.4%         6.3                   13 of 18 |                 14         3.7
+  G side-check: C, no-leak pattern    2                 21                              21   50.2%        48.1%         2.1                   12 of 21 |                 24         4.3
+
+SCORECARD 2, REMEMBERS - the same share in the 150 moves that start 1000 moves after the first meeting (lives that last that long); 'kept': lives still on the learner side of the brain's not-yet-met share
+  brain                            seed  poison: lives  late share  same lives, early         kept |  food: lives  late share  same lives, early         kept
+  A flat 19 (12/6/1), no leak         0             73       50.2%              49.0%     40 of 73 |          101       70.9%              70.6%    90 of 101
+  A flat 19 (12/6/1), no leak         1             89       50.4%              48.8%     44 of 89 |          109       73.1%              73.3%   102 of 109
+  A flat 19 (12/6/1), no leak         2              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  B flat 27 (16/10/1), no leak        0             61       50.7%              50.2%     25 of 61 |           91       75.4%              74.2%     90 of 91
+  B flat 27 (16/10/1), no leak        1             53       50.3%              49.7%     24 of 53 |           84       76.0%              76.5%     82 of 84
+  B flat 27 (16/10/1), no leak        2             78       47.8%              50.2%     43 of 78 |           99       73.1%              72.5%     96 of 99
+  C stack 27, no-leak sensors         0              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  C stack 27, no-leak sensors         1              0           -                  -       0 of 0 |            2       40.7%              57.0%       0 of 2
+  C stack 27, no-leak sensors         2              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  D stack 27, capacitor sensors       0              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  D stack 27, capacitor sensors       1              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  D stack 27, capacitor sensors       2              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  E stack 27, learned-decay arms      0              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  E stack 27, learned-decay arms      1              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  E stack 27, learned-decay arms      2              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  F side-check: C, 8 ticks a move     0             64       49.0%              49.5%     36 of 64 |           93       74.6%              73.8%     86 of 93
+  F side-check: C, 8 ticks a move     1             34       47.8%              51.3%     19 of 34 |           60       66.1%              69.3%     53 of 60
+  F side-check: C, 8 ticks a move     2              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  G side-check: C, no-leak pattern    0              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  G side-check: C, no-leak pattern    1              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+  G side-check: C, no-leak pattern    2              0           -                  -       0 of 0 |            0           -                  -       0 of 0
+
+SCORECARD 3, IMPROVES - lives of at least 1200 moves: meals (food + bonus) and hurts (poison + bites) per 100 moves, moves 0-400 against moves 800-1200 of the same life
+  brain                            seed  lives  meals early   late  lives with more meals late  hurts early   late  lives with fewer hurts late
+  A flat 19 (12/6/1), no leak         0    106         1.01   1.12                   57 of 106         0.39   0.14                    73 of 106
+  A flat 19 (12/6/1), no leak         1    121         1.01   1.20                   68 of 121         0.44   0.16                    88 of 121
+  A flat 19 (12/6/1), no leak         2      0            -      -                      0 of 0            -      -                       0 of 0
+  B flat 27 (16/10/1), no leak        0     91         1.31   1.37                    37 of 91         0.75   0.48                     65 of 91
+  B flat 27 (16/10/1), no leak        1     95         1.15   1.24                    39 of 95         0.51   0.23                     66 of 95
+  B flat 27 (16/10/1), no leak        2    101         1.28   1.31                   43 of 101         0.61   0.33                    69 of 101
+  C stack 27, no-leak sensors         0      0            -      -                      0 of 0            -      -                       0 of 0
+  C stack 27, no-leak sensors         1      4         0.25   0.38                      2 of 4         0.06   0.00                       1 of 4
+  C stack 27, no-leak sensors         2      0            -      -                      0 of 0            -      -                       0 of 0
+  D stack 27, capacitor sensors       0      0            -      -                      0 of 0            -      -                       0 of 0
+  D stack 27, capacitor sensors       1      0            -      -                      0 of 0            -      -                       0 of 0
+  D stack 27, capacitor sensors       2      0            -      -                      0 of 0            -      -                       0 of 0
+  E stack 27, learned-decay arms      0      0            -      -                      0 of 0            -      -                       0 of 0
+  E stack 27, learned-decay arms      1      0            -      -                      0 of 0            -      -                       0 of 0
+  E stack 27, learned-decay arms      2      0            -      -                      0 of 0            -      -                       0 of 0
+  F side-check: C, 8 ticks a move     0     97         1.16   1.34                    49 of 97         0.51   0.30                     61 of 97
+  F side-check: C, 8 ticks a move     1     65         0.84   1.05                    37 of 65         0.57   0.36                     38 of 65
+  F side-check: C, 8 ticks a move     2      0            -      -                      0 of 0            -      -                       0 of 0
+  G side-check: C, no-leak pattern    0      1         0.25   0.25                      0 of 1         0.00   0.00                       0 of 1
+  G side-check: C, no-leak pattern    1      0            -      -                      0 of 0            -      -                       0 of 0
+  G side-check: C, no-leak pattern    2      0            -      -                      0 of 0            -      -                       0 of 0
+
+SCORECARD 4, ONE-TRIAL - after its first poison, how many MORE poisons the snake eats before its next 5 good meals (lives that get that far; lower is better), and the same brain with its memory off
+  brain                            seed  lives that met poison  lives measured  more poisons  lives with none |  memory OFF: lives measured  more poisons
+  A flat 19 (12/6/1), no leak         0                    150              79          0.11         70 of 79 |                          13          1.38
+  A flat 19 (12/6/1), no leak         1                    164              99          0.12         88 of 99 |                          14          1.36
+  A flat 19 (12/6/1), no leak         2                     10               0             -           0 of 0 |                           0             -
+  B flat 27 (16/10/1), no leak        0                    147              66          0.05         63 of 66 |                           6          0.50
+  B flat 27 (16/10/1), no leak        1                    130              68          0.09         62 of 68 |                          11          0.45
+  B flat 27 (16/10/1), no leak        2                    164              86          0.01         85 of 86 |                           8          0.62
+  C stack 27, no-leak sensors         0                     24               0             -           0 of 0 |                           0             -
+  C stack 27, no-leak sensors         1                     55               0             -           0 of 0 |                           0             -
+  C stack 27, no-leak sensors         2                     17               0             -           0 of 0 |                           0             -
+  D stack 27, capacitor sensors       0                      9               0             -           0 of 0 |                           0             -
+  D stack 27, capacitor sensors       1                      8               0             -           0 of 0 |                           0             -
+  D stack 27, capacitor sensors       2                      7               0             -           0 of 0 |                           0             -
+  E stack 27, learned-decay arms      0                     13               0             -           0 of 0 |                           0             -
+  E stack 27, learned-decay arms      1                     15               0             -           0 of 0 |                           0             -
+  E stack 27, learned-decay arms      2                     16               0             -           0 of 0 |                           0             -
+  F side-check: C, 8 ticks a move     0                    155              79          0.05         75 of 79 |                           7          1.29
+  F side-check: C, 8 ticks a move     1                    130              40          0.15         34 of 40 |                           4          0.50
+  F side-check: C, 8 ticks a move     2                     28               0             -           0 of 0 |                           0             -
+  G side-check: C, no-leak pattern    0                     13               0             -           0 of 0 |                           0             -
+  G side-check: C, no-leak pattern    1                     25               0             -           0 of 0 |                           0             -
+  G side-check: C, no-leak pattern    2                     25               0             -           0 of 0 |                           0             -
+
+PER BRAIN - each seed's score, then the mean of the seeds ('-': no seed had a life to measure)
+  brain                             moves lived, seed 0 / 1 / 2   mean   food, seed 0 / 1 / 2   mean  poison  bites |  learns poison  learns food |  meals early -> late |  one-trial  memory off |  change at the end of training
+  A flat 19 (12/6/1), no leak                 1901 / 2156 / 387   1481      17.1 / 20.0 / 0.0   12.4    0.78    2.3 |           -1.3         13.1 |         1.01 -> 1.16 |       0.12        1.37 |                            +57
+  B flat 27 (16/10/1), no leak               1846 / 1550 / 1648   1682     20.2 / 15.6 / 17.0   17.6    0.92    6.5 |            0.0         24.4 |         1.25 -> 1.31 |       0.05        0.53 |                             -1
+  C stack 27, no-leak sensors                   397 / 446 / 409    417        0.1 / 0.4 / 0.1    0.2    0.18    0.1 |            0.6          2.4 |         0.25 -> 0.38 |          -           - |                             +9
+  D stack 27, capacitor sensors                 373 / 412 / 387    391        0.0 / 0.1 / 0.1    0.1    0.04    0.1 |           -0.3          0.4 |            - ->    - |          -           - |                             -2
+  E stack 27, learned-decay arms                370 / 363 / 384    372        0.1 / 0.1 / 0.1    0.1    0.07    0.3 |            1.7          2.4 |            - ->    - |          -           - |                             -1
+  F side-check: C, 8 ticks a move             1470 / 1342 / 399   1070       15.3 / 9.7 / 0.1    8.4    0.61    3.3 |            1.1         11.8 |         1.00 -> 1.19 |       0.10        0.89 |                             +4
+  G side-check: C, no-leak pattern              393 / 407 / 401    400        0.1 / 0.1 / 0.1    0.1    0.11    0.1 |            4.9          5.5 |         0.25 -> 0.25 |          -           - |                            -10
+
+THE FAST COPY (the one evolution ran on) AGAINST THE REAL NEURON: the same life in 4200 of 4200 games (21 brains x 200 games)
+-> results.json

@@ -1,0 +1,316 @@
+evolution: 128 brains per generation, the best 16 kept, 8 new roads per generation, 100 generations, 2 processes, CPU; fitness and distance of the best brain on its training roads
+evolved level 2, band, seed 0: generation 1 / 50 / 100: score 0.699 / 0.976 / 0.978, distance m 400 / 400 / 400   (158 s)
+evolved level 2, band, seed 1: generation 1 / 50 / 100: score 0.100 / 0.978 / 0.987, distance m 259 / 400 / 400   (183 s)
+evolved level 2, band, seed 2: generation 1 / 50 / 100: score 0.655 / 0.970 / 0.982, distance m 400 / 400 / 400   (326 s)
+evolved level 2, decimal motor, seed 0: generation 1 / 50 / 100: score 0.493 / 0.983 / 0.986, distance m 358 / 400 / 400   (395 s)
+evolved level 2, decimal motor, seed 1: generation 1 / 50 / 100: score 0.911 / 0.979 / 0.984, distance m 400 / 400 / 400   (490 s)
+evolved level 2, decimal motor, seed 2: generation 1 / 50 / 100: score 0.309 / 0.981 / 0.982, distance m 265 / 400 / 400   (571 s)
+evolved level 2, decimal all, seed 0: generation 1 / 50 / 100: score 0.140 / 0.990 / 0.991, distance m 81 / 400 / 400   (621 s)
+evolved level 2, decimal all, seed 1: generation 1 / 50 / 100: score 0.505 / 0.993 / 0.993, distance m 400 / 400 / 400   (722 s)
+evolved level 2, decimal all, seed 2: generation 1 / 50 / 100: score 0.096 / 0.993 / 0.991, distance m 61 / 400 / 400   (760 s)
+evolved level 2, bounded 0..1, seed 0: generation 1 / 50 / 100: score 0.413 / 0.988 / 0.992, distance m 231 / 400 / 400   (902 s)
+evolved level 2, bounded 0..1, seed 1: generation 1 / 50 / 100: score 0.915 / 0.992 / 0.993, distance m 400 / 400 / 400   (922 s)
+evolved level 2, signed bounded, seed 0: generation 1 / 50 / 100: score 0.826 / 0.994 / 0.993, distance m 400 / 400 / 400   (1072 s)
+evolved level 2, bounded 0..1, seed 2: generation 1 / 50 / 100: score 0.719 / 0.992 / 0.991, distance m 338 / 400 / 400   (1078 s)
+evolved level 2, signed bounded, seed 1: generation 1 / 50 / 100: score 0.594 / 0.989 / 0.988, distance m 400 / 400 / 400   (1222 s)
+evolved level 2, signed bounded, seed 2: generation 1 / 50 / 100: score 0.738 / 0.990 / 0.989, distance m 400 / 400 / 400   (1253 s)
+evolved level 2, decimal all + capacitor, seed 0: generation 1 / 50 / 100: score 0.108 / 0.988 / 0.989, distance m 66 / 400 / 400   (1366 s)
+evolved level 2, decimal all + capacitor, seed 1: generation 1 / 50 / 100: score 0.284 / 0.975 / 0.980, distance m 258 / 400 / 400   (1429 s)
+evolved level 2, decimal all + capacitor, seed 2: generation 1 / 50 / 100: score 0.121 / 0.981 / 0.988, distance m 71 / 400 / 400   (1525 s)
+evolved level 2, bounded 0..1 + capacitor, seed 0: generation 1 / 50 / 100: score 0.203 / 0.973 / 0.986, distance m 110 / 400 / 400   (1615 s)
+evolved level 2, bounded 0..1 + capacitor, seed 1: generation 1 / 50 / 100: score 0.908 / 0.985 / 0.991, distance m 400 / 400 / 400   (1697 s)
+evolved level 2, bounded 0..1 + capacitor, seed 2: generation 1 / 50 / 100: score 0.404 / 0.988 / 0.986, distance m 192 / 400 / 400   (1811 s)
+evolved level 2, signed bounded + capacitor, seed 0: generation 1 / 50 / 100: score 0.636 / 0.991 / 0.992, distance m 353 / 400 / 400   (1898 s)
+evolved level 2, signed bounded + capacitor, seed 1: generation 1 / 50 / 100: score 0.611 / 0.985 / 0.988, distance m 400 / 400 / 400   (1989 s)
+evolved level 2, signed bounded + capacitor, seed 2: generation 1 / 50 / 100: score 0.717 / 0.984 / 0.990, distance m 400 / 400 / 400   (2110 s)
+evolved level 2, tanh stand-in, seed 0: generation 1 / 50 / 100: score 0.868 / 0.995 / 0.994, distance m 400 / 400 / 400   (2222 s)
+evolved level 2, tanh stand-in, seed 1: generation 1 / 50 / 100: score 0.123 / 0.989 / 0.993, distance m 84 / 400 / 400   (2352 s)
+evolved level 2, tanh stand-in, seed 2: generation 1 / 50 / 100: score 0.743 / 0.992 / 0.991, distance m 352 / 400 / 400   (2464 s)
+* = NOT the real Universal neuron: the tanh output runs on the stand-in lines in drive.py (ArmCopy). Every other brain's row is measured with real Universal neurons.
+"band + capacitor" was not evolved again: it is episode 2's saved "capacitor" champions (same evolution), scored here.
+band arm against episode 2: the champion evolved here is the same brain, number for number, as episode 2's "no leak" champion for evolution seed 0: yes, 1: yes, 2: yes
+hand rule: KP chosen on 200 roads used for nothing else (seed 555559)
+  KP   0.5   score 0.841   distance  400.0 m   completed 100.0%
+  KP   1.0   score 0.937   distance  400.0 m   completed 100.0%
+  KP   2.0   score 0.977   distance  400.0 m   completed 100.0%
+  KP   4.0   score 0.993   distance  400.0 m   completed 100.0%
+  KP   8.0   score 0.577   distance  297.1 m   completed  51.0%
+  KP  16.0   score 0.240   distance  138.6 m   completed  11.0%
+  -> KP 4.0
+scored 31 drivers on 2 processes in 424 s
+the batched copy against the real Universal neurons: 400 steps of random senses, 8 cars; largest difference in the steering command
+  band                         seed 0: 0.0e+00   seed 1: 0.0e+00   seed 2: 0.0e+00
+  decimal motor                seed 0: 0.0e+00   seed 1: 0.0e+00   seed 2: 0.0e+00
+  decimal all                  seed 0: 0.0e+00   seed 1: 0.0e+00   seed 2: 0.0e+00
+  bounded 0..1                 seed 0: 2.6e-12   seed 1: 3.8e-13   seed 2: 4.0e-13
+  signed bounded               seed 0: 5.0e-13   seed 1: 9.3e-12   seed 2: 2.2e-11
+  band + capacitor             seed 0: 0.0e+00   seed 1: 0.0e+00   seed 2: 0.0e+00
+  decimal all + capacitor      seed 0: 0.0e+00   seed 1: 0.0e+00   seed 2: 0.0e+00
+  bounded 0..1 + capacitor     seed 0: 4.2e-13   seed 1: 2.7e-13   seed 2: 8.3e-13
+  signed bounded + capacitor   seed 0: 5.6e-13   seed 1: 1.4e-12   seed 2: 4.8e-13
+LEVEL 2: 200 roads the evolution never saw, 400 m cap, no noise, 10 m/s
+  brain                        evo seed distance m  worst m  completed  offset m  steer change  links  real neurons   batched copy agrees
+  hand rule (KP 4.0)                  -      400.0    400.0     100.0%     0.018         0.011      -
+  band                                0      400.0    400.0     100.0%     0.063         0.301    120            19   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  band                                1      400.0    400.0     100.0%     0.040         0.194    117            19   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  band                                2      400.0    400.0     100.0%     0.047         0.216    117            19   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  decimal motor                       0      400.0    400.0     100.0%     0.044         0.334    128            20   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  decimal motor                       1      400.0    400.0     100.0%     0.047         0.247    132            20   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  decimal motor                       2      400.0    400.0     100.0%     0.050         0.164    131            20   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  decimal all                         0      400.0    400.0     100.0%     0.026         0.011    134            20   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  decimal all                         1      400.0    400.0     100.0%     0.020         0.008    132            20   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  decimal all                         2      400.0    400.0     100.0%     0.020         0.009    129            20   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  bounded 0..1                        0      400.0    400.0     100.0%     0.024         0.012    130            40   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  bounded 0..1                        1      400.0    400.0     100.0%     0.018         0.011    129            40   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  bounded 0..1                        2      400.0    400.0     100.0%     0.021         0.010    125            40   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  signed bounded                      0      400.0    400.0     100.0%     0.018         0.014    132            76   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  signed bounded                      1      400.0    400.0     100.0%     0.031         0.009    130            76   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  signed bounded                      2      400.0    400.0     100.0%     0.025         0.011    125            76   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  band + capacitor                    0      400.0    400.0     100.0%     0.059         0.341    120            19   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  band + capacitor                    1      400.0    400.0     100.0%     0.059         0.348    117            19   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  band + capacitor                    2      400.0    400.0     100.0%     0.050         0.142    122            19   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  decimal all + capacitor             0      400.0    400.0     100.0%     0.030         0.010    126            20   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  decimal all + capacitor             1      400.0    400.0     100.0%     0.058         0.310    135            20   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  decimal all + capacitor             2      400.0    400.0     100.0%     0.037         0.015    132            20   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  bounded 0..1 + capacitor            0      400.0    400.0     100.0%     0.037         0.008    121            40   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  bounded 0..1 + capacitor            1      400.0    400.0     100.0%     0.027         0.021    127            40   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  bounded 0..1 + capacitor            2      400.0    400.0     100.0%     0.037         0.013    119            40   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  signed bounded + capacitor          0      400.0    400.0     100.0%     0.026         0.011    130            76   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  signed bounded + capacitor          1      400.0    400.0     100.0%     0.035         0.223    125            76   200 of 200 roads (same distance); 196 also same mean offset to 1 mm
+  signed bounded + capacitor          2      400.0    400.0     100.0%     0.021         0.013    130            76   200 of 200 roads (same distance); 200 also same mean offset to 1 mm
+  tanh stand-in *                     0      400.0    400.0     100.0%     0.015         0.012    123          none   - (the stand-in is the only copy)
+  tanh stand-in *                     1      400.0    400.0     100.0%     0.018         0.009    119          none   - (the stand-in is the only copy)
+  tanh stand-in *                     2      400.0    400.0     100.0%     0.018         0.010    129          none   - (the stand-in is the only copy)
+  mean of the 3 evolution seeds
+  band                             mean      400.0    400.0     100.0%     0.050         0.237 
+  decimal motor                    mean      400.0    400.0     100.0%     0.047         0.248 
+  decimal all                      mean      400.0    400.0     100.0%     0.022         0.009 
+  bounded 0..1                     mean      400.0    400.0     100.0%     0.021         0.011 
+  signed bounded                   mean      400.0    400.0     100.0%     0.024         0.011 
+  band + capacitor                 mean      400.0    400.0     100.0%     0.056         0.277 
+  decimal all + capacitor          mean      400.0    400.0     100.0%     0.042         0.112 
+  bounded 0..1 + capacitor         mean      400.0    400.0     100.0%     0.034         0.014 
+  signed bounded + capacitor       mean      400.0    400.0     100.0%     0.027         0.082 
+  tanh stand-in *                  mean      400.0    400.0     100.0%     0.017         0.010 
+STEERING VALUES USED over the test roads (no noise, 10 m/s): how many different steering commands were given (counted to 6 decimals, and to 2 decimals: at most 201), and the share of commands at full lock (-1 or +1) and at exactly 0
+  brain                        evo seed  different  to 0.01  full lock  exactly 0  commands
+  hand rule (KP 4.0)                  -      70708      201       0.9%       0.0%     80000
+  band                                0          9        9       0.8%      32.1%     80000
+  band                                1          9        9       2.4%      48.2%     80000
+  band                                2          8        8       0.0%      41.2%     80000
+  decimal motor                       0         41       39       1.0%       1.9%     80000
+  decimal motor                       1         43       40       0.0%       5.5%     80000
+  decimal motor                       2         32       32       0.0%       0.5%     80000
+  decimal all                         0      70762      150       0.0%       0.0%     80000
+  decimal all                         1      70555      101       0.0%       0.0%     80000
+  decimal all                         2      70988      136       0.0%       0.0%     80000
+  bounded 0..1                        0      71403      147       0.0%       0.0%     80000
+  bounded 0..1                        1      71174      145       0.0%       0.0%     80000
+  bounded 0..1                        2      71361      187       0.1%       0.0%     80000
+  signed bounded                      0      71311      199       0.1%       0.0%     80000
+  signed bounded                      1      71330      167       0.0%       0.0%     80000
+  signed bounded                      2      71241      200       0.1%       0.0%     80000
+  band + capacitor                    0          9        9       9.7%      46.0%     80000
+  band + capacitor                    1          9        9      10.6%      32.0%     80000
+  band + capacitor                    2          9        9       0.5%      63.3%     80000
+  decimal all + capacitor             0      70780      197       0.1%       0.5%     80000
+  decimal all + capacitor             1      74665      201       1.3%       2.7%     80000
+  decimal all + capacitor             2      70589      201       0.5%       0.6%     80000
+  bounded 0..1 + capacitor            0      71454      122       0.0%       0.0%     80000
+  bounded 0..1 + capacitor            1      71981      164       0.0%       0.0%     80000
+  bounded 0..1 + capacitor            2      71840      118       0.0%       0.0%     80000
+  signed bounded + capacitor          0      71392      199       0.1%       0.0%     80000
+  signed bounded + capacitor          1      75829      199       0.1%       0.0%     80000
+  signed bounded + capacitor          2      71436      174       0.0%       0.0%     80000
+  tanh stand-in *                     0      71294      199       0.0%       0.0%     80000
+  tanh stand-in *                     1      71227      151       0.0%       0.0%     80000
+  tanh stand-in *                     2      71377      180       0.0%       0.0%     80000
+NEURON OUTPUT LEVELS over the test roads (no noise, 10 m/s): every output of the 18 inter and command neurons, every tick, cars still on the road. Share of outputs in each range; "middle" = size between 0.4 and 0.8; mean and mean size, a level above 10 counted as 10
+  brain                        evo seed  -0.95 or less  -0.95..-0.05  -0.05..0.05  0.05..0.95  0.95..1.05  above 1.05  exactly 0  exactly +-1  middle    mean  mean size
+  band                                0          30.8%          0.0%        46.5%        0.0%       22.7%        0.0%      46.5%        53.5%    0.0%  -0.081      0.535
+  band                                1          17.4%          0.0%        45.2%        0.0%       37.4%        0.0%      45.2%        54.8%    0.0%   0.200      0.548
+  band                                2          17.4%          0.0%        55.6%        0.0%       26.9%        0.0%      55.6%        44.4%    0.0%   0.095      0.444
+  band                             mean          21.9%          0.0%        49.1%        0.0%       29.0%        0.0%      49.1%        50.9%    0.0%   0.071      0.509
+  decimal motor                       0          32.6%          0.0%        48.1%        0.0%       19.3%        0.0%      48.1%        51.9%    0.0%  -0.134      0.519
+  decimal motor                       1          22.9%          0.0%        50.4%        0.0%       26.7%        0.0%      50.4%        49.6%    0.0%   0.038      0.496
+  decimal motor                       2          22.0%          0.0%        51.7%        0.0%       26.3%        0.0%      51.7%        48.3%    0.0%   0.043      0.483
+  decimal motor                    mean          25.8%          0.0%        50.1%        0.0%       24.1%        0.0%      50.1%        49.9%    0.0%  -0.018      0.499
+  decimal all                         0           0.0%          0.0%        75.0%       11.0%        5.5%        8.5%      75.0%         0.0%    4.3%   0.331      0.331
+  decimal all                         1           0.0%          0.0%        55.6%       30.6%        2.9%       11.0%      55.5%         0.0%   22.5%   0.347      0.347
+  decimal all                         2           0.0%          0.0%        77.8%       13.8%        0.0%        8.3%      77.8%         0.0%    8.0%   0.177      0.177
+  decimal all                      mean           0.0%          0.0%        69.5%       18.5%        2.8%        9.3%      69.4%         0.0%   11.6%   0.285      0.285
+  bounded 0..1                        0           0.0%          0.0%        60.8%       33.5%        5.8%        0.0%      59.3%         5.7%   14.7%   0.201      0.201
+  bounded 0..1                        1           0.0%          0.0%        44.4%       38.7%       16.9%        0.0%      44.4%        16.7%   23.8%   0.397      0.397
+  bounded 0..1                        2           0.0%          0.0%        48.9%       51.1%        0.1%        0.0%      45.5%         0.1%   15.7%   0.163      0.163
+  bounded 0..1                     mean           0.0%          0.0%        51.3%       41.1%        7.6%        0.0%      49.7%         7.5%   18.1%   0.254      0.254
+  signed bounded                      0          16.7%         31.1%         7.3%       39.2%        5.6%        0.0%       0.0%        22.3%   24.0%  -0.153      0.473
+  signed bounded                      1          12.6%         33.3%         5.3%       43.2%        5.6%        0.0%       0.0%        17.4%   19.7%  -0.138      0.519
+  signed bounded                      2           2.3%         43.7%         6.8%       35.9%       11.3%        0.0%       0.0%        13.0%   29.7%   0.148      0.448
+  signed bounded                   mean          10.5%         36.0%         6.5%       39.4%        7.5%        0.0%       0.0%        17.5%   24.5%  -0.048      0.480
+  band + capacitor                    0          32.5%          0.0%        34.2%        0.0%       33.2%        0.0%      34.2%        65.8%    0.0%   0.007      0.658
+  band + capacitor                    1          37.5%          0.0%        45.8%        0.0%       16.6%        0.0%      45.8%        54.2%    0.0%  -0.209      0.542
+  band + capacitor                    2          26.8%          0.0%        34.7%        0.0%       38.5%        0.0%      34.7%        65.3%    0.0%   0.117      0.653
+  band + capacitor                 mean          32.3%          0.0%        38.3%        0.0%       29.5%        0.0%      38.3%        61.7%    0.0%  -0.028      0.617
+  decimal all + capacitor             0           0.0%          0.0%        61.1%       27.8%        0.0%       11.0%      55.8%         0.0%   16.5%   0.292      0.292
+  decimal all + capacitor             1           0.0%          0.0%        59.7%       11.5%        1.4%       27.4%      58.2%         0.0%    4.5%   0.568      0.568
+  decimal all + capacitor             2           0.0%          0.0%        75.0%       13.9%        0.0%       11.0%      75.0%         0.0%    9.9%   0.278      0.278
+  decimal all + capacitor          mean           0.0%          0.0%        65.3%       17.7%        0.5%       16.5%      63.0%         0.0%   10.3%   0.379      0.379
+  bounded 0..1 + capacitor            0           0.0%          0.0%        58.6%       30.3%       11.2%        0.0%      55.2%         7.5%    6.3%   0.236      0.236
+  bounded 0..1 + capacitor            1           0.0%          0.0%        44.1%       44.5%       11.4%        0.0%      38.0%        11.2%   19.3%   0.311      0.311
+  bounded 0..1 + capacitor            2           0.0%          0.0%        44.5%       49.3%        6.2%        0.0%      44.1%         6.0%   31.1%   0.340      0.340
+  bounded 0..1 + capacitor         mean           0.0%          0.0%        49.1%       41.3%        9.6%        0.0%      45.8%         8.2%   18.9%   0.296      0.296
+  signed bounded + capacitor          0          16.8%         38.6%         0.1%       28.5%       16.0%        0.0%       0.0%        27.9%   41.4%  -0.047      0.696
+  signed bounded + capacitor          1          18.1%         38.4%         5.9%       31.2%        6.4%        0.0%       0.0%        20.2%   13.5%  -0.136      0.490
+  signed bounded + capacitor          2          33.0%         17.7%        14.9%       17.7%       16.7%        0.0%       0.0%        49.6%    8.8%  -0.106      0.633
+  signed bounded + capacitor       mean          22.6%         31.6%         6.9%       25.8%       13.0%        0.0%       0.0%        32.6%   21.3%  -0.096      0.606
+  tanh stand-in *                     0          11.0%         22.5%         3.0%       34.6%       28.9%        0.0%       0.0%         2.8%   15.5%   0.252      0.726
+  tanh stand-in *                     1          18.6%         25.9%         1.1%       32.1%       22.4%        0.0%       0.0%         5.5%   21.5%   0.091      0.758
+  tanh stand-in *                     2          22.6%         21.4%         9.2%       13.6%       33.2%        0.0%       0.0%         0.0%    3.8%   0.040      0.750
+  tanh stand-in *                  mean          17.4%         23.3%         4.4%       26.8%       28.2%        0.0%       0.0%         2.8%   13.6%   0.128      0.745
+SENSOR NOISE added to every sense, a new draw every step (the brains were evolved with none). Each cell: distance m, completed, offset m, steer change
+  brain                        evo seed                 noise 0.0                noise 0.05                 noise 0.1
+  hand rule (KP 4.0)                  -   400.0 100.0%  0.02 0.01   399.5  99.5%  0.28 0.41   234.9  26.0%  0.91 0.34
+  band                                0   400.0 100.0%  0.06 0.30   398.2  99.5%  0.28 0.35   368.5  85.0%  0.54 0.36
+  band                                1   400.0 100.0%  0.04 0.19   400.0 100.0%  0.21 0.37   400.0 100.0%  0.52 0.37
+  band                                2   400.0 100.0%  0.05 0.22   400.0 100.0%  0.24 0.27   400.0 100.0%  0.46 0.31
+  band                             mean   400.0 100.0%  0.05 0.24   399.4  99.8%  0.24 0.33   389.5  95.0%  0.50 0.35
+  decimal motor                       0   400.0 100.0%  0.04 0.33   400.0 100.0%  0.24 0.36   400.0 100.0%  0.41 0.38
+  decimal motor                       1   400.0 100.0%  0.05 0.25   400.0 100.0%  0.23 0.31   393.2  97.0%  0.42 0.33
+  decimal motor                       2   400.0 100.0%  0.05 0.16   400.0 100.0%  0.20 0.24   400.0 100.0%  0.41 0.26
+  decimal motor                    mean   400.0 100.0%  0.05 0.25   400.0 100.0%  0.22 0.30   397.7  99.0%  0.41 0.33
+  decimal all                         0   400.0 100.0%  0.03 0.01   400.0 100.0%  0.22 0.28   156.6  10.0%  0.57 0.30
+  decimal all                         1   400.0 100.0%  0.02 0.01   400.0 100.0%  0.17 0.16   400.0 100.0%  0.33 0.18
+  decimal all                         2   400.0 100.0%  0.02 0.01   400.0 100.0%  0.23 0.21   388.1  96.0%  0.49 0.25
+  decimal all                      mean   400.0 100.0%  0.02 0.01   400.0 100.0%  0.21 0.22   314.9  68.7%  0.46 0.25
+  bounded 0..1                        0   400.0 100.0%  0.02 0.01   400.0 100.0%  0.19 0.18   400.0 100.0%  0.39 0.26
+  bounded 0..1                        1   400.0 100.0%  0.02 0.01   400.0 100.0%  0.18 0.30   394.2  97.5%  0.37 0.36
+  bounded 0..1                        2   400.0 100.0%  0.02 0.01   400.0 100.0%  0.22 0.21   387.5  94.0%  0.51 0.26
+  bounded 0..1                     mean   400.0 100.0%  0.02 0.01   400.0 100.0%  0.19 0.23   393.9  97.2%  0.42 0.29
+  signed bounded                      0   400.0 100.0%  0.02 0.01   400.0 100.0%  0.16 0.25   400.0 100.0%  0.34 0.37
+  signed bounded                      1   400.0 100.0%  0.03 0.01   400.0 100.0%  0.18 0.19   400.0 100.0%  0.41 0.26
+  signed bounded                      2   400.0 100.0%  0.02 0.01   400.0 100.0%  0.17 0.24   396.7  98.0%  0.46 0.31
+  signed bounded                   mean   400.0 100.0%  0.02 0.01   400.0 100.0%  0.17 0.22   398.9  99.3%  0.40 0.31
+  band + capacitor                    0   400.0 100.0%  0.06 0.34   400.0 100.0%  0.29 0.54   391.1  94.5%  0.48 0.56
+  band + capacitor                    1   400.0 100.0%  0.06 0.35   400.0 100.0%  0.22 0.49   399.0  99.5%  0.41 0.50
+  band + capacitor                    2   400.0 100.0%  0.05 0.14   400.0 100.0%  0.21 0.42   396.6  99.0%  0.38 0.47
+  band + capacitor                 mean   400.0 100.0%  0.06 0.28   400.0 100.0%  0.24 0.49   395.6  97.7%  0.43 0.51
+  decimal all + capacitor             0   400.0 100.0%  0.03 0.01   399.0  99.5%  0.30 0.25   192.3  16.5%  0.77 0.32
+  decimal all + capacitor             1   400.0 100.0%  0.06 0.31   400.0 100.0%  0.35 0.35   258.6  34.5%  0.79 0.33
+  decimal all + capacitor             2   400.0 100.0%  0.04 0.01   400.0 100.0%  0.19 0.35   396.4  99.0%  0.43 0.46
+  decimal all + capacitor          mean   400.0 100.0%  0.04 0.11   399.7  99.8%  0.28 0.32   282.4  50.0%  0.66 0.37
+  bounded 0..1 + capacitor            0   400.0 100.0%  0.04 0.01   400.0 100.0%  0.25 0.10   395.3  98.5%  0.60 0.13
+  bounded 0..1 + capacitor            1   400.0 100.0%  0.03 0.02   398.1  99.5%  0.23 0.19   396.8  98.5%  0.47 0.20
+  bounded 0..1 + capacitor            2   400.0 100.0%  0.04 0.01   400.0 100.0%  0.19 0.11   400.0 100.0%  0.36 0.13
+  bounded 0..1 + capacitor         mean   400.0 100.0%  0.03 0.01   399.4  99.8%  0.22 0.13   397.4  99.0%  0.48 0.15
+  signed bounded + capacitor          0   400.0 100.0%  0.03 0.01   400.0 100.0%  0.21 0.19   305.0  51.0%  0.74 0.21
+  signed bounded + capacitor          1   400.0 100.0%  0.03 0.22   400.0 100.0%  0.16 0.31   400.0 100.0%  0.37 0.39
+  signed bounded + capacitor          2   400.0 100.0%  0.02 0.01   400.0 100.0%  0.19 0.26   397.2  98.0%  0.45 0.30
+  signed bounded + capacitor       mean   400.0 100.0%  0.03 0.08   400.0 100.0%  0.19 0.25   367.4  83.0%  0.52 0.30
+  tanh stand-in *                     0   400.0 100.0%  0.02 0.01   400.0 100.0%  0.18 0.27   400.0 100.0%  0.39 0.33
+  tanh stand-in *                     1   400.0 100.0%  0.02 0.01   400.0 100.0%  0.16 0.30   400.0 100.0%  0.34 0.35
+  tanh stand-in *                     2   400.0 100.0%  0.02 0.01   400.0 100.0%  0.16 0.26   397.6  98.5%  0.42 0.30
+  tanh stand-in *                  mean   400.0 100.0%  0.02 0.01   400.0 100.0%  0.16 0.28   399.2  99.5%  0.38 0.33
+SPEEDS THE BRAINS NEVER DROVE AT (evolved at 10 m/s only; 400 m cap, no noise). Each cell: distance m, completed, offset m, steer change
+  brain                        evo seed                   m/s 5.0                   m/s 7.5                  m/s 10.0                  m/s 15.0                  m/s 20.0
+  hand rule (KP 4.0)                  -   400.0 100.0%  0.02 0.00   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   262.3  61.0%  0.09 0.03   184.8  41.0%  0.12 0.06
+  band                                0   400.0 100.0%  0.06 0.27   399.8 100.0%  0.06 0.27   400.0 100.0%  0.06 0.30   400.5 100.0%  0.16 0.35   302.0  57.5%  0.47 0.35
+  band                                1   400.0 100.0%  0.04 0.18   399.8 100.0%  0.04 0.18   400.0 100.0%  0.04 0.19   400.5 100.0%  0.12 0.27   397.0  99.0%  0.50 0.29
+  band                                2   400.0 100.0%  0.06 0.19   399.8 100.0%  0.05 0.20   400.0 100.0%  0.05 0.22   400.5 100.0%  0.07 0.26   396.4  98.5%  0.28 0.28
+  band                             mean   400.0 100.0%  0.05 0.21   399.8 100.0%  0.05 0.22   400.0 100.0%  0.05 0.24   400.5 100.0%  0.12 0.29   365.1  85.0%  0.41 0.31
+  decimal motor                       0   400.0 100.0%  0.04 0.28   399.8 100.0%  0.04 0.30   400.0 100.0%  0.04 0.33   400.5 100.0%  0.07 0.38   400.0 100.0%  0.15 0.38
+  decimal motor                       1   400.0 100.0%  0.04 0.23   399.8 100.0%  0.04 0.24   400.0 100.0%  0.05 0.25   400.5 100.0%  0.09 0.29   393.6  96.0%  0.29 0.31
+  decimal motor                       2   400.0 100.0%  0.05 0.15   399.8 100.0%  0.05 0.15   400.0 100.0%  0.05 0.16   400.5 100.0%  0.07 0.19   400.0 100.0%  0.12 0.23
+  decimal motor                    mean   400.0 100.0%  0.05 0.22   399.8 100.0%  0.04 0.23   400.0 100.0%  0.05 0.25   400.5 100.0%  0.08 0.29   397.9  98.7%  0.19 0.30
+  decimal all                         0   400.0 100.0%  0.03 0.01   399.8 100.0%  0.03 0.01   400.0 100.0%  0.03 0.01   390.9  97.5%  0.04 0.02   288.5  67.0%  0.16 0.16
+  decimal all                         1   400.0 100.0%  0.02 0.00   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   400.5 100.0%  0.03 0.01   400.0 100.0%  0.05 0.03
+  decimal all                         2   400.0 100.0%  0.02 0.00   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   400.5 100.0%  0.02 0.03   398.2  99.5%  0.12 0.13
+  decimal all                      mean   400.0 100.0%  0.02 0.00   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   397.3  99.2%  0.03 0.02   362.2  88.8%  0.11 0.11
+  bounded 0..1                        0   400.0 100.0%  0.02 0.01   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   400.5 100.0%  0.03 0.02   398.1  99.5%  0.09 0.09
+  bounded 0..1                        1   400.0 100.0%  0.02 0.01   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   400.5 100.0%  0.03 0.02   398.2  99.5%  0.06 0.06
+  bounded 0..1                        2   400.0 100.0%  0.02 0.00   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   396.7  99.0%  0.06 0.04    92.4   0.0%  0.96 0.26
+  bounded 0..1                     mean   400.0 100.0%  0.02 0.01   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   399.2  99.7%  0.04 0.03   296.2  66.3%  0.37 0.14
+  signed bounded                      0   400.0 100.0%  0.02 0.01   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   398.6  99.5%  0.04 0.02   161.3  30.0%  0.31 0.10
+  signed bounded                      1   400.0 100.0%  0.03 0.00   399.8 100.0%  0.03 0.01   400.0 100.0%  0.03 0.01   400.5 100.0%  0.03 0.02   378.0  93.0%  0.06 0.03
+  signed bounded                      2   400.0 100.0%  0.03 0.00   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   352.4  85.0%  0.07 0.03   187.5  40.5%  0.16 0.06
+  signed bounded                   mean   400.0 100.0%  0.03 0.01   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   383.8  94.8%  0.05 0.02   242.3  54.5%  0.18 0.06
+  band + capacitor                    0   400.0 100.0%  0.07 0.30   399.8 100.0%  0.05 0.32   400.0 100.0%  0.06 0.34   388.7  96.0%  0.15 0.41   109.9   1.5%  0.67 0.38
+  band + capacitor                    1   400.0 100.0%  0.05 0.33   399.8 100.0%  0.05 0.33   400.0 100.0%  0.06 0.35   400.5 100.0%  0.22 0.40   213.6  19.0%  0.65 0.36
+  band + capacitor                    2   400.0 100.0%  0.06 0.13   399.8 100.0%  0.05 0.13   400.0 100.0%  0.05 0.14   398.7  99.5%  0.15 0.30   273.8  50.5%  0.54 0.36
+  band + capacitor                 mean   400.0 100.0%  0.06 0.25   399.8 100.0%  0.05 0.26   400.0 100.0%  0.06 0.28   396.0  98.5%  0.17 0.37   199.1  23.7%  0.62 0.37
+  decimal all + capacitor             0   400.0 100.0%  0.02 0.00   399.8 100.0%  0.03 0.01   400.0 100.0%  0.03 0.01   315.2  74.5%  0.11 0.04    51.1   2.0%  0.74 0.21
+  decimal all + capacitor             1   400.0 100.0%  0.04 0.30   399.8 100.0%  0.05 0.31   400.0 100.0%  0.06 0.31    54.3   0.0%  1.08 0.23    26.0   0.0%  1.07 0.31
+  decimal all + capacitor             2   400.0 100.0%  0.03 0.01   399.8 100.0%  0.03 0.01   400.0 100.0%  0.04 0.01   272.1  63.5%  0.21 0.06    31.9   0.0%  0.99 0.27
+  decimal all + capacitor          mean   400.0 100.0%  0.03 0.10   399.8 100.0%  0.04 0.11   400.0 100.0%  0.04 0.11   213.8  46.0%  0.47 0.11    36.3   0.7%  0.93 0.26
+  bounded 0..1 + capacitor            0   400.0 100.0%  0.04 0.00   399.8 100.0%  0.04 0.01   400.0 100.0%  0.04 0.01   400.5 100.0%  0.07 0.02   317.1  69.0%  0.39 0.10
+  bounded 0..1 + capacitor            1   400.0 100.0%  0.02 0.01   399.8 100.0%  0.02 0.01   400.0 100.0%  0.03 0.02    62.6   0.0%  1.19 0.17    28.4   0.0%  1.18 0.22
+  bounded 0..1 + capacitor            2   400.0 100.0%  0.03 0.01   399.8 100.0%  0.03 0.01   400.0 100.0%  0.04 0.01   396.7  99.0%  0.22 0.11   360.4  87.5%  0.71 0.12
+  bounded 0..1 + capacitor         mean   400.0 100.0%  0.03 0.00   399.8 100.0%  0.03 0.01   400.0 100.0%  0.03 0.01   286.6  66.3%  0.49 0.10   235.3  52.2%  0.76 0.15
+  signed bounded + capacitor          0   400.0 100.0%  0.02 0.00   399.8 100.0%  0.02 0.01   400.0 100.0%  0.03 0.01   240.4  54.5%  0.12 0.04    41.1   0.0%  0.81 0.23
+  signed bounded + capacitor          1   400.0 100.0%  0.03 0.22   399.8 100.0%  0.03 0.23   400.0 100.0%  0.03 0.22   398.6  99.5%  0.07 0.24   215.4  48.5%  0.18 0.27
+  signed bounded + capacitor          2   400.0 100.0%  0.02 0.01   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   250.3  53.5%  0.24 0.08    31.4   0.0%  1.04 0.26
+  signed bounded + capacitor       mean   400.0 100.0%  0.02 0.08   399.8 100.0%  0.02 0.08   400.0 100.0%  0.03 0.08   296.4  69.2%  0.14 0.12    96.0  16.2%  0.68 0.25
+  tanh stand-in *                     0   400.0 100.0%  0.02 0.00   399.8 100.0%  0.01 0.01   400.0 100.0%  0.02 0.01   399.9  99.5%  0.11 0.07    57.0   4.5%  0.75 0.21
+  tanh stand-in *                     1   400.0 100.0%  0.02 0.00   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   400.5 100.0%  0.02 0.02   398.1  99.5%  0.06 0.05
+  tanh stand-in *                     2   400.0 100.0%  0.02 0.00   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   309.0  70.5%  0.13 0.04    88.2  12.5%  0.44 0.13
+  tanh stand-in *                  mean   400.0 100.0%  0.02 0.00   399.8 100.0%  0.02 0.01   400.0 100.0%  0.02 0.01   369.8  90.0%  0.08 0.04   181.1  38.8%  0.41 0.13
+LEAKS EVOLUTION CHOSE for the capacitor bodies: how many neurons have each time constant (in ticks; 0.05 = no leak), for the 18 inter and command neurons and for the motor neurons, and the mean time constant of the 18
+  brain                        evo seed    0.05   1.0   2.0   4.0   8.0   mean of the 18   motors
+  band + capacitor                    0       5     3     3     1     6             3.40   1.0
+  band + capacitor                    1       4     6     4     2     2             2.12   1.0
+  band + capacitor                    2       6     6     4     1     1             1.46   0.05
+  band + capacitor              3 seeds      15    15    11     4     9             2.33
+  decimal all + capacitor             0       1     2     6     4     5             3.89   0.05, 1.0
+  decimal all + capacitor             1       7     4     2     3     2             2.02   2.0, 8.0
+  decimal all + capacitor             2       2     2     5     5     4             3.56   1.0, 8.0
+  decimal all + capacitor       3 seeds      10     8    13    12    11             3.16
+  bounded 0..1 + capacitor            0       9     6     0     1     2             1.47   8.0, 8.0
+  bounded 0..1 + capacitor            1       6     0     7     3     2             2.35   4.0, 4.0
+  bounded 0..1 + capacitor            2       4     4     5     2     3             2.57   0.05, 0.05
+  bounded 0..1 + capacitor      3 seeds      19    10    12     6     7             2.13
+  signed bounded + capacitor          0       8     2     3     3     2             2.02   2.0
+  signed bounded + capacitor          1       3     4     4     3     4             3.12   0.05
+  signed bounded + capacitor          2       5     6     3     0     4             2.46   1.0
+  signed bounded + capacitor    3 seeds      16    12    10     6    10             2.53
+TRAINING CURVES: the score of the best brain of a generation on that generation's 8 new roads (so it jumps about from one generation to the next); the mean of the last 20 generations, of the 20 before, and the straight-line slope over the last 20, per generation
+  brain                        evo seed    gen 1   gen 10   gen 25   gen 50   gen 75  gen 100   last 20  20 before  slope / gen
+  band                                0    0.699    0.819    0.970    0.976    0.976    0.978    0.9771     0.9770     +0.00002
+  band                                1    0.100    0.966    0.975    0.978    0.986    0.987    0.9861     0.9839     -0.00002
+  band                                2    0.655    0.969    0.967    0.970    0.980    0.982    0.9845     0.9750     -0.00000
+  band                             mean    0.485    0.918    0.971    0.975    0.981    0.982    0.9826     0.9786     -0.00000
+  decimal motor                       0    0.493    0.962    0.972    0.983    0.986    0.986    0.9854     0.9859     +0.00004
+  decimal motor                       1    0.911    0.971    0.979    0.979    0.981    0.984    0.9829     0.9814     +0.00005
+  decimal motor                       2    0.309    0.942    0.978    0.981    0.985    0.982    0.9844     0.9830     -0.00006
+  decimal motor                    mean    0.571    0.958    0.976    0.981    0.984    0.984    0.9842     0.9834     +0.00001
+  decimal all                         0    0.140    0.811    0.982    0.990    0.991    0.991    0.9911     0.9908     -0.00003
+  decimal all                         1    0.505    0.859    0.978    0.993    0.992    0.993    0.9928     0.9929     -0.00005
+  decimal all                         2    0.096    0.967    0.991    0.993    0.994    0.991    0.9938     0.9927     -0.00010
+  decimal all                      mean    0.247    0.879    0.984    0.992    0.992    0.992    0.9926     0.9921     -0.00006
+  bounded 0..1                        0    0.413    0.926    0.973    0.988    0.991    0.992    0.9910     0.9906     +0.00005
+  bounded 0..1                        1    0.915    0.943    0.987    0.992    0.993    0.993    0.9932     0.9923     -0.00003
+  bounded 0..1                        2    0.719    0.965    0.987    0.992    0.993    0.991    0.9930     0.9919     -0.00008
+  bounded 0..1                     mean    0.683    0.945    0.982    0.990    0.992    0.992    0.9924     0.9916     -0.00002
+  signed bounded                      0    0.826    0.955    0.993    0.994    0.993    0.993    0.9933     0.9933     +0.00002
+  signed bounded                      1    0.594    0.942    0.982    0.989    0.989    0.988    0.9894     0.9889     -0.00006
+  signed bounded                      2    0.738    0.961    0.991    0.990    0.992    0.989    0.9919     0.9910     -0.00012
+  signed bounded                   mean    0.719    0.953    0.989    0.991    0.991    0.990    0.9915     0.9911     -0.00005
+  band + capacitor                    0    0.300    0.793    0.951    0.967    0.980    0.981    0.9809     0.9799     -0.00003
+  band + capacitor                    1    0.091    0.829    0.951    0.964    0.972    0.980    0.9765     0.9711     +0.00042
+  band + capacitor                    2    0.183    0.852    0.961    0.979    0.984    0.982    0.9841     0.9817     -0.00011
+  band + capacitor                 mean    0.191    0.825    0.954    0.970    0.979    0.981    0.9805     0.9776     +0.00009
+  decimal all + capacitor             0    0.108    0.915    0.974    0.988    0.989    0.989    0.9896     0.9897     +0.00002
+  decimal all + capacitor             1    0.284    0.897    0.955    0.975    0.977    0.980    0.9808     0.9780     +0.00001
+  decimal all + capacitor             2    0.121    0.638    0.972    0.981    0.988    0.988    0.9886     0.9858     -0.00001
+  decimal all + capacitor          mean    0.171    0.817    0.967    0.981    0.985    0.986    0.9863     0.9845     +0.00000
+  bounded 0..1 + capacitor            0    0.203    0.925    0.953    0.973    0.979    0.986    0.9876     0.9793     +0.00003
+  bounded 0..1 + capacitor            1    0.908    0.968    0.985    0.985    0.989    0.991    0.9903     0.9891     -0.00004
+  bounded 0..1 + capacitor            2    0.404    0.961    0.976    0.988    0.991    0.986    0.9887     0.9865     -0.00012
+  bounded 0..1 + capacitor         mean    0.505    0.951    0.971    0.982    0.986    0.988    0.9889     0.9850     -0.00004
+  signed bounded + capacitor          0    0.636    0.971    0.980    0.991    0.991    0.992    0.9915     0.9915     -0.00000
+  signed bounded + capacitor          1    0.611    0.924    0.978    0.985    0.988    0.988    0.9883     0.9876     -0.00005
+  signed bounded + capacitor          2    0.717    0.953    0.967    0.984    0.992    0.990    0.9929     0.9891     -0.00004
+  signed bounded + capacitor       mean    0.655    0.949    0.975    0.987    0.990    0.990    0.9909     0.9894     -0.00003
+  tanh stand-in *                     0    0.868    0.967    0.996    0.995    0.995    0.994    0.9946     0.9949     -0.00004
+  tanh stand-in *                     1    0.123    0.933    0.984    0.989    0.993    0.993    0.9934     0.9928     -0.00005
+  tanh stand-in *                     2    0.743    0.977    0.984    0.992    0.994    0.991    0.9940     0.9918     -0.00011
+  tanh stand-in *                  mean    0.578    0.959    0.988    0.992    0.994    0.993    0.9940     0.9931     -0.00007
+-> results.json

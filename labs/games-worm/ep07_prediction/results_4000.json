@@ -1,0 +1,3104 @@
+{
+ "hand rule": {
+  "life": 2115.87,
+  "health": 87.0700457299754,
+  "food": 29.74,
+  "bonus": 12.67,
+  "poison": 0.49,
+  "bites": 5.015,
+  "bumps": 33.68,
+  "still_alive": 0
+ },
+ "fixed": {
+  "0": {
+   "life": 695.795,
+   "health": 57.48663151792714,
+   "food": 1.05,
+   "bonus": 0.905,
+   "poison": 0.75,
+   "bites": 0.63,
+   "bumps": 0.17,
+   "still_alive": 0,
+   "same": 200,
+   "changed": 0.0,
+   "plastic_synapses": 0,
+   "card": {
+    "learns poison": {
+     "met": 121,
+     "lives": 24,
+     "share": 0.5,
+     "compared": 24,
+     "share_compared": 0.5,
+     "not_yet": 0.49903800288376443,
+     "difference": 0.0009619971162355481,
+     "learner_lives": 12,
+     "not_yet_windows": 2436
+    },
+    "remembers poison": {
+     "lives": 4,
+     "late": 0.5083333333333333,
+     "early_same_lives": 0.46499999999999997,
+     "kept_lives": 2,
+     "compared": 4,
+     "late_compared": 0.5083333333333333,
+     "not_yet": 0.5075
+    },
+    "learns food": {
+     "met": 95,
+     "lives": 92,
+     "share": 0.528695652173913,
+     "compared": 92,
+     "share_compared": 0.528695652173913,
+     "not_yet": 0.4975358955085222,
+     "difference": 0.031159756665390875,
+     "learner_lives": 58,
+     "not_yet_windows": 5367
+    },
+    "remembers food": {
+     "lives": 12,
+     "late": 0.545,
+     "early_same_lives": 0.5166666666666667,
+     "kept_lives": 8,
+     "compared": 10,
+     "late_compared": 0.5573333333333333,
+     "not_yet": 0.503
+    },
+    "improves": {
+     "lives": 24,
+     "meals_early": 0.4270833333333333,
+     "meals_late": 0.3645833333333333,
+     "hurts_early": 0.17708333333333334,
+     "hurts_late": 0.010416666666666666,
+     "meals_better": 4,
+     "meals_same": 11,
+     "hurts_better": 12,
+     "hurts_same": 12
+    },
+    "one trial": {
+     "met": 121,
+     "lives": 5,
+     "more_poisons": 0.0,
+     "none": 5
+    }
+   },
+   "rate": 0,
+   "crate": 0,
+   "gamma": 0,
+   "fade": 0.5
+  },
+  "1": {
+   "life": 1163.305,
+   "health": 58.504690107913845,
+   "food": 7.595,
+   "bonus": 0.865,
+   "poison": 0.68,
+   "bites": 1.225,
+   "bumps": 3.25,
+   "still_alive": 12,
+   "same": 200,
+   "changed": 0.0,
+   "plastic_synapses": 0,
+   "card": {
+    "learns poison": {
+     "met": 84,
+     "lives": 29,
+     "share": 0.5064367816091955,
+     "compared": 29,
+     "share_compared": 0.5064367816091955,
+     "not_yet": 0.4990491863708245,
+     "difference": 0.007387595238370867,
+     "learner_lives": 12,
+     "not_yet_windows": 1710
+    },
+    "remembers poison": {
+     "lives": 17,
+     "late": 0.5156862745098039,
+     "early_same_lives": 0.49372549019607836,
+     "kept_lives": 6,
+     "compared": 17,
+     "late_compared": 0.5156862745098039,
+     "not_yet": 0.5014875629874985
+    },
+    "learns food": {
+     "met": 57,
+     "lives": 53,
+     "share": 0.6686792452830188,
+     "compared": 53,
+     "share_compared": 0.6686792452830188,
+     "not_yet": 0.5024452281801122,
+     "difference": 0.1662340171029067,
+     "learner_lives": 45,
+     "not_yet_windows": 2689
+    },
+    "remembers food": {
+     "lives": 40,
+     "late": 0.6968333333333334,
+     "early_same_lives": 0.696,
+     "kept_lives": 32,
+     "compared": 40,
+     "late_compared": 0.6968333333333334,
+     "not_yet": 0.4892854377104377
+    },
+    "improves": {
+     "lives": 55,
+     "meals_early": 0.8454545454545455,
+     "meals_late": 0.7363636363636363,
+     "hurts_early": 0.12272727272727273,
+     "hurts_late": 0.031818181818181815,
+     "meals_better": 15,
+     "meals_same": 10,
+     "hurts_better": 20,
+     "hurts_same": 30
+    },
+    "one trial": {
+     "met": 84,
+     "lives": 16,
+     "more_poisons": 0.125,
+     "none": 14
+    }
+   },
+   "rate": 0,
+   "crate": 0,
+   "gamma": 0,
+   "fade": 0.0
+  },
+  "2": {
+   "life": 1009.86,
+   "health": 60.71588217892879,
+   "food": 5.19,
+   "bonus": 1.345,
+   "poison": 0.87,
+   "bites": 2.67,
+   "bumps": 4.755,
+   "still_alive": 2,
+   "same": 200,
+   "changed": 0.0,
+   "plastic_synapses": 0,
+   "card": {
+    "learns poison": {
+     "met": 100,
+     "lives": 36,
+     "share": 0.5053703703703705,
+     "compared": 36,
+     "share_compared": 0.5053703703703705,
+     "not_yet": 0.5016378970226771,
+     "difference": 0.003732473347693263,
+     "learner_lives": 16,
+     "not_yet_windows": 1757
+    },
+    "remembers poison": {
+     "lives": 16,
+     "late": 0.4975,
+     "early_same_lives": 0.4916666666666667,
+     "kept_lives": 8,
+     "compared": 15,
+     "late_compared": 0.4951111111111111,
+     "not_yet": 0.49355215613967757
+    },
+    "learns food": {
+     "met": 77,
+     "lives": 71,
+     "share": 0.6316431924882628,
+     "compared": 71,
+     "share_compared": 0.6316431924882628,
+     "not_yet": 0.4995710232261812,
+     "difference": 0.13207216926208168,
+     "learner_lives": 51,
+     "not_yet_windows": 2217
+    },
+    "remembers food": {
+     "lives": 44,
+     "late": 0.6754545454545454,
+     "early_same_lives": 0.6439393939393939,
+     "kept_lives": 35,
+     "compared": 44,
+     "late_compared": 0.6754545454545454,
+     "not_yet": 0.4928358585858586
+    },
+    "improves": {
+     "lives": 56,
+     "meals_early": 0.6830357142857143,
+     "meals_late": 0.7723214285714286,
+     "hurts_early": 0.22321428571428573,
+     "hurts_late": 0.20535714285714285,
+     "meals_better": 22,
+     "meals_same": 15,
+     "hurts_better": 15,
+     "hurts_same": 27
+    },
+    "one trial": {
+     "met": 100,
+     "lives": 23,
+     "more_poisons": 0.17391304347826086,
+     "none": 19
+    }
+   },
+   "rate": 0,
+   "crate": 0,
+   "gamma": 0,
+   "fade": 0.8
+  }
+ },
+ "critic": {
+  "1": {
+   "life": 389.18,
+   "health": 50.407971027397764,
+   "food": 0.09,
+   "bonus": 0.08,
+   "poison": 0.155,
+   "bites": 0.195,
+   "bumps": 0.495,
+   "still_alive": 0,
+   "same": 200,
+   "changed": 0.0,
+   "plastic_synapses": 0,
+   "card": {
+    "learns poison": {
+     "met": 27,
+     "lives": 7,
+     "share": 0.5504761904761905,
+     "compared": 7,
+     "share_compared": 0.5504761904761905,
+     "not_yet": 0.49961281270571056,
+     "difference": 0.05086337777047996,
+     "learner_lives": 2,
+     "not_yet_windows": 1192
+    },
+    "remembers poison": {
+     "lives": 0,
+     "late": NaN,
+     "early_same_lives": NaN,
+     "kept_lives": 0,
+     "compared": 0,
+     "late_compared": NaN,
+     "not_yet": NaN
+    },
+    "learns food": {
+     "met": 16,
+     "lives": 16,
+     "share": 0.5304166666666666,
+     "compared": 16,
+     "share_compared": 0.5304166666666666,
+     "not_yet": 0.4986751870233096,
+     "difference": 0.03174147964335705,
+     "learner_lives": 11,
+     "not_yet_windows": 1952
+    },
+    "remembers food": {
+     "lives": 0,
+     "late": NaN,
+     "early_same_lives": NaN,
+     "kept_lives": 0,
+     "compared": 0,
+     "late_compared": NaN,
+     "not_yet": NaN
+    },
+    "improves": {
+     "lives": 0,
+     "meals_early": NaN,
+     "meals_late": NaN,
+     "hurts_early": NaN,
+     "hurts_late": NaN,
+     "meals_better": 0,
+     "meals_same": 0,
+     "hurts_better": 0,
+     "hurts_same": 0
+    },
+    "one trial": {
+     "met": 27,
+     "lives": 0,
+     "more_poisons": NaN,
+     "none": 0
+    }
+   },
+   "rate": 0,
+   "crate": 0.4,
+   "gamma": 0.9,
+   "fade": 0.5,
+   "meetings": {
+    "skipped": 0,
+    "food": [
+     {
+      "meetings": 16,
+      "lives": 16,
+      "p": -0.06922835274199998,
+      "surprise": 0.6151307708873142,
+      "r": 0.595625,
+      "size": 0.6151307708873142
+     },
+     {
+      "meetings": 2,
+      "lives": 2,
+      "p": 0.7629230716892512,
+      "surprise": 0.17813024280395373,
+      "r": 0.9775,
+      "size": 0.830311945749856
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "bonus": [
+     {
+      "meetings": 13,
+      "lives": 13,
+      "p": -0.00013529004148631437,
+      "surprise": 0.8281285303850491,
+      "r": 0.826153846153846,
+      "size": 0.8281285303850491
+     },
+     {
+      "meetings": 3,
+      "lives": 3,
+      "p": 0.8646055293191474,
+      "surprise": 0.3302355269551336,
+      "r": 1.1466666666666667,
+      "size": 0.6371574781378287
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "poison": [
+     {
+      "meetings": 27,
+      "lives": 27,
+      "p": 0.00027555468928403096,
+      "surprise": -0.5732049601681531,
+      "r": -0.5664814814814814,
+      "size": 0.5732049601681531
+     },
+     {
+      "meetings": 4,
+      "lives": 4,
+      "p": -0.5578277598794578,
+      "surprise": 0.12098867472325514,
+      "r": -0.32625,
+      "size": 0.30350274054437276
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "bite": [
+     {
+      "meetings": 30,
+      "lives": 30,
+      "p": -0.0029415108191465896,
+      "surprise": -0.39795828502951563,
+      "r": -0.4000000000000001,
+      "size": 0.39795828502951563
+     },
+     {
+      "meetings": 6,
+      "lives": 6,
+      "p": -0.041912078429808014,
+      "surprise": -0.39524589266100313,
+      "r": -0.4000000000000001,
+      "size": 0.39524589266100313
+     },
+     {
+      "meetings": 3,
+      "lives": 3,
+      "p": -0.09948200748365231,
+      "surprise": -0.22019345435834992,
+      "r": -0.22666666666666668,
+      "size": 0.22019345435834992
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "surprise per move": {
+     "lives": 0,
+     "early": NaN,
+     "late": NaN
+    }
+   },
+   "beliefs": {
+    "food": {
+     "lives": 200,
+     "belief": 0.021606501377475967,
+     "right": 41,
+     "met": 16,
+     "belief_met": 0.3582505866164635,
+     "right_met": 13
+    },
+    "bonus": {
+     "lives": 200,
+     "belief": 0.02496362030464897,
+     "right": 33,
+     "met": 13,
+     "belief_met": 0.5590279564759647,
+     "right_met": 12
+    },
+    "poison": {
+     "lives": 200,
+     "belief": -0.03084696048227054,
+     "right": 43,
+     "met": 27,
+     "belief_met": -0.3011688874290377,
+     "right_met": 25
+    },
+    "predator": {
+     "lives": 200,
+     "belief": -0.0067761314357221115,
+     "right": 48,
+     "met": 30,
+     "belief_met": -0.08823748566203951,
+     "right_met": 27
+    }
+   },
+   "critic_weights": [
+    0.002674707058902559,
+    0.008000540139820662,
+    -0.003533317188431194,
+    -0.0009510493408473827,
+    -8.831779379718467e-06,
+    0.0007570123896475608,
+    -0.003981783758607859,
+    -0.00034386315740622897,
+    0.00032729061902899673,
+    0.0027551601387196967,
+    -0.0008902248272802605,
+    0.003157050740462402,
+    0.0003766569716696439,
+    0.00028089605843838774,
+    -0.030447283272857447,
+    0.005135992685800503,
+    -0.004777298278507865
+   ],
+   "off": {
+    "life": 391.29,
+    "health": 49.97169065548118,
+    "food": 0.085,
+    "bonus": 0.075,
+    "poison": 0.135,
+    "bites": 0.155,
+    "bumps": 0.385,
+    "still_alive": 0,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": -2.11,
+    "life_gain_se": 4.846030287538314,
+    "longer": 8,
+    "equal": 173,
+    "shorter": 19,
+    "food_gain": 0.005,
+    "food_gain_se": 0.01325721572745276,
+    "card": {
+     "learns poison": {
+      "met": 26,
+      "lives": 8,
+      "share": 0.5083333333333333,
+      "compared": 8,
+      "share_compared": 0.5083333333333333,
+      "not_yet": 0.49898274181622637,
+      "difference": 0.00935059151710696,
+      "learner_lives": 3,
+      "not_yet_windows": 1389
+     },
+     "remembers poison": {
+      "lives": 0,
+      "late": NaN,
+      "early_same_lives": NaN,
+      "kept_lives": 0,
+      "compared": 0,
+      "late_compared": NaN,
+      "not_yet": NaN
+     },
+     "learns food": {
+      "met": 16,
+      "lives": 15,
+      "share": 0.5253333333333333,
+      "compared": 15,
+      "share_compared": 0.5253333333333333,
+      "not_yet": 0.5019022097721878,
+      "difference": 0.023431123561145566,
+      "learner_lives": 9,
+      "not_yet_windows": 1975
+     },
+     "remembers food": {
+      "lives": 0,
+      "late": NaN,
+      "early_same_lives": NaN,
+      "kept_lives": 0,
+      "compared": 0,
+      "late_compared": NaN,
+      "not_yet": NaN
+     },
+     "improves": {
+      "lives": 0,
+      "meals_early": NaN,
+      "meals_late": NaN,
+      "hurts_early": NaN,
+      "hurts_late": NaN,
+      "meals_better": 0,
+      "meals_same": 0,
+      "hurts_better": 0,
+      "hurts_same": 0
+     },
+     "one trial": {
+      "met": 26,
+      "lives": 0,
+      "more_poisons": NaN,
+      "none": 0
+     }
+    }
+   },
+   "short": {
+    "life": 389.18,
+    "food": 0.09,
+    "off_life": 391.29,
+    "off_food": 0.085,
+    "life_gain": -2.11,
+    "life_gain_se": 4.846030287538314,
+    "food_gain": 0.005,
+    "food_gain_se": 0.01325721572745276,
+    "longer": 8,
+    "equal": 173,
+    "shorter": 19
+   },
+   "frozen": {
+    "life": 391.815,
+    "health": 50.347029101786994,
+    "food": 0.09,
+    "bonus": 0.08,
+    "poison": 0.16,
+    "bites": 0.19,
+    "bumps": 0.18,
+    "still_alive": 0,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": -2.635,
+    "life_gain_se": 2.177502343807331,
+    "longer": 2,
+    "equal": 196,
+    "shorter": 2,
+    "food_gain": 0.0,
+    "food_gain_se": 0.0
+   }
+  },
+  "2": {
+   "life": 476.915,
+   "health": 54.03042758054345,
+   "food": 0.425,
+   "bonus": 0.125,
+   "poison": 0.45,
+   "bites": 0.34,
+   "bumps": 1.06,
+   "still_alive": 0,
+   "same": 200,
+   "changed": 0.0,
+   "plastic_synapses": 0,
+   "card": {
+    "learns poison": {
+     "met": 84,
+     "lives": 4,
+     "share": 0.6,
+     "compared": 4,
+     "share_compared": 0.6,
+     "not_yet": 0.5101983842790022,
+     "difference": 0.0898016157209978,
+     "learner_lives": 1,
+     "not_yet_windows": 218
+    },
+    "remembers poison": {
+     "lives": 0,
+     "late": NaN,
+     "early_same_lives": NaN,
+     "kept_lives": 0,
+     "compared": 0,
+     "late_compared": NaN,
+     "not_yet": NaN
+    },
+    "learns food": {
+     "met": 66,
+     "lives": 65,
+     "share": 0.5241025641025642,
+     "compared": 65,
+     "share_compared": 0.5241025641025642,
+     "not_yet": 0.49425944540752503,
+     "difference": 0.02984311869503909,
+     "learner_lives": 41,
+     "not_yet_windows": 2070
+    },
+    "remembers food": {
+     "lives": 0,
+     "late": NaN,
+     "early_same_lives": NaN,
+     "kept_lives": 0,
+     "compared": 0,
+     "late_compared": NaN,
+     "not_yet": NaN
+    },
+    "improves": {
+     "lives": 5,
+     "meals_early": 0.25,
+     "meals_late": 0.25,
+     "hurts_early": 0.0,
+     "hurts_late": 0.05,
+     "meals_better": 1,
+     "meals_same": 3,
+     "hurts_better": 0,
+     "hurts_same": 4
+    },
+    "one trial": {
+     "met": 84,
+     "lives": 0,
+     "more_poisons": NaN,
+     "none": 0
+    }
+   },
+   "rate": 0,
+   "crate": 0.2,
+   "gamma": 0.9,
+   "fade": 0.9,
+   "meetings": {
+    "skipped": 0,
+    "food": [
+     {
+      "meetings": 66,
+      "lives": 66,
+      "p": 0.0074706958325587375,
+      "surprise": 1.1207728102877825,
+      "r": 1.133409090909091,
+      "size": 1.1207728102877825
+     },
+     {
+      "meetings": 16,
+      "lives": 16,
+      "p": 0.2031303253426946,
+      "surprise": 1.0513473881589497,
+      "r": 1.2815625000000002,
+      "size": 1.0694464329067583
+     },
+     {
+      "meetings": 3,
+      "lives": 3,
+      "p": 0.38569352321252964,
+      "surprise": 1.1249098646639546,
+      "r": 1.5750000000000002,
+      "size": 1.1249098646639546
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "bonus": [
+     {
+      "meetings": 22,
+      "lives": 22,
+      "p": 0.03212363058884162,
+      "surprise": 1.4458608849275114,
+      "r": 1.4913636363636364,
+      "size": 1.4458608849275114
+     },
+     {
+      "meetings": 3,
+      "lives": 3,
+      "p": 0.30076179369673384,
+      "surprise": 1.3529337509873616,
+      "r": 1.7316666666666667,
+      "size": 1.3529337509873616
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "poison": [
+     {
+      "meetings": 84,
+      "lives": 84,
+      "p": 0.043480885457660635,
+      "surprise": -0.44481986008992536,
+      "r": -0.4052976190476191,
+      "size": 0.44481986008992536
+     },
+     {
+      "meetings": 5,
+      "lives": 5,
+      "p": -0.057734127981863725,
+      "surprise": -0.23928369502242983,
+      "r": -0.29000000000000004,
+      "size": 0.2985843401182119
+     },
+     {
+      "meetings": 1,
+      "lives": 1,
+      "p": -0.06783990586438174,
+      "surprise": -0.4263077426234475,
+      "r": -0.525,
+      "size": 0.4263077426234475
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "bite": [
+     {
+      "meetings": 60,
+      "lives": 60,
+      "p": 0.008723033233306221,
+      "surprise": -0.22554127240168012,
+      "r": -0.22458333333333336,
+      "size": 0.22668501833020868
+     },
+     {
+      "meetings": 6,
+      "lives": 6,
+      "p": 0.02402252185632563,
+      "surprise": -0.1799531749932927,
+      "r": -0.19083333333333333,
+      "size": 0.1799531749932927
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "surprise per move": {
+     "lives": 5,
+     "early": 0.006136549028881685,
+     "late": 0.008466700561745628
+    }
+   },
+   "beliefs": {
+    "food": {
+     "lives": 200,
+     "belief": 0.0733231982390012,
+     "right": 78,
+     "met": 66,
+     "belief_met": 0.23585236337069126,
+     "right_met": 65
+    },
+    "bonus": {
+     "lives": 200,
+     "belief": 0.04535083501381515,
+     "right": 76,
+     "met": 22,
+     "belief_met": 0.3020253220243664,
+     "right_met": 22
+    },
+    "poison": {
+     "lives": 200,
+     "belief": -0.0026131577733685294,
+     "right": 92,
+     "met": 84,
+     "belief_met": -0.05248382241755789,
+     "right_met": 68
+    },
+    "predator": {
+     "lives": 200,
+     "belief": 0.018008809861975453,
+     "right": 91,
+     "met": 62,
+     "belief_met": 0.009039686599976506,
+     "right_met": 35
+    }
+   },
+   "critic_weights": [
+    0.02943169538707461,
+    0.008777342849000154,
+    0.016881907492677414,
+    -0.016183330617320663,
+    0.00823482220402822,
+    0.005663714844831938,
+    0.0008273782515875025,
+    0.006112207888584088,
+    0.005324398789889429,
+    0.003009074166438726,
+    0.0008649165000006651,
+    0.0019509290165856787,
+    -0.006438266986331296,
+    -0.0010015310609671555,
+    -0.04992685221507315,
+    0.00022247321617256327,
+    -0.00021550882773933405
+   ],
+   "off": {
+    "life": 471.325,
+    "health": 54.28904359026339,
+    "food": 0.44,
+    "bonus": 0.11,
+    "poison": 0.44,
+    "bites": 0.385,
+    "bumps": 1.52,
+    "still_alive": 0,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": 5.59,
+    "life_gain_se": 12.094621068639153,
+    "longer": 48,
+    "equal": 113,
+    "shorter": 39,
+    "food_gain": -0.015,
+    "food_gain_se": 0.034347836458017776,
+    "card": {
+     "learns poison": {
+      "met": 79,
+      "lives": 4,
+      "share": 0.47833333333333333,
+      "compared": 4,
+      "share_compared": 0.47833333333333333,
+      "not_yet": 0.5079475949975949,
+      "difference": -0.029614261664261607,
+      "learner_lives": 3,
+      "not_yet_windows": 196
+     },
+     "remembers poison": {
+      "lives": 0,
+      "late": NaN,
+      "early_same_lives": NaN,
+      "kept_lives": 0,
+      "compared": 0,
+      "late_compared": NaN,
+      "not_yet": NaN
+     },
+     "learns food": {
+      "met": 65,
+      "lives": 65,
+      "share": 0.5357948717948718,
+      "compared": 64,
+      "share_compared": 0.535625,
+      "not_yet": 0.5042491174140836,
+      "difference": 0.03137588258591634,
+      "learner_lives": 39,
+      "not_yet_windows": 2160
+     },
+     "remembers food": {
+      "lives": 0,
+      "late": NaN,
+      "early_same_lives": NaN,
+      "kept_lives": 0,
+      "compared": 0,
+      "late_compared": NaN,
+      "not_yet": NaN
+     },
+     "improves": {
+      "lives": 4,
+      "meals_early": 0.25,
+      "meals_late": 0.3125,
+      "hurts_early": 0.0625,
+      "hurts_late": 0.0625,
+      "meals_better": 1,
+      "meals_same": 3,
+      "hurts_better": 1,
+      "hurts_same": 2
+     },
+     "one trial": {
+      "met": 79,
+      "lives": 0,
+      "more_poisons": NaN,
+      "none": 0
+     }
+    }
+   },
+   "short": {
+    "life": 476.915,
+    "food": 0.425,
+    "off_life": 470.53,
+    "off_food": 0.44,
+    "life_gain": 6.385,
+    "life_gain_se": 11.729233070285767,
+    "food_gain": -0.015,
+    "food_gain_se": 0.034347836458017776,
+    "longer": 48,
+    "equal": 113,
+    "shorter": 39
+   },
+   "frozen": {
+    "life": 469.38,
+    "health": 54.026961148898266,
+    "food": 0.42,
+    "bonus": 0.11,
+    "poison": 0.45,
+    "bites": 0.33,
+    "bumps": 1.16,
+    "still_alive": 0,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": 7.535,
+    "life_gain_se": 10.003953684499368,
+    "longer": 17,
+    "equal": 169,
+    "shorter": 14,
+    "food_gain": 0.005,
+    "food_gain_se": 0.026043546833300076
+   }
+  },
+  "0": {
+   "life": 833.46,
+   "health": 56.680786241840195,
+   "food": 1.825,
+   "bonus": 0.53,
+   "poison": 0.74,
+   "bites": 0.54,
+   "bumps": 0.735,
+   "still_alive": 0,
+   "same": 200,
+   "changed": 0.0,
+   "plastic_synapses": 0,
+   "card": {
+    "learns poison": {
+     "met": 112,
+     "lives": 17,
+     "share": 0.5368627450980392,
+     "compared": 17,
+     "share_compared": 0.5368627450980392,
+     "not_yet": 0.5092696552667337,
+     "difference": 0.02759308983130548,
+     "learner_lives": 8,
+     "not_yet_windows": 1299
+    },
+    "remembers poison": {
+     "lives": 1,
+     "late": 0.41333333333333333,
+     "early_same_lives": 0.44666666666666666,
+     "kept_lives": 1,
+     "compared": 1,
+     "late_compared": 0.41333333333333333,
+     "not_yet": 0.5175308641975308
+    },
+    "learns food": {
+     "met": 88,
+     "lives": 86,
+     "share": 0.5664341085271317,
+     "compared": 86,
+     "share_compared": 0.5664341085271317,
+     "not_yet": 0.5134744409665565,
+     "difference": 0.05295966756057528,
+     "learner_lives": 49,
+     "not_yet_windows": 2885
+    },
+    "remembers food": {
+     "lives": 30,
+     "late": 0.5402222222222223,
+     "early_same_lives": 0.5744444444444444,
+     "kept_lives": 12,
+     "compared": 28,
+     "late_compared": 0.545952380952381,
+     "not_yet": 0.5147619047619048
+    },
+    "improves": {
+     "lives": 35,
+     "meals_early": 0.32857142857142857,
+     "meals_late": 0.39285714285714285,
+     "hurts_early": 0.02142857142857143,
+     "hurts_late": 0.014285714285714285,
+     "meals_better": 14,
+     "meals_same": 14,
+     "hurts_better": 3,
+     "hurts_same": 30
+    },
+    "one trial": {
+     "met": 112,
+     "lives": 1,
+     "more_poisons": 0.0,
+     "none": 1
+    }
+   },
+   "rate": 0,
+   "crate": 0.4,
+   "gamma": 0.5,
+   "fade": 0.8,
+   "meetings": {
+    "skipped": 1,
+    "food": [
+     {
+      "meetings": 87,
+      "lives": 87,
+      "p": 0.003788806002203026,
+      "surprise": 1.03569457202043,
+      "r": 1.058735632183908,
+      "size": 1.03569457202043
+     },
+     {
+      "meetings": 55,
+      "lives": 55,
+      "p": 0.1717476172166029,
+      "surprise": 0.7910328355186733,
+      "r": 1.057,
+      "size": 0.8030257380524688
+     },
+     {
+      "meetings": 40,
+      "lives": 40,
+      "p": 0.22846025361011235,
+      "surprise": 0.6550334636515853,
+      "r": 0.9984999999999999,
+      "size": 0.6860289358524425
+     },
+     {
+      "meetings": 182,
+      "lives": 28,
+      "p": 0.38147860895825864,
+      "surprise": 0.5440092366498215,
+      "r": 1.0302747252747253,
+      "size": 0.6199800460474111
+     }
+    ],
+    "bonus": [
+     {
+      "meetings": 43,
+      "lives": 43,
+      "p": 0.02770455599273828,
+      "surprise": 1.3589743212800405,
+      "r": 1.4106976744186046,
+      "size": 1.3589743212800405
+     },
+     {
+      "meetings": 25,
+      "lives": 25,
+      "p": 0.19860991836679667,
+      "surprise": 1.1230953562741768,
+      "r": 1.4994,
+      "size": 1.1230953562741768
+     },
+     {
+      "meetings": 17,
+      "lives": 17,
+      "p": 0.3852235078613287,
+      "surprise": 0.7001483134264878,
+      "r": 1.2411764705882353,
+      "size": 0.7470840188030637
+     },
+     {
+      "meetings": 21,
+      "lives": 10,
+      "p": 0.34527964573016295,
+      "surprise": 1.0046904133300154,
+      "r": 1.4547619047619047,
+      "size": 1.0046904133300154
+     }
+    ],
+    "poison": [
+     {
+      "meetings": 112,
+      "lives": 112,
+      "p": 0.012821063712034684,
+      "surprise": -0.45495111482484224,
+      "r": -0.4459375,
+      "size": 0.46076244882816203
+     },
+     {
+      "meetings": 30,
+      "lives": 30,
+      "p": -0.03058506935395149,
+      "surprise": -0.3153629108541273,
+      "r": -0.3615,
+      "size": 0.32438823882711126
+     },
+     {
+      "meetings": 5,
+      "lives": 5,
+      "p": 0.04278381483500831,
+      "surprise": -0.41204638257503384,
+      "r": -0.41200000000000003,
+      "size": 0.41204638257503384
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "bite": [
+     {
+      "meetings": 86,
+      "lives": 86,
+      "p": -5.592046022770833e-05,
+      "surprise": -0.24670714200432145,
+      "r": -0.25645348837209303,
+      "size": 0.25607561721084526
+     },
+     {
+      "meetings": 20,
+      "lives": 20,
+      "p": 0.0024451595443730845,
+      "surprise": -0.14374598652636292,
+      "r": -0.1585,
+      "size": 0.16126716304910588
+     },
+     {
+      "meetings": 1,
+      "lives": 1,
+      "p": -0.06250509356935877,
+      "surprise": -0.372198524639653,
+      "r": -0.4,
+      "size": 0.372198524639653
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "surprise per move": {
+     "lives": 35,
+     "early": 0.008529877116666647,
+     "late": 0.021134594554140698
+    }
+   },
+   "beliefs": {
+    "food": {
+     "lives": 200,
+     "belief": 0.24297462574504633,
+     "right": 109,
+     "met": 88,
+     "belief_met": 0.5655289607197128,
+     "right_met": 84
+    },
+    "bonus": {
+     "lives": 200,
+     "belief": 0.16448609910320144,
+     "right": 97,
+     "met": 43,
+     "belief_met": 0.7342933265480609,
+     "right_met": 43
+    },
+    "poison": {
+     "lives": 200,
+     "belief": -0.02742829086828012,
+     "right": 131,
+     "met": 112,
+     "belief_met": -0.08511567464910723,
+     "right_met": 93
+    },
+    "predator": {
+     "lives": 200,
+     "belief": 0.03293844844181278,
+     "right": 101,
+     "met": 87,
+     "belief_met": 0.06261667200382999,
+     "right_met": 38
+    }
+   },
+   "critic_weights": [
+    0.050139847041680896,
+    -0.002394583818892687,
+    0.13077686226738894,
+    -0.02640242179064234,
+    -0.025497448706435336,
+    0.035767348407161934,
+    0.024714498234285273,
+    -0.02952238602321968,
+    -0.0028645058074417886,
+    0.05168359005328151,
+    0.042410920176959986,
+    -0.008670323803430078,
+    -0.010378076096644918,
+    -0.051321201683397245,
+    -0.12195713347734669,
+    0.0345247006722626,
+    0.0038256247379211206
+   ],
+   "off": {
+    "life": 843.115,
+    "health": 56.51135215209968,
+    "food": 1.945,
+    "bonus": 0.435,
+    "poison": 0.755,
+    "bites": 0.5,
+    "bumps": 0.61,
+    "still_alive": 2,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": -9.655,
+    "life_gain_se": 47.926351894386094,
+    "longer": 25,
+    "equal": 131,
+    "shorter": 44,
+    "food_gain": -0.12,
+    "food_gain_se": 0.19817762704023012,
+    "card": {
+     "learns poison": {
+      "met": 115,
+      "lives": 16,
+      "share": 0.5425,
+      "compared": 16,
+      "share_compared": 0.5425,
+      "not_yet": 0.5016405362224488,
+      "difference": 0.040859463777551196,
+      "learner_lives": 6,
+      "not_yet_windows": 1300
+     },
+     "remembers poison": {
+      "lives": 3,
+      "late": 0.46666666666666673,
+      "early_same_lives": 0.5111111111111111,
+      "kept_lives": 2,
+      "compared": 3,
+      "late_compared": 0.46666666666666673,
+      "not_yet": 0.4888888888888889
+     },
+     "learns food": {
+      "met": 92,
+      "lives": 90,
+      "share": 0.5631851851851852,
+      "compared": 90,
+      "share_compared": 0.5631851851851852,
+      "not_yet": 0.5083664277137497,
+      "difference": 0.05481875747143548,
+      "learner_lives": 53,
+      "not_yet_windows": 2960
+     },
+     "remembers food": {
+      "lives": 29,
+      "late": 0.5349425287356322,
+      "early_same_lives": 0.574712643678161,
+      "kept_lives": 13,
+      "compared": 27,
+      "late_compared": 0.5397530864197532,
+      "not_yet": 0.5546913580246914
+     },
+     "improves": {
+      "lives": 41,
+      "meals_early": 0.31097560975609756,
+      "meals_late": 0.39634146341463417,
+      "hurts_early": 0.03048780487804878,
+      "hurts_late": 0.018292682926829267,
+      "meals_better": 19,
+      "meals_same": 15,
+      "hurts_better": 4,
+      "hurts_same": 35
+     },
+     "one trial": {
+      "met": 115,
+      "lives": 3,
+      "more_poisons": 0.3333333333333333,
+      "none": 2
+     }
+    }
+   },
+   "short": {
+    "life": 624.95,
+    "food": 1.21,
+    "off_life": 642.645,
+    "off_food": 1.24,
+    "life_gain": -17.695,
+    "life_gain_se": 7.5092445454397145,
+    "food_gain": -0.03,
+    "food_gain_se": 0.04478311778104511,
+    "longer": 11,
+    "equal": 157,
+    "shorter": 32
+   },
+   "frozen": {
+    "life": 956.305,
+    "health": 56.908046948141546,
+    "food": 2.3,
+    "bonus": 0.64,
+    "poison": 0.765,
+    "bites": 0.55,
+    "bumps": 0.755,
+    "still_alive": 3,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": -122.845,
+    "life_gain_se": 54.94348448461888,
+    "longer": 29,
+    "equal": 140,
+    "shorter": 31,
+    "food_gain": -0.475,
+    "food_gain_se": 0.19605884410492386
+   }
+  }
+ },
+ "critic + actor": {
+  "0": {
+   "life": 508.465,
+   "health": 56.21973964670755,
+   "food": 0.675,
+   "bonus": 0.3,
+   "poison": 0.6,
+   "bites": 0.305,
+   "bumps": 0.465,
+   "still_alive": 0,
+   "same": 200,
+   "changed": 0.035,
+   "plastic_synapses": 105,
+   "card": {
+    "learns poison": {
+     "met": 104,
+     "lives": 14,
+     "share": 0.46904761904761905,
+     "compared": 14,
+     "share_compared": 0.46904761904761905,
+     "not_yet": 0.5046521228225778,
+     "difference": -0.035604503774958655,
+     "learner_lives": 10,
+     "not_yet_windows": 1245
+    },
+    "remembers poison": {
+     "lives": 2,
+     "late": 0.5833333333333334,
+     "early_same_lives": 0.44333333333333336,
+     "kept_lives": 0,
+     "compared": 2,
+     "late_compared": 0.5833333333333334,
+     "not_yet": 0.4708333333333333
+    },
+    "learns food": {
+     "met": 75,
+     "lives": 73,
+     "share": 0.5504109589041096,
+     "compared": 72,
+     "share_compared": 0.5506481481481482,
+     "not_yet": 0.5016650828482034,
+     "difference": 0.048983065299944645,
+     "learner_lives": 45,
+     "not_yet_windows": 3420
+    },
+    "remembers food": {
+     "lives": 4,
+     "late": 0.5066666666666667,
+     "early_same_lives": 0.675,
+     "kept_lives": 2,
+     "compared": 0,
+     "late_compared": NaN,
+     "not_yet": NaN
+    },
+    "improves": {
+     "lives": 8,
+     "meals_early": 0.34375,
+     "meals_late": 0.375,
+     "hurts_early": 0.09375,
+     "hurts_late": 0.15625,
+     "meals_better": 3,
+     "meals_same": 3,
+     "hurts_better": 2,
+     "hurts_same": 3
+    },
+    "one trial": {
+     "met": 104,
+     "lives": 2,
+     "more_poisons": 0.0,
+     "none": 2
+    }
+   },
+   "rate": 0.25,
+   "crate": 0.2,
+   "gamma": 0.8,
+   "fade": 0.0,
+   "meetings": {
+    "skipped": 0,
+    "food": [
+     {
+      "meetings": 75,
+      "lives": 75,
+      "p": 0.0029521599689054344,
+      "surprise": 0.8416939232635094,
+      "r": 0.8505333333333334,
+      "size": 0.8463314502284234
+     },
+     {
+      "meetings": 29,
+      "lives": 29,
+      "p": 0.19868047653402246,
+      "surprise": 0.7531780416264918,
+      "r": 0.9577586206896551,
+      "size": 0.7573955934098182
+     },
+     {
+      "meetings": 13,
+      "lives": 13,
+      "p": 0.46501893876003125,
+      "surprise": 0.5319549466945274,
+      "r": 1.0034615384615384,
+      "size": 0.6960276165711092
+     },
+     {
+      "meetings": 18,
+      "lives": 9,
+      "p": 0.5118544785065686,
+      "surprise": 0.45421500582353047,
+      "r": 0.9858333333333333,
+      "size": 0.6513090840458488
+     }
+    ],
+    "bonus": [
+     {
+      "meetings": 47,
+      "lives": 47,
+      "p": 0.028172808322810258,
+      "surprise": 1.1228045101584376,
+      "r": 1.1540425531914893,
+      "size": 1.1228045101584376
+     },
+     {
+      "meetings": 10,
+      "lives": 10,
+      "p": 0.37193555476453455,
+      "surprise": 0.7742760395218166,
+      "r": 1.1564999999999999,
+      "size": 0.7742760395218166
+     },
+     {
+      "meetings": 1,
+      "lives": 1,
+      "p": 0.7694991454434678,
+      "surprise": 1.3490941904336249,
+      "r": 2.115,
+      "size": 1.3490941904336249
+     },
+     {
+      "meetings": 2,
+      "lives": 1,
+      "p": 0.796775834617198,
+      "surprise": 0.6620508118744157,
+      "r": 1.5925,
+      "size": 0.6620508118744157
+     }
+    ],
+    "poison": [
+     {
+      "meetings": 104,
+      "lives": 104,
+      "p": 0.02998694452705667,
+      "surprise": -0.5315352127271189,
+      "r": -0.5045192307692308,
+      "size": 0.5315352127271189
+     },
+     {
+      "meetings": 15,
+      "lives": 15,
+      "p": -0.10247322089750452,
+      "surprise": -0.19864048802956447,
+      "r": -0.328,
+      "size": 0.2603518292333724
+     },
+     {
+      "meetings": 1,
+      "lives": 1,
+      "p": -0.07326022211751687,
+      "surprise": -0.5357915600374015,
+      "r": -0.6,
+      "size": 0.5357915600374015
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "bite": [
+     {
+      "meetings": 47,
+      "lives": 47,
+      "p": 0.013281896045816541,
+      "surprise": -0.34910532820758033,
+      "r": -0.355531914893617,
+      "size": 0.3511771205019049
+     },
+     {
+      "meetings": 12,
+      "lives": 12,
+      "p": -0.007286339982136787,
+      "surprise": -0.344286616487681,
+      "r": -0.355,
+      "size": 0.344286616487681
+     },
+     {
+      "meetings": 1,
+      "lives": 1,
+      "p": -0.011894689401610706,
+      "surprise": -0.11047002282830393,
+      "r": -0.08,
+      "size": 0.11047002282830393
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "surprise per move": {
+     "lives": 8,
+     "early": 0.007749425088488014,
+     "late": 0.014815384018603944
+    }
+   },
+   "beliefs": {
+    "food": {
+     "lives": 200,
+     "belief": 0.12086925958319124,
+     "right": 105,
+     "met": 75,
+     "belief_met": 0.340869188972955,
+     "right_met": 72
+    },
+    "bonus": {
+     "lives": 200,
+     "belief": 0.09115347014818313,
+     "right": 85,
+     "met": 47,
+     "belief_met": 0.38727511750561494,
+     "right_met": 46
+    },
+    "poison": {
+     "lives": 200,
+     "belief": -0.040005546406322486,
+     "right": 116,
+     "met": 104,
+     "belief_met": -0.12211254970963359,
+     "right_met": 94
+    },
+    "predator": {
+     "lives": 200,
+     "belief": 0.012964832500752296,
+     "right": 102,
+     "met": 48,
+     "belief_met": -0.01219666261103035,
+     "right_met": 36
+    }
+   },
+   "critic_weights": [
+    0.037231244974247485,
+    0.02537545865049267,
+    0.02399387400802373,
+    -0.0039904560267721165,
+    0.00327841977050546,
+    0.005752125304422477,
+    0.0016698928136630509,
+    0.010971190442423307,
+    0.005458396118553404,
+    0.003423129665943375,
+    -9.451327957158278e-05,
+    0.0064178789016052975,
+    -0.002025092410753039,
+    -0.0008365638542379284,
+    -0.060431715885869146,
+    0.016650478566611233,
+    -0.004754419042295842
+   ],
+   "off": {
+    "life": 520.875,
+    "health": 55.771008245099274,
+    "food": 0.725,
+    "bonus": 0.28,
+    "poison": 0.62,
+    "bites": 0.27,
+    "bumps": 0.175,
+    "still_alive": 0,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": -12.41,
+    "life_gain_se": 18.205477377225325,
+    "longer": 30,
+    "equal": 123,
+    "shorter": 47,
+    "food_gain": -0.05,
+    "food_gain_se": 0.06602496862863363,
+    "card": {
+     "learns poison": {
+      "met": 105,
+      "lives": 20,
+      "share": 0.493,
+      "compared": 20,
+      "share_compared": 0.493,
+      "not_yet": 0.5014638858309683,
+      "difference": -0.008463885830968326,
+      "learner_lives": 11,
+      "not_yet_windows": 1673
+     },
+     "remembers poison": {
+      "lives": 0,
+      "late": NaN,
+      "early_same_lives": NaN,
+      "kept_lives": 0,
+      "compared": 0,
+      "late_compared": NaN,
+      "not_yet": NaN
+     },
+     "learns food": {
+      "met": 84,
+      "lives": 81,
+      "share": 0.5418930041152263,
+      "compared": 81,
+      "share_compared": 0.5418930041152263,
+      "not_yet": 0.500649068686887,
+      "difference": 0.04124393542833929,
+      "learner_lives": 48,
+      "not_yet_windows": 3569
+     },
+     "remembers food": {
+      "lives": 3,
+      "late": 0.7200000000000001,
+      "early_same_lives": 0.6711111111111111,
+      "kept_lives": 3,
+      "compared": 0,
+      "late_compared": NaN,
+      "not_yet": NaN
+     },
+     "improves": {
+      "lives": 6,
+      "meals_early": 0.4583333333333333,
+      "meals_late": 0.2916666666666667,
+      "hurts_early": 0.041666666666666664,
+      "hurts_late": 0.0,
+      "meals_better": 0,
+      "meals_same": 2,
+      "hurts_better": 1,
+      "hurts_same": 5
+     },
+     "one trial": {
+      "met": 105,
+      "lives": 1,
+      "more_poisons": 0.0,
+      "none": 1
+     }
+    }
+   },
+   "short": {
+    "life": 498.235,
+    "food": 0.67,
+    "off_life": 514.475,
+    "off_food": 0.71,
+    "life_gain": -16.24,
+    "life_gain_se": 12.998386525307918,
+    "food_gain": -0.04,
+    "food_gain_se": 0.06008369372181004,
+    "longer": 30,
+    "equal": 123,
+    "shorter": 47
+   },
+   "frozen": {
+    "life": 514.895,
+    "health": 56.25916256511975,
+    "food": 0.69,
+    "bonus": 0.32,
+    "poison": 0.605,
+    "bites": 0.295,
+    "bumps": 0.68,
+    "still_alive": 0,
+    "same": 200,
+    "changed": 0.01,
+    "life_gain": -6.43,
+    "life_gain_se": 10.858263439640007,
+    "longer": 12,
+    "equal": 171,
+    "shorter": 17,
+    "food_gain": -0.015,
+    "food_gain_se": 0.03507171403892519
+   }
+  },
+  "1": {
+   "life": 1412.305,
+   "health": 59.272312798684816,
+   "food": 4.665,
+   "bonus": 0.9,
+   "poison": 0.36,
+   "bites": 1.55,
+   "bumps": 6.83,
+   "still_alive": 6,
+   "same": 200,
+   "changed": 0.195,
+   "plastic_synapses": 118,
+   "card": {
+    "learns poison": {
+     "met": 59,
+     "lives": 8,
+     "share": 0.5158333333333334,
+     "compared": 8,
+     "share_compared": 0.5158333333333334,
+     "not_yet": 0.49961541234123963,
+     "difference": 0.016217920992093723,
+     "learner_lives": 3,
+     "not_yet_windows": 493
+    },
+    "remembers poison": {
+     "lives": 5,
+     "late": 0.49733333333333335,
+     "early_same_lives": 0.5613333333333334,
+     "kept_lives": 3,
+     "compared": 5,
+     "late_compared": 0.49733333333333335,
+     "not_yet": 0.5052099337482012
+    },
+    "learns food": {
+     "met": 60,
+     "lives": 59,
+     "share": 0.563954802259887,
+     "compared": 59,
+     "share_compared": 0.563954802259887,
+     "not_yet": 0.49524568202549374,
+     "difference": 0.06870912023439327,
+     "learner_lives": 44,
+     "not_yet_windows": 2662
+    },
+    "remembers food": {
+     "lives": 49,
+     "late": 0.593469387755102,
+     "early_same_lives": 0.573469387755102,
+     "kept_lives": 41,
+     "compared": 49,
+     "late_compared": 0.593469387755102,
+     "not_yet": 0.5015545192558682
+    },
+    "improves": {
+     "lives": 74,
+     "meals_early": 0.34459459459459457,
+     "meals_late": 0.4527027027027027,
+     "hurts_early": 0.04391891891891892,
+     "hurts_late": 0.0777027027027027,
+     "meals_better": 33,
+     "meals_same": 31,
+     "hurts_better": 7,
+     "hurts_same": 50
+    },
+    "one trial": {
+     "met": 59,
+     "lives": 5,
+     "more_poisons": 0.0,
+     "none": 5
+    }
+   },
+   "rate": 0.25,
+   "crate": 0.2,
+   "gamma": 0.5,
+   "fade": 0.0,
+   "meetings": {
+    "skipped": 3,
+    "food": [
+     {
+      "meetings": 60,
+      "lives": 60,
+      "p": 0.010624895332561663,
+      "surprise": 0.9499811420634806,
+      "r": 0.9603333333333333,
+      "size": 0.9642459403948321
+     },
+     {
+      "meetings": 56,
+      "lives": 56,
+      "p": 0.08610560867844684,
+      "surprise": 0.8790906286040592,
+      "r": 0.9894642857142857,
+      "size": 0.8799314327488809
+     },
+     {
+      "meetings": 55,
+      "lives": 55,
+      "p": 0.19757736690300456,
+      "surprise": 0.7702425492223733,
+      "r": 1.0024545454545455,
+      "size": 0.7776202916360944
+     },
+     {
+      "meetings": 759,
+      "lives": 54,
+      "p": 0.3472514893995884,
+      "surprise": 0.6426606258359134,
+      "r": 1.014407114624506,
+      "size": 0.6895943285600007
+     }
+    ],
+    "bonus": [
+     {
+      "meetings": 44,
+      "lives": 44,
+      "p": 0.0004507545510123281,
+      "surprise": 1.5274561657478223,
+      "r": 1.5248863636363637,
+      "size": 1.5274561657478223
+     },
+     {
+      "meetings": 32,
+      "lives": 32,
+      "p": 0.16578017431577585,
+      "surprise": 1.3044067838810247,
+      "r": 1.5304687499999998,
+      "size": 1.3044067838810247
+     },
+     {
+      "meetings": 25,
+      "lives": 25,
+      "p": 0.29903084045137457,
+      "surprise": 1.080966867698519,
+      "r": 1.455,
+      "size": 1.080966867698519
+     },
+     {
+      "meetings": 79,
+      "lives": 20,
+      "p": 0.36867424498135803,
+      "surprise": 1.1723031009004552,
+      "r": 1.5739873417721517,
+      "size": 1.1746375276867331
+     }
+    ],
+    "poison": [
+     {
+      "meetings": 58,
+      "lives": 58,
+      "p": 0.006793596088045235,
+      "surprise": -0.4398849920381297,
+      "r": -0.43594827586206897,
+      "size": 0.4398849920381297
+     },
+     {
+      "meetings": 12,
+      "lives": 12,
+      "p": -0.04005524798280561,
+      "surprise": -0.01868531900225625,
+      "r": -0.06708333333333333,
+      "size": 0.12544071978906737
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     },
+     {
+      "meetings": 0,
+      "lives": 0,
+      "p": NaN,
+      "surprise": NaN,
+      "r": NaN,
+      "size": NaN
+     }
+    ],
+    "bite": [
+     {
+      "meetings": 149,
+      "lives": 149,
+      "p": 0.0016473387220349211,
+      "surprise": -0.3479387443809696,
+      "r": -0.35728187919463095,
+      "size": 0.3518983480317309
+     },
+     {
+      "meetings": 95,
+      "lives": 95,
+      "p": -0.010279865805806086,
+      "surprise": -0.30106166505272464,
+      "r": -0.3141052631578947,
+      "size": 0.3050329386444695
+     },
+     {
+      "meetings": 45,
+      "lives": 45,
+      "p": -0.03133926309494472,
+      "surprise": -0.20690278313030702,
+      "r": -0.22866666666666666,
+      "size": 0.2073511344385968
+     },
+     {
+      "meetings": 18,
+      "lives": 12,
+      "p": -0.007525872128558942,
+      "surprise": -0.3127940290298963,
+      "r": -0.3169444444444445,
+      "size": 0.33505184743005223
+     }
+    ],
+    "surprise per move": {
+     "lives": 74,
+     "early": 0.0075258671308236855,
+     "late": 0.01569363841328914
+    }
+   },
+   "beliefs": {
+    "food": {
+     "lives": 200,
+     "belief": 0.20963290349869745,
+     "right": 127,
+     "met": 60,
+     "belief_met": 0.6107411730661059,
+     "right_met": 60
+    },
+    "bonus": {
+     "lives": 200,
+     "belief": 0.15481486282837834,
+     "right": 111,
+     "met": 44,
+     "belief_met": 0.5344751270574624,
+     "right_met": 44
+    },
+    "poison": {
+     "lives": 200,
+     "belief": 0.04544364489847553,
+     "right": 105,
+     "met": 59,
+     "belief_met": -0.07042198658082964,
+     "right_met": 54
+    },
+    "predator": {
+     "lives": 200,
+     "belief": 0.04022745434556169,
+     "right": 122,
+     "met": 151,
+     "belief_met": 0.04540021141511855,
+     "right_met": 93
+    }
+   },
+   "critic_weights": [
+    0.17497225516389134,
+    -0.031041506083000395,
+    -0.022104296948417833,
+    0.005530261765454451,
+    0.11200104251074443,
+    -0.017789874668246497,
+    -0.012086629379719296,
+    -0.0175150310419629,
+    0.08439355970398621,
+    -0.016896448602168882,
+    -0.018138409176454984,
+    -0.023220921497559912,
+    0.0001685226421017188,
+    0.00874168080263222,
+    -0.06673531314996993,
+    0.04093281486430614,
+    -0.007329724587542757
+   ],
+   "off": {
+    "life": 1539.015,
+    "health": 58.702167854416096,
+    "food": 5.03,
+    "bonus": 0.81,
+    "poison": 0.36,
+    "bites": 1.425,
+    "bumps": 3.38,
+    "still_alive": 18,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": -126.71,
+    "life_gain_se": 87.81493605573237,
+    "longer": 65,
+    "equal": 66,
+    "shorter": 69,
+    "food_gain": -0.365,
+    "food_gain_se": 0.4095086834354607,
+    "card": {
+     "learns poison": {
+      "met": 57,
+      "lives": 7,
+      "share": 0.4657142857142857,
+      "compared": 7,
+      "share_compared": 0.4657142857142857,
+      "not_yet": 0.5048635384410416,
+      "difference": -0.039149252726755915,
+      "learner_lives": 5,
+      "not_yet_windows": 514
+     },
+     "remembers poison": {
+      "lives": 2,
+      "late": 0.47333333333333333,
+      "early_same_lives": 0.41,
+      "kept_lives": 1,
+      "compared": 2,
+      "late_compared": 0.47333333333333333,
+      "not_yet": 0.5076470588235295
+     },
+     "learns food": {
+      "met": 60,
+      "lives": 60,
+      "share": 0.568,
+      "compared": 60,
+      "share_compared": 0.568,
+      "not_yet": 0.49406033304258445,
+      "difference": 0.07393966695741558,
+      "learner_lives": 48,
+      "not_yet_windows": 2709
+     },
+     "remembers food": {
+      "lives": 52,
+      "late": 0.5848717948717949,
+      "early_same_lives": 0.5693589743589743,
+      "kept_lives": 45,
+      "compared": 52,
+      "late_compared": 0.5848717948717949,
+      "not_yet": 0.5079792603838656
+     },
+     "improves": {
+      "lives": 73,
+      "meals_early": 0.3287671232876712,
+      "meals_late": 0.4246575342465753,
+      "hurts_early": 0.0273972602739726,
+      "hurts_late": 0.03424657534246575,
+      "meals_better": 33,
+      "meals_same": 32,
+      "hurts_better": 7,
+      "hurts_same": 58
+     },
+     "one trial": {
+      "met": 57,
+      "lives": 2,
+      "more_poisons": 0.0,
+      "none": 2
+     }
+    }
+   },
+   "short": {
+    "life": 776.955,
+    "food": 1.955,
+    "off_life": 777.44,
+    "off_food": 1.8,
+    "life_gain": -0.485,
+    "life_gain_se": 14.663957759104601,
+    "food_gain": 0.155,
+    "food_gain_se": 0.05719467768751642,
+    "longer": 40,
+    "equal": 120,
+    "shorter": 40
+   },
+   "frozen": {
+    "life": 1741.97,
+    "health": 59.72279994605064,
+    "food": 6.725,
+    "bonus": 0.9,
+    "poison": 0.36,
+    "bites": 1.62,
+    "bumps": 5.335,
+    "still_alive": 25,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": -329.665,
+    "life_gain_se": 91.68767207168375,
+    "longer": 37,
+    "equal": 112,
+    "shorter": 51,
+    "food_gain": -2.06,
+    "food_gain_se": 0.46222316174796
+   }
+  },
+  "2": {
+   "life": 1334.91,
+   "health": 61.940191078346054,
+   "food": 11.25,
+   "bonus": 1.24,
+   "poison": 0.72,
+   "bites": 2.72,
+   "bumps": 9.53,
+   "still_alive": 1,
+   "same": 200,
+   "changed": 0.67,
+   "plastic_synapses": 113,
+   "card": {
+    "learns poison": {
+     "met": 79,
+     "lives": 29,
+     "share": 0.48344827586206895,
+     "compared": 29,
+     "share_compared": 0.48344827586206895,
+     "not_yet": 0.4987745653975661,
+     "difference": -0.015326289535497122,
+     "learner_lives": 17,
+     "not_yet_windows": 1905
+    },
+    "remembers poison": {
+     "lives": 18,
+     "late": 0.5211111111111111,
+     "early_same_lives": 0.48814814814814816,
+     "kept_lives": 8,
+     "compared": 18,
+     "late_compared": 0.5211111111111111,
+     "not_yet": 0.4966113033816543
+    },
+    "learns food": {
+     "met": 67,
+     "lives": 63,
+     "share": 0.7158730158730159,
+     "compared": 63,
+     "share_compared": 0.7158730158730159,
+     "not_yet": 0.502294448833608,
+     "difference": 0.21357856703940786,
+     "learner_lives": 58,
+     "not_yet_windows": 3068
+    },
+    "remembers food": {
+     "lives": 56,
+     "late": 0.7647619047619048,
+     "early_same_lives": 0.7239285714285714,
+     "kept_lives": 54,
+     "compared": 56,
+     "late_compared": 0.7647619047619048,
+     "not_yet": 0.49399810040975456
+    },
+    "improves": {
+     "lives": 79,
+     "meals_early": 0.9873417721518988,
+     "meals_late": 0.9588607594936709,
+     "hurts_early": 0.18354430379746836,
+     "hurts_late": 0.19936708860759494,
+     "meals_better": 25,
+     "meals_same": 18,
+     "hurts_better": 23,
+     "hurts_same": 27
+    },
+    "one trial": {
+     "met": 79,
+     "lives": 22,
+     "more_poisons": 0.13636363636363635,
+     "none": 20
+    }
+   },
+   "rate": 0.25,
+   "crate": 0.1,
+   "gamma": 0.95,
+   "fade": 0.5,
+   "meetings": {
+    "skipped": 5,
+    "food": [
+     {
+      "meetings": 67,
+      "lives": 67,
+      "p": 0.0005743911555590316,
+      "surprise": 0.30306068457052066,
+      "r": 0.3049253731343284,
+      "size": 0.30306068457052066
+     },
+     {
+      "meetings": 58,
+      "lives": 58,
+      "p": 0.015620868288449389,
+      "surprise": 0.45401855962546367,
+      "r": 0.4618965517241379,
+      "size": 0.45401855962546367
+     },
+     {
+      "meetings": 57,
+      "lives": 57,
+      "p": 0.05591765246845391,
+      "surprise": 0.45466375412028337,
+      "r": 0.48149122807017547,
+      "size": 0.4548956095637832
+     },
+     {
+      "meetings": 2063,
+      "lives": 57,
+      "p": 0.33213806565071596,
+      "surprise": 0.2021992527058667,
+      "r": 0.4736621425109065,
+      "size": 0.3038257658988473
+     }
+    ],
+    "bonus": [
+     {
+      "meetings": 58,
+      "lives": 58,
+      "p": 0.02454427760114169,
+      "surprise": 0.8014622360210152,
+      "r": 0.818103448275862,
+      "size": 0.8014622360210152
+     },
+     {
+      "meetings": 38,
+      "lives": 38,
+      "p": 0.07660623172290396,
+      "surprise": 1.150954090561651,
+      "r": 1.2177631578947365,
+      "size": 1.150954090561651
+     },
+     {
+      "meetings": 30,
+      "lives": 30,
+      "p": 0.16488483312384533,
+      "surprise": 1.1254294381547851,
+      "r": 1.2646666666666666,
+      "size": 1.1254294381547851
+     },
+     {
+      "meetings": 121,
+      "lives": 29,
+      "p": 0.3761451317320786,
+      "surprise": 0.8031547263418335,
+      "r": 1.1517768595041322,
+      "size": 0.8072859140101855
+     }
+    ],
+    "poison": [
+     {
+      "meetings": 77,
+      "lives": 77,
+      "p": 0.05645392563326366,
+      "surprise": -0.6156958909073966,
+      "r": -0.5977272727272727,
+      "size": 0.6156958909073966
+     },
+     {
+      "meetings": 53,
+      "lives": 53,
+      "p": -0.035691844105890304,
+      "surprise": -0.44297857921061307,
+      "r": -0.48009433962264153,
+      "size": 0.4456524013579593
+     },
+     {
+      "meetings": 10,
+      "lives": 10,
+      "p": -0.0729975829203573,
+      "surprise": -0.23161186245215762,
+      "r": -0.30199999999999994,
+      "size": 0.28362528005495885
+     },
+     {
+      "meetings": 2,
+      "lives": 2,
+      "p": -0.09886857953616474,
+      "surprise": -0.20147939414612062,
+      "r": -0.3225,
+      "size": 0.21699528985153418
+     }
+    ],
+    "bite": [
+     {
+      "meetings": 156,
+      "lives": 156,
+      "p": 0.03554050206139303,
+      "surprise": -0.38862861912425656,
+      "r": -0.3902243589743591,
+      "size": 0.38863750270599895
+     },
+     {
+      "meetings": 128,
+      "lives": 128,
+      "p": 0.024651337734438204,
+      "surprise": -0.3758242060863553,
+      "r": -0.3823437500000001,
+      "size": 0.37771106003716615
+     },
+     {
+      "meetings": 102,
+      "lives": 102,
+      "p": 0.015552680592581601,
+      "surprise": -0.30969826326954797,
+      "r": -0.31578431372549015,
+      "size": 0.3108573547167236
+     },
+     {
+      "meetings": 155,
+      "lives": 49,
+      "p": 0.03796141894020865,
+      "surprise": -0.36218647092202655,
+      "r": -0.37658064516129036,
+      "size": 0.36313147006780955
+     }
+    ],
+    "surprise per move": {
+     "lives": 79,
+     "early": 0.008495059052842986,
+     "late": 0.011548951027714197
+    }
+   },
+   "beliefs": {
+    "food": {
+     "lives": 200,
+     "belief": 0.15726876971191328,
+     "right": 97,
+     "met": 67,
+     "belief_met": 0.4415204801883102,
+     "right_met": 66
+    },
+    "bonus": {
+     "lives": 200,
+     "belief": 0.09021292135479712,
+     "right": 97,
+     "met": 58,
+     "belief_met": 0.2931779517335602,
+     "right_met": 56
+    },
+    "poison": {
+     "lives": 200,
+     "belief": 0.004882530111935012,
+     "right": 127,
+     "met": 79,
+     "belief_met": -0.05671203397343656,
+     "right_met": 68
+    },
+    "predator": {
+     "lives": 200,
+     "belief": -0.022476550620734514,
+     "right": 153,
+     "met": 156,
+     "belief_met": -0.0240009367459331,
+     "right_met": 118
+    }
+   },
+   "critic_weights": [
+    0.057728647879108023,
+    -0.02698517171705515,
+    -0.014647788093139704,
+    0.002626204738626607,
+    0.12365179169501955,
+    -0.006853345429918607,
+    0.0008668112465005466,
+    -0.004158222064552564,
+    0.1227998080652287,
+    -0.006822361438351127,
+    9.05989794259406e-05,
+    -0.0028255886171146194,
+    -0.018221379394334557,
+    -0.018401868294143427,
+    -0.09483099384631782,
+    0.00634251884306024,
+    -0.005938655562918564
+   ],
+   "off": {
+    "life": 1528.38,
+    "health": 61.955886208520745,
+    "food": 11.86,
+    "bonus": 1.4,
+    "poison": 0.715,
+    "bites": 2.805,
+    "bumps": 11.62,
+    "still_alive": 6,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": -193.47,
+    "life_gain_se": 76.52634023162369,
+    "longer": 77,
+    "equal": 42,
+    "shorter": 81,
+    "food_gain": -0.61,
+    "food_gain_se": 0.7824324268028289,
+    "card": {
+     "learns poison": {
+      "met": 76,
+      "lives": 30,
+      "share": 0.5086666666666667,
+      "compared": 30,
+      "share_compared": 0.5086666666666667,
+      "not_yet": 0.4989231148262953,
+      "difference": 0.009743551840371352,
+      "learner_lives": 14,
+      "not_yet_windows": 1871
+     },
+     "remembers poison": {
+      "lives": 22,
+      "late": 0.5087878787878788,
+      "early_same_lives": 0.49727272727272726,
+      "kept_lives": 9,
+      "compared": 22,
+      "late_compared": 0.5087878787878788,
+      "not_yet": 0.49836854103200157
+     },
+     "learns food": {
+      "met": 64,
+      "lives": 59,
+      "share": 0.7288135593220338,
+      "compared": 59,
+      "share_compared": 0.7288135593220338,
+      "not_yet": 0.5019284640854124,
+      "difference": 0.22688509523662156,
+      "learner_lives": 54,
+      "not_yet_windows": 3259
+     },
+     "remembers food": {
+      "lives": 57,
+      "late": 0.7333333333333333,
+      "early_same_lives": 0.731111111111111,
+      "kept_lives": 56,
+      "compared": 57,
+      "late_compared": 0.7333333333333333,
+      "not_yet": 0.4968871453997312
+     },
+     "improves": {
+      "lives": 80,
+      "meals_early": 0.85625,
+      "meals_late": 0.8625,
+      "hurts_early": 0.159375,
+      "hurts_late": 0.125,
+      "meals_better": 25,
+      "meals_same": 20,
+      "hurts_better": 23,
+      "hurts_same": 36
+     },
+     "one trial": {
+      "met": 76,
+      "lives": 25,
+      "more_poisons": 0.12,
+      "none": 23
+     }
+    }
+   },
+   "short": {
+    "life": 759.98,
+    "food": 5.12,
+    "off_life": 769.04,
+    "off_food": 4.675,
+    "life_gain": -9.06,
+    "life_gain_se": 17.71956820826728,
+    "food_gain": 0.445,
+    "food_gain_se": 0.1375846016568184,
+    "longer": 47,
+    "equal": 104,
+    "shorter": 49
+   },
+   "frozen": {
+    "life": 1565.95,
+    "health": 61.88399710407544,
+    "food": 13.21,
+    "bonus": 1.52,
+    "poison": 0.695,
+    "bites": 3.315,
+    "bumps": 10.455,
+    "still_alive": 8,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": -231.04,
+    "life_gain_se": 87.70622871138546,
+    "longer": 39,
+    "equal": 111,
+    "shorter": 50,
+    "food_gain": -1.96,
+    "food_gain_se": 0.9480167078654044
+   }
+  }
+ },
+ "raw reward": {
+  "0": {
+   "life": 428.285,
+   "health": 50.911250177454164,
+   "food": 0.22,
+   "bonus": 0.075,
+   "poison": 0.23,
+   "bites": 0.3,
+   "bumps": 0.215,
+   "still_alive": 0,
+   "same": 200,
+   "changed": 0.2,
+   "plastic_synapses": 134,
+   "card": {
+    "learns poison": {
+     "met": 42,
+     "lives": 4,
+     "share": 0.5383333333333333,
+     "compared": 4,
+     "share_compared": 0.5383333333333333,
+     "not_yet": 0.504314024390244,
+     "difference": 0.03401930894308941,
+     "learner_lives": 1,
+     "not_yet_windows": 359
+    },
+    "remembers poison": {
+     "lives": 0,
+     "late": NaN,
+     "early_same_lives": NaN,
+     "kept_lives": 0,
+     "compared": 0,
+     "late_compared": NaN,
+     "not_yet": NaN
+    },
+    "learns food": {
+     "met": 37,
+     "lives": 37,
+     "share": 0.5464864864864865,
+     "compared": 36,
+     "share_compared": 0.5464814814814815,
+     "not_yet": 0.5168211187782904,
+     "difference": 0.029660362703191032,
+     "learner_lives": 22,
+     "not_yet_windows": 2330
+    },
+    "remembers food": {
+     "lives": 0,
+     "late": NaN,
+     "early_same_lives": NaN,
+     "kept_lives": 0,
+     "compared": 0,
+     "late_compared": NaN,
+     "not_yet": NaN
+    },
+    "improves": {
+     "lives": 0,
+     "meals_early": NaN,
+     "meals_late": NaN,
+     "hurts_early": NaN,
+     "hurts_late": NaN,
+     "meals_better": 0,
+     "meals_same": 0,
+     "hurts_better": 0,
+     "hurts_same": 0
+    },
+    "one trial": {
+     "met": 42,
+     "lives": 0,
+     "more_poisons": NaN,
+     "none": 0
+    }
+   },
+   "rate": 0.25,
+   "crate": 0,
+   "gamma": 0,
+   "fade": 0.5,
+   "off": {
+    "life": 428.285,
+    "health": 50.911250177454164,
+    "food": 0.22,
+    "bonus": 0.075,
+    "poison": 0.23,
+    "bites": 0.305,
+    "bumps": 0.215,
+    "still_alive": 0,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": 0.0,
+    "life_gain_se": 0.0,
+    "longer": 0,
+    "equal": 200,
+    "shorter": 0,
+    "food_gain": 0.0,
+    "food_gain_se": 0.0,
+    "card": {
+     "learns poison": {
+      "met": 42,
+      "lives": 4,
+      "share": 0.5383333333333333,
+      "compared": 4,
+      "share_compared": 0.5383333333333333,
+      "not_yet": 0.5048695799457995,
+      "difference": 0.03346375338753384,
+      "learner_lives": 1,
+      "not_yet_windows": 359
+     },
+     "remembers poison": {
+      "lives": 0,
+      "late": NaN,
+      "early_same_lives": NaN,
+      "kept_lives": 0,
+      "compared": 0,
+      "late_compared": NaN,
+      "not_yet": NaN
+     },
+     "learns food": {
+      "met": 37,
+      "lives": 37,
+      "share": 0.5441441441441441,
+      "compared": 36,
+      "share_compared": 0.544074074074074,
+      "not_yet": 0.5171176355331405,
+      "difference": 0.02695643854093354,
+      "learner_lives": 22,
+      "not_yet_windows": 2330
+     },
+     "remembers food": {
+      "lives": 0,
+      "late": NaN,
+      "early_same_lives": NaN,
+      "kept_lives": 0,
+      "compared": 0,
+      "late_compared": NaN,
+      "not_yet": NaN
+     },
+     "improves": {
+      "lives": 0,
+      "meals_early": NaN,
+      "meals_late": NaN,
+      "hurts_early": NaN,
+      "hurts_late": NaN,
+      "meals_better": 0,
+      "meals_same": 0,
+      "hurts_better": 0,
+      "hurts_same": 0
+     },
+     "one trial": {
+      "met": 42,
+      "lives": 0,
+      "more_poisons": NaN,
+      "none": 0
+     }
+    }
+   },
+   "short": {
+    "life": 428.285,
+    "food": 0.22,
+    "off_life": 428.285,
+    "off_food": 0.22,
+    "life_gain": 0.0,
+    "life_gain_se": 0.0,
+    "food_gain": 0.0,
+    "food_gain_se": 0.0,
+    "longer": 0,
+    "equal": 200,
+    "shorter": 0
+   },
+   "frozen": {
+    "life": 428.285,
+    "health": 50.911250177454164,
+    "food": 0.22,
+    "bonus": 0.075,
+    "poison": 0.23,
+    "bites": 0.3,
+    "bumps": 0.215,
+    "still_alive": 0,
+    "same": 200,
+    "changed": 0.165,
+    "life_gain": 0.0,
+    "life_gain_se": 0.0,
+    "longer": 0,
+    "equal": 200,
+    "shorter": 0,
+    "food_gain": 0.0,
+    "food_gain_se": 0.0
+   }
+  },
+  "1": {
+   "life": 578.67,
+   "health": 57.844231693872246,
+   "food": 1.18,
+   "bonus": 0.515,
+   "poison": 1.005,
+   "bites": 0.2,
+   "bumps": 0.265,
+   "still_alive": 0,
+   "same": 200,
+   "changed": 0.855,
+   "plastic_synapses": 112,
+   "card": {
+    "learns poison": {
+     "met": 148,
+     "lives": 40,
+     "share": 0.5071666666666667,
+     "compared": 40,
+     "share_compared": 0.5071666666666667,
+     "not_yet": 0.4981898877281127,
+     "difference": 0.008976778938553994,
+     "learner_lives": 23,
+     "not_yet_windows": 2330
+    },
+    "remembers poison": {
+     "lives": 6,
+     "late": 0.5411111111111111,
+     "early_same_lives": 0.47444444444444445,
+     "kept_lives": 2,
+     "compared": 6,
+     "late_compared": 0.5411111111111111,
+     "not_yet": 0.4927777777777778
+    },
+    "learns food": {
+     "met": 106,
+     "lives": 103,
+     "share": 0.5414239482200647,
+     "compared": 102,
+     "share_compared": 0.5407843137254902,
+     "not_yet": 0.4890415569017966,
+     "difference": 0.05174275682369357,
+     "learner_lives": 61,
+     "not_yet_windows": 3671
+    },
+    "remembers food": {
+     "lives": 6,
+     "late": 0.6244444444444445,
+     "early_same_lives": 0.5933333333333334,
+     "kept_lives": 4,
+     "compared": 0,
+     "late_compared": NaN,
+     "not_yet": NaN
+    },
+    "improves": {
+     "lives": 15,
+     "meals_early": 0.48333333333333334,
+     "meals_late": 0.38333333333333336,
+     "hurts_early": 0.16666666666666666,
+     "hurts_late": 0.05,
+     "meals_better": 1,
+     "meals_same": 7,
+     "hurts_better": 6,
+     "hurts_same": 8
+    },
+    "one trial": {
+     "met": 148,
+     "lives": 7,
+     "more_poisons": 0.2857142857142857,
+     "none": 6
+    }
+   },
+   "rate": 0.25,
+   "crate": 0,
+   "gamma": 0,
+   "fade": 0.0,
+   "off": {
+    "life": 619.94,
+    "health": 57.94056343767771,
+    "food": 1.315,
+    "bonus": 0.58,
+    "poison": 1.0,
+    "bites": 0.2,
+    "bumps": 0.04,
+    "still_alive": 0,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": -41.27,
+    "life_gain_se": 16.405661037286826,
+    "longer": 2,
+    "equal": 186,
+    "shorter": 12,
+    "food_gain": -0.135,
+    "food_gain_se": 0.06897581689681477,
+    "card": {
+     "learns poison": {
+      "met": 147,
+      "lives": 40,
+      "share": 0.5071666666666667,
+      "compared": 40,
+      "share_compared": 0.5071666666666667,
+      "not_yet": 0.49875235092477344,
+      "difference": 0.008414315741893219,
+      "learner_lives": 23,
+      "not_yet_windows": 2331
+     },
+     "remembers poison": {
+      "lives": 5,
+      "late": 0.5333333333333334,
+      "early_same_lives": 0.44800000000000006,
+      "kept_lives": 2,
+      "compared": 5,
+      "late_compared": 0.5333333333333334,
+      "not_yet": 0.5227047619047619
+     },
+     "learns food": {
+      "met": 106,
+      "lives": 103,
+      "share": 0.541294498381877,
+      "compared": 102,
+      "share_compared": 0.5404575163398693,
+      "not_yet": 0.4891995089715134,
+      "difference": 0.05125800736835588,
+      "learner_lives": 61,
+      "not_yet_windows": 3671
+     },
+     "remembers food": {
+      "lives": 9,
+      "late": 0.62,
+      "early_same_lives": 0.6103703703703703,
+      "kept_lives": 7,
+      "compared": 0,
+      "late_compared": NaN,
+      "not_yet": NaN
+     },
+     "improves": {
+      "lives": 15,
+      "meals_early": 0.48333333333333334,
+      "meals_late": 0.38333333333333336,
+      "hurts_early": 0.13333333333333333,
+      "hurts_late": 0.05,
+      "meals_better": 2,
+      "meals_same": 5,
+      "hurts_better": 5,
+      "hurts_same": 9
+     },
+     "one trial": {
+      "met": 147,
+      "lives": 6,
+      "more_poisons": 0.0,
+      "none": 6
+     }
+    }
+   },
+   "short": {
+    "life": 572.685,
+    "food": 1.17,
+    "off_life": 574.69,
+    "off_food": 1.17,
+    "life_gain": -2.005,
+    "life_gain_se": 3.1790338399864275,
+    "food_gain": 0.0,
+    "food_gain_se": 0.03324947575813722,
+    "longer": 2,
+    "equal": 192,
+    "shorter": 6
+   },
+   "frozen": {
+    "life": 619.94,
+    "health": 57.94056343767771,
+    "food": 1.315,
+    "bonus": 0.58,
+    "poison": 1.0,
+    "bites": 0.2,
+    "bumps": 0.04,
+    "still_alive": 0,
+    "same": 200,
+    "changed": 0.23,
+    "life_gain": -41.27,
+    "life_gain_se": 16.405661037286826,
+    "longer": 2,
+    "equal": 186,
+    "shorter": 12,
+    "food_gain": -0.135,
+    "food_gain_se": 0.06897581689681477
+   }
+  },
+  "2": {
+   "life": 1514.815,
+   "health": 62.673841134953165,
+   "food": 12.265,
+   "bonus": 1.375,
+   "poison": 0.895,
+   "bites": 1.67,
+   "bumps": 10.14,
+   "still_alive": 7,
+   "same": 200,
+   "changed": 3.225,
+   "plastic_synapses": 123,
+   "card": {
+    "learns poison": {
+     "met": 94,
+     "lives": 33,
+     "share": 0.5157575757575757,
+     "compared": 33,
+     "share_compared": 0.5157575757575757,
+     "not_yet": 0.5027222859598871,
+     "difference": 0.013035289797688627,
+     "learner_lives": 15,
+     "not_yet_windows": 1762
+    },
+    "remembers poison": {
+     "lives": 29,
+     "late": 0.5057471264367815,
+     "early_same_lives": 0.5082758620689656,
+     "kept_lives": 14,
+     "compared": 29,
+     "late_compared": 0.5057471264367815,
+     "not_yet": 0.5059460891238498
+    },
+    "learns food": {
+     "met": 76,
+     "lives": 71,
+     "share": 0.7305164319248826,
+     "compared": 70,
+     "share_compared": 0.7329523809523809,
+     "not_yet": 0.5108878191869958,
+     "difference": 0.22206456176538525,
+     "learner_lives": 64,
+     "not_yet_windows": 2876
+    },
+    "remembers food": {
+     "lives": 61,
+     "late": 0.774207650273224,
+     "early_same_lives": 0.7579234972677595,
+     "kept_lives": 59,
+     "compared": 59,
+     "late_compared": 0.7825988700564972,
+     "not_yet": 0.49341497485565283
+    },
+    "improves": {
+     "lives": 76,
+     "meals_early": 0.993421052631579,
+     "meals_late": 1.0263157894736843,
+     "hurts_early": 0.06578947368421052,
+     "hurts_late": 0.06907894736842106,
+     "meals_better": 31,
+     "meals_same": 18,
+     "hurts_better": 14,
+     "hurts_same": 48
+    },
+    "one trial": {
+     "met": 94,
+     "lives": 31,
+     "more_poisons": 0.16129032258064516,
+     "none": 27
+    }
+   },
+   "rate": 0.25,
+   "crate": 0,
+   "gamma": 0,
+   "fade": 0.0,
+   "off": {
+    "life": 1664.305,
+    "health": 63.14457459820435,
+    "food": 14.795,
+    "bonus": 1.39,
+    "poison": 0.94,
+    "bites": 1.755,
+    "bumps": 8.51,
+    "still_alive": 18,
+    "same": 200,
+    "changed": 0.0,
+    "life_gain": -149.49,
+    "life_gain_se": 47.79201274177049,
+    "longer": 13,
+    "equal": 157,
+    "shorter": 30,
+    "food_gain": -2.53,
+    "food_gain_se": 0.5887517670598371,
+    "card": {
+     "learns poison": {
+      "met": 100,
+      "lives": 39,
+      "share": 0.5157264957264958,
+      "compared": 39,
+      "share_compared": 0.5157264957264958,
+      "not_yet": 0.500568792939782,
+      "difference": 0.015157702786713795,
+      "learner_lives": 16,
+      "not_yet_windows": 1887
+     },
+     "remembers poison": {
+      "lives": 36,
+      "late": 0.5137037037037037,
+      "early_same_lives": 0.5142592592592592,
+      "kept_lives": 16,
+      "compared": 36,
+      "late_compared": 0.5137037037037037,
+      "not_yet": 0.5002382254905425
+     },
+     "learns food": {
+      "met": 75,
+      "lives": 70,
+      "share": 0.7331428571428571,
+      "compared": 70,
+      "share_compared": 0.7331428571428571,
+      "not_yet": 0.5079671842663608,
+      "difference": 0.22517567287649637,
+      "learner_lives": 65,
+      "not_yet_windows": 2876
+     },
+     "remembers food": {
+      "lives": 60,
+      "late": 0.776,
+      "early_same_lives": 0.762,
+      "kept_lives": 58,
+      "compared": 60,
+      "late_compared": 0.776,
+      "not_yet": 0.49280250305250306
+     },
+     "improves": {
+      "lives": 76,
+      "meals_early": 0.993421052631579,
+      "meals_late": 1.0263157894736843,
+      "hurts_early": 0.06578947368421052,
+      "hurts_late": 0.06907894736842106,
+      "meals_better": 31,
+      "meals_same": 18,
+      "hurts_better": 14,
+      "hurts_same": 48
+     },
+     "one trial": {
+      "met": 100,
+      "lives": 37,
+      "more_poisons": 0.10810810810810811,
+      "none": 33
+     }
+    }
+   },
+   "short": {
+    "life": 741.56,
+    "food": 5.1,
+    "off_life": 741.56,
+    "off_food": 5.1,
+    "life_gain": 0.0,
+    "life_gain_se": 0.0,
+    "food_gain": 0.0,
+    "food_gain_se": 0.0,
+    "longer": 0,
+    "equal": 200,
+    "shorter": 0
+   },
+   "frozen": {
+    "life": 1664.305,
+    "health": 63.14457459820435,
+    "food": 14.795,
+    "bonus": 1.39,
+    "poison": 0.94,
+    "bites": 1.755,
+    "bumps": 8.51,
+    "still_alive": 18,
+    "same": 200,
+    "changed": 0.12,
+    "life_gain": -149.49,
+    "life_gain_se": 47.79201274177049,
+    "longer": 13,
+    "equal": 157,
+    "shorter": 30,
+    "food_gain": -2.53,
+    "food_gain_se": 0.5887517670598371
+   }
+  }
+ }
+}

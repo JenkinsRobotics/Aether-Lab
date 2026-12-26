@@ -1,0 +1,197 @@
+{
+ "A": {
+  "bio resonator (1 neuron)": {
+   "smallest_pulse": 12.700000000000001,
+   "best_gap_ms": [
+    3.5
+   ],
+   "fires_at_ms": [
+    3.0,
+    3.25,
+    3.5
+   ],
+   "fires_at_gaps_under_1ms": [
+    0.25
+   ]
+  },
+  "capacitor module (5 universal neurons)": {
+   "smallest_pulse": 0.30000000000000004,
+   "best_gap_ms": [
+    3.0
+   ],
+   "fires_at_ms": [
+    2.75,
+    3.0
+   ],
+   "fires_at_gaps_under_1ms": [
+    0.25
+   ]
+  }
+ },
+ "B": {
+  "bio resonator (1 neuron)": {
+   "0.0": {
+    "right gap": 1.0,
+    "half gap": 0.0,
+    "1.5 x gap": 0.0,
+    "2 x gap": 0.0,
+    "no pulses": 0.0
+   },
+   "0.05": {
+    "right gap": 0.68,
+    "half gap": 0.0,
+    "1.5 x gap": 0.0,
+    "2 x gap": 0.0,
+    "no pulses": 0.0
+   },
+   "0.1": {
+    "right gap": 0.6,
+    "half gap": 0.025,
+    "1.5 x gap": 0.0,
+    "2 x gap": 0.015,
+    "no pulses": 0.0
+   },
+   "0.2": {
+    "right gap": 0.56,
+    "half gap": 0.16,
+    "1.5 x gap": 0.055,
+    "2 x gap": 0.16,
+    "no pulses": 0.0
+   },
+   "0.4": {
+    "right gap": 0.605,
+    "half gap": 0.415,
+    "1.5 x gap": 0.3,
+    "2 x gap": 0.47,
+    "no pulses": 0.045
+   }
+  },
+  "capacitor module (5 universal neurons)": {
+   "0.0": {
+    "right gap": 1.0,
+    "half gap": 0.0,
+    "1.5 x gap": 0.0,
+    "2 x gap": 0.0,
+    "no pulses": 0.0
+   },
+   "0.05": {
+    "right gap": 1.0,
+    "half gap": 0.0,
+    "1.5 x gap": 0.0,
+    "2 x gap": 0.0,
+    "no pulses": 0.0
+   },
+   "0.1": {
+    "right gap": 0.915,
+    "half gap": 0.0,
+    "1.5 x gap": 0.0,
+    "2 x gap": 0.02,
+    "no pulses": 0.0
+   },
+   "0.2": {
+    "right gap": 0.8,
+    "half gap": 0.0,
+    "1.5 x gap": 0.005,
+    "2 x gap": 0.165,
+    "no pulses": 0.0
+   },
+   "0.4": {
+    "right gap": 0.78,
+    "half gap": 0.225,
+    "1.5 x gap": 0.23,
+    "2 x gap": 0.56,
+    "no pulses": 0.09
+   }
+  }
+ },
+ "C": {
+  "8 ticks, keep 0.54": {
+   "leak": 0.6546877610394286,
+   "wiring_scale": 1.8959297909918054,
+   "asked_ms": 2.0,
+   "fires_at_ms": [
+    1.75,
+    2.0
+   ]
+  },
+  "12 ticks, keep 0.3": {
+   "leak": 0.7833528050948821,
+   "wiring_scale": 2.087582777566323,
+   "asked_ms": 3.0,
+   "fires_at_ms": [
+    2.75,
+    3.0
+   ]
+  },
+  "12 ticks, keep 0.54": {
+   "leak": 0.8226784320746063,
+   "wiring_scale": 2.678600351732811,
+   "asked_ms": 3.0,
+   "fires_at_ms": [
+    2.75,
+    3.0
+   ]
+  },
+  "12 ticks, keep 0.8": {
+   "leak": 0.8500702106292439,
+   "wiring_scale": 3.273453974668255,
+   "asked_ms": 3.0,
+   "fires_at_ms": [
+    2.75,
+    3.0,
+    6.0
+   ]
+  },
+  "24 ticks, keep 0.54": {
+   "leak": 0.9414418889406166,
+   "wiring_scale": 4.307833522953896,
+   "asked_ms": 6.0,
+   "fires_at_ms": [
+    5.5,
+    5.75,
+    6.0,
+    6.25
+   ]
+  },
+  "48 ticks, keep 0.54": {
+   "leak": 0.9787988178888223,
+   "wiring_scale": 6.078024722155262,
+   "asked_ms": 12.0,
+   "fires_at_ms": [
+    11.0,
+    11.25,
+    11.5,
+    11.75,
+    12.0,
+    12.25,
+    12.5,
+    12.75
+   ]
+  },
+  "120 ticks, keep 0.54": {
+   "leak": 0.9935148303864897,
+   "wiring_scale": 8.028765483149762,
+   "asked_ms": 30.0,
+   "fires_at_ms": [
+    27.0,
+    27.25,
+    27.5,
+    27.75,
+    28.0,
+    28.25,
+    28.5,
+    28.75,
+    29.0,
+    29.25,
+    29.5,
+    29.75
+   ]
+  }
+ },
+ "D": {
+  "bio_updates_per_ms": 200,
+  "capacitor_updates_per_ms": 20,
+  "bio_seconds_per_neuron_ms": 9.09956693649292e-06,
+  "capacitor_seconds_per_module_ms": 1.0488192240397137e-06
+ }
+}
