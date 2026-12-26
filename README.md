@@ -5,6 +5,10 @@
 Aether Lab is an interactive interface for learning AI. You see an idea, change it live, then prove you understood it
 with a measured challenge. It runs on your own computer, with no account and no server.
 
+[Website](https://jenkinsrobotics.github.io/Aether-Lab/)
+
+![A small network trained in the browser to separate two spirals](assets/screenshots/lab-train-network.jpg)
+
 > **Early development.** There is no download yet. The code is here to read, but it cannot be built from a fresh clone
 > because it uses shared Aether packages that are not published yet.
 
@@ -21,6 +25,10 @@ with a measured challenge. It runs on your own computer, with no account and no 
 | 7 | Emergence & cognitive maps | Mazes, detours and choosing what to do |
 | 8 | AI car, worm & games | A self-driving car, a neural worm and evolving players |
 | 9 | Unified omni brain & robotics | Senses, reflexes and robot arm control |
+
+Some lessons run real networks in your browser, such as the handwriting reader, the network trainer, the worm and the
+image demos. Others, such as the chatbot, image generation and self-driving car, are simplified simulations built to
+explain an idea, not trained AI models.
 
 The full lesson list is in [courses/](courses/README.md).
 
